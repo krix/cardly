@@ -11,8 +11,8 @@ export function Header() {
   const { isDark, setMode } = useTheme();
 
   return (
-    <header className="sticky top-0 z-30 border-b border-line/80 bg-canvas/88 backdrop-blur-xl">
-      <div className="safe-top mx-auto flex h-[4.25rem] max-w-5xl items-center justify-between px-4 sm:px-6">
+    <header className="sticky top-0 z-30 border-b border-line/80 bg-canvas/88 pt-[env(safe-area-inset-top)] backdrop-blur-xl">
+      <div className="mx-auto flex h-[4.25rem] max-w-5xl items-center justify-between px-4 sm:px-6">
         <Link to="/" className="group flex items-center gap-2.5 rounded-xl" aria-label={t('app.name')}>
           <BrandMark className="h-9 w-9 text-primary transition-transform duration-200 group-hover:-rotate-6" />
           <span className="font-display text-[1.45rem] font-extrabold tracking-[-0.045em]">
