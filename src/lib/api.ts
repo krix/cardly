@@ -1,6 +1,7 @@
 import { priceReportSchema, type PriceReport, type PriceWindow } from '@shared/schemas/price';
 import { visionResultSchema, type CardIdentity, type VisionResult } from '@shared/schemas/card';
 import { ApiError, type ApiErrorCode } from './errors';
+import { getLocalGeminiKey, getLocalGeminiModel, identifyWithGemini } from './localVision';
 
 interface ServerErrorBody {
   error?: {
@@ -63,6 +64,11 @@ async function requestJson<T>(
 }
 
 export async function identifyCard(blob: Blob): Promise<VisionResult> {
+  const localKey = getLocalGeminiKey();
+  if (localKey) {
+    return identifyWithGemini(blob, localKey, getLocalGeminiModel());
+  }
+
   if (STATIC_DEMO) {
     const { buildStaticDemoVision } = await import('./staticDemo');
     await demoDelay();
@@ -124,9 +130,12 @@ export interface HealthResponse {
 
 export async function fetchHealth(): Promise<HealthResponse> {
   if (STATIC_DEMO) {
+    const localKey = getLocalGeminiKey();
     return {
       ok: true,
-      vision: { provider: 'demo', model: 'cardly-static-demo' },
+      vision: localKey
+        ? { provider: 'gemini', model: getLocalGeminiModel() }
+        : { provider: 'demo', model: 'cardly-static-demo' },
       pricing: { provider: 'demo', ebayConfigured: false, cache: 'statisch' },
       cache: { entries: 0, ttlSeconds: 86_400 },
     };

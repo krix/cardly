@@ -6,9 +6,12 @@ import {
   Check,
   Download,
   ExternalLink,
+  Eye,
+  EyeOff,
   FlaskConical,
   Globe2,
   Info,
+  KeyRound,
   MonitorSmartphone,
   Moon,
   RefreshCw,
@@ -20,6 +23,13 @@ import {
 import { db, deleteAllData } from '@/lib/db';
 import { exportCollectionCsv } from '@/lib/csv';
 import { fetchHealth, type HealthResponse } from '@/lib/api';
+import {
+  clearLocalGeminiKey,
+  getLocalGeminiKey,
+  getLocalGeminiModel,
+  maskApiKey,
+  saveLocalGeminiKey,
+} from '@/lib/localVision';
 import { useInstallPrompt } from '@/hooks/useInstallPrompt';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { useTheme, type ThemeMode } from '@/hooks/useTheme';
@@ -27,6 +37,7 @@ import { setAppLanguage, SUPPORTED_LANGUAGES, type AppLanguage } from '@/i18n';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { Dialog } from '@/components/ui/Dialog';
+import { Field, Input } from '@/components/ui/Field';
 import { cn } from '@/lib/cn';
 
 const THEMES: Array<{ id: ThemeMode; icon: typeof Sun; labelKey: string }> = [
@@ -49,6 +60,13 @@ export function SettingsPage() {
   const [confirmClear, setConfirmClear] = useState(false);
   const [clearing, setClearing] = useState(false);
   const [cleared, setCleared] = useState(false);
+
+  const [geminiKey, setGeminiKey] = useState(() => getLocalGeminiKey() ?? '');
+  const [geminiModel, setGeminiModel] = useState(() => getLocalGeminiModel());
+  const [showKey, setShowKey] = useState(false);
+  const [hasStoredKey, setHasStoredKey] = useState(() => Boolean(getLocalGeminiKey()));
+  const [keyStatus, setKeyStatus] = useState<'idle' | 'saved' | 'removed'>('idle');
+  const [keyError, setKeyError] = useState<string | null>(null);
 
   const loadHealth = async () => {
     setLoadingHealth(true);
@@ -79,6 +97,33 @@ export function SettingsPage() {
     } finally {
       setClearing(false);
     }
+  };
+
+  const handleSaveKey = () => {
+    setKeyError(null);
+    try {
+      saveLocalGeminiKey(geminiKey, geminiModel);
+      const trimmedKey = geminiKey.trim();
+      setGeminiKey(trimmedKey);
+      setGeminiModel(geminiModel.trim() || getLocalGeminiModel());
+      setHasStoredKey(true);
+      setKeyStatus('saved');
+      void loadHealth();
+    } catch {
+      setKeyStatus('idle');
+      setKeyError(t('settings.keyRequired'));
+    }
+  };
+
+  const handleRemoveKey = () => {
+    clearLocalGeminiKey();
+    setGeminiKey('');
+    setGeminiModel(getLocalGeminiModel());
+    setHasStoredKey(false);
+    setShowKey(false);
+    setKeyError(null);
+    setKeyStatus('removed');
+    void loadHealth();
   };
 
   return (
@@ -210,6 +255,121 @@ export function SettingsPage() {
               {t('settings.cleared')}
             </p>
           ) : null}
+        </section>
+
+        <section className="rounded-card border border-line bg-surface p-5">
+          <div className="flex items-start gap-3">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <KeyRound className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <h2 className="text-xl">{t('settings.keys')}</h2>
+              <p className="mt-1 text-sm leading-relaxed text-muted">{t('settings.keysBody')}</p>
+
+              <div className="mt-4 space-y-4">
+                <Field
+                  label={t('settings.geminiKey')}
+                  htmlFor="gemini-api-key"
+                  hint={t('settings.geminiKeyHint')}
+                >
+                  <div className="relative">
+                    <Input
+                      id="gemini-api-key"
+                      type={showKey ? 'text' : 'password'}
+                      value={geminiKey}
+                      onChange={(event) => {
+                        setGeminiKey(event.target.value);
+                        setKeyStatus('idle');
+                      }}
+                      autoComplete="off"
+                      autoCapitalize="none"
+                      spellCheck={false}
+                      placeholder="AIza…"
+                      className="pr-12"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setShowKey((value) => !value)}
+                      aria-label={showKey ? t('settings.hideKey') : t('settings.showKey')}
+                      className="absolute right-1 top-1 flex h-10 w-10 items-center justify-center rounded-lg text-muted transition-colors hover:text-ink"
+                    >
+                      {showKey ? (
+                        <EyeOff className="h-4 w-4" aria-hidden="true" />
+                      ) : (
+                        <Eye className="h-4 w-4" aria-hidden="true" />
+                      )}
+                    </button>
+                  </div>
+                </Field>
+
+                <Field
+                  label={t('settings.geminiModel')}
+                  htmlFor="gemini-model"
+                  hint={t('settings.geminiModelHint')}
+                >
+                  <Input
+                    id="gemini-model"
+                    value={geminiModel}
+                    onChange={(event) => {
+                      setGeminiModel(event.target.value);
+                      setKeyStatus('idle');
+                    }}
+                    autoComplete="off"
+                    autoCapitalize="none"
+                    spellCheck={false}
+                    placeholder="gemini-2.5-flash"
+                  />
+                </Field>
+
+                {hasStoredKey && geminiKey ? (
+                  <Badge tone="mint">
+                    <Check className="h-3 w-3" aria-hidden="true" />
+                    {t('settings.keyStored', { masked: maskApiKey(geminiKey) })}
+                  </Badge>
+                ) : null}
+
+                <div className="flex flex-col gap-2 sm:flex-row">
+                  <Button fullWidth onClick={handleSaveKey}>
+                    <KeyRound className="h-4 w-4" aria-hidden="true" />
+                    {t('settings.saveKey')}
+                  </Button>
+                  {hasStoredKey ? (
+                    <Button variant="secondary" fullWidth onClick={handleRemoveKey}>
+                      <Trash2 className="h-4 w-4" aria-hidden="true" />
+                      {t('settings.removeKey')}
+                    </Button>
+                  ) : null}
+                </div>
+
+                {keyStatus === 'saved' ? (
+                  <p
+                    className="rounded-xl border border-primary/30 bg-primary/10 p-3 text-sm font-bold text-primary"
+                    role="status"
+                  >
+                    {t('settings.keySaved')}
+                  </p>
+                ) : null}
+                {keyStatus === 'removed' ? (
+                  <p
+                    className="rounded-xl border border-line bg-canvas/60 p-3 text-sm font-bold text-muted"
+                    role="status"
+                  >
+                    {t('settings.keyRemoved')}
+                  </p>
+                ) : null}
+                {keyError ? (
+                  <p className="rounded-xl border border-signal/30 bg-signal/10 p-3 text-sm font-bold text-signal" role="alert">
+                    {keyError}
+                  </p>
+                ) : null}
+
+                <p className="rounded-xl border border-gold/30 bg-gold/10 p-3 text-xs leading-relaxed text-muted">
+                  {t('settings.keyWarning')}
+                </p>
+                <p className="text-xs leading-relaxed text-muted">{t('settings.keysPriceHint')}</p>
+              </div>
+            </div>
+          </div>
         </section>
 
         <section className="rounded-card border border-line bg-surface p-5">

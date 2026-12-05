@@ -86,7 +86,11 @@ Alle Variablen sind optional; ohne sie startet Cardly im Demo-Modus.
 
 ### Bilderkennung mit eigenem API-Key
 
-API-Keys gehören ausschließlich in die Server-Umgebung: lokal in `.env`, beim Hosting in den Environment-Variablen (Render/Railway/Fly.io/Docker) – **nie** im Browser, im PWA-Build oder im GitHub-Pages-Repository.
+Es gibt zwei Wege – je nachdem, ob die Cardly-API erreichbar ist:
+
+**1. Eigener Gemini-Key in der App (auch auf GitHub Pages).** Unter **Einstellungen → Eigene Bilderkennung** lässt sich ein Gemini-API-Key hinterlegen. Er bleibt im `localStorage` des Browsers, wird nur für die Bilderkennung direkt an die Google Generative Language API gesendet und hat Vorrang vor Server-Erkennung und Demo. Das ist der einzige Weg, auf rein statischem Hosting echte Erkennung zu nutzen. Preisabfragen benötigen weiterhin die Cardly-API; auf GitHub Pages bleiben sie im Demo-Modus. Der Key liegt unverschlüsselt auf dem Gerät: eigenen, eingeschränkten Key verwenden und nicht auf gemeinsam genutzten Geräten speichern.
+
+**2. Server-Key für gehostete API.** Für alle Nutzer ohne eigenen Key gehört der Key in die Server-Umgebung: lokal in `.env`, beim Hosting in den Environment-Variablen (Render/Railway/Fly.io/Docker) – **nie** im PWA-Build oder im Repository.
 
 ```bash
 # Google Gemini
@@ -239,7 +243,7 @@ BASE_PATH=/cardly/ VITE_STATIC_DEMO=true npm run build
 ```
 
 - `BASE_PATH` sorgt dafür, dass Assets, Manifest, Icons und der Service Worker unter `/cardly/` geladen werden. Die App nutzt denselben Wert als Router-`basename`. Für eine User-/Org-Seite (`<user>.github.io`) `BASE_PATH=/` verwenden.
-- `VITE_STATIC_DEMO=true` lässt Erkennung und Preisabfrage direkt im Browser laufen. GitHub Pages ist rein statisch und kann die Express-API nicht hosten; ohne diesen Schalter würden Scan und Preisabfrage fehlschlagen. Alle Demo-Werte sind in der UI als solche markiert.
+- `VITE_STATIC_DEMO=true` lässt Erkennung und Preisabfrage direkt im Browser laufen. GitHub Pages ist rein statisch und kann die Express-API nicht hosten; ohne diesen Schalter würden Scan und Preisabfrage fehlschlagen. Alle Demo-Werte sind in der UI als solche markiert. Trag im statischen Betrieb unter **Einstellungen → Eigene Bilderkennung** einen Gemini-Key ein, um echte Erkennung zu erhalten; Preise bleiben dort Demo.
 - `dist/404.html` wird beim Build als Kopie von `index.html` erzeugt, damit Deep-Links wie `/cardly/karte/<id>` auch ohne Service Worker funktionieren.
 
 **Mit echter API:** API separat hosten (siehe unten), dort `CORS_ORIGIN=https://<user>.github.io` setzen und im Workflow `VITE_STATIC_DEMO` entfernen sowie `VITE_API_BASE_URL=https://api.example.com` setzen.
@@ -265,8 +269,8 @@ Der Express-Server serviert `dist/` und die API unter derselben Origin. Ein sepa
 
 ### Sicherheit
 
-- API-Keys bleiben ausschließlich serverseitig.
-- Helmet setzt eine restriktive CSP; Bilder sind nur als `self`, `data:` und `blob:` erlaubt.
+- Server-API-Keys bleiben ausschließlich serverseitig. Ein optionaler Gemini-Key aus den Einstellungen bleibt im Browser des Nutzers und wird nur direkt an Google gesendet; er ist ausdrücklich als „bring your own key“ gekennzeichnet.
+- Helmet setzt eine restriktive CSP; Bilder sind nur als `self`, `data:` und `blob:` erlaubt, Verbindungen zusätzlich zur Google Generative Language API für den eigenen Key.
 - Uploads sind auf 8 MB und einen Dateityp begrenzt und werden nur im Speicher verarbeitet.
 - `/api` ist rate-limitiert (Standard: 60 Requests / 15 min / IP).
 - Antworten von `/api/identify` und `/api/price` werden mit `Cache-Control: no-store` ausgeliefert.
