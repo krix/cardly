@@ -36,14 +36,16 @@ export function BottomNav() {
               aria-label={t(item.labelKey)}
               className={cn(
                 'group flex min-h-14 flex-col items-center justify-end gap-1 rounded-xl px-1 pb-1.5 text-[0.68rem] font-bold transition-colors',
-                isActive ? 'text-primary' : 'text-muted hover:text-ink',
+                isActive ? 'bg-primary/10 text-primary' : 'text-muted hover:text-ink',
               )}
             >
               {isScan ? (
                 <span
                   className={cn(
-                    'card-cut-sm -mt-5 mb-0.5 flex h-12 w-12 items-center justify-center bg-primary text-on-primary shadow-soft transition-transform group-active:scale-95',
-                    isActive && 'ring-2 ring-primary/30 ring-offset-2 ring-offset-canvas',
+                    'card-cut-sm -mt-5 mb-0.5 flex h-12 w-12 items-center justify-center shadow-soft transition-transform group-active:scale-95',
+                    isActive
+                      ? 'bg-primary text-on-primary ring-2 ring-primary/30 ring-offset-2 ring-offset-canvas'
+                      : 'bg-surface-2 text-primary group-hover:bg-primary/15',
                   )}
                 >
                   <Icon className="h-6 w-6" aria-hidden="true" strokeWidth={2.2} />
