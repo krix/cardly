@@ -57,7 +57,7 @@ export const visionResultSchema = z.object({
   card: cardIdentitySchema.nullable(),
   confidence: z.number().min(0).max(1).default(0),
   fieldConfidence: z.record(z.string(), z.number().min(0).max(1)).default({}),
-  provider: z.enum(['anthropic', 'demo']).default('demo'),
+  provider: z.enum(['anthropic', 'gemini', 'demo']).default('demo'),
   model: z.string().optional(),
 });
 

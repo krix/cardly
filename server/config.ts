@@ -11,8 +11,11 @@ const envSchema = z.object({
   PORT: z.coerce.number().int().positive().default(8787),
   CORS_ORIGIN: optionalString,
 
+  VISION_PROVIDER: z.enum(['auto', 'anthropic', 'gemini']).default('auto'),
   ANTHROPIC_API_KEY: optionalString,
   VISION_MODEL: z.string().default('claude-sonnet-4-5'),
+  GEMINI_API_KEY: optionalString,
+  GEMINI_MODEL: z.string().default('gemini-2.5-flash'),
 
   PRICE_PROVIDER: z.enum(['auto', 'demo', 'ebay']).default('auto'),
   EBAY_CLIENT_ID: optionalString,
@@ -38,8 +41,24 @@ export const config = (() => {
 
   const env = parsed.data;
   const hasAnthropic = Boolean(env.ANTHROPIC_API_KEY);
+  const hasGemini = Boolean(env.GEMINI_API_KEY);
   const hasEbay = Boolean(env.EBAY_CLIENT_ID && env.EBAY_CLIENT_SECRET);
-  const visionMode = hasAnthropic ? 'anthropic' : 'demo';
+
+  // auto: Anthropic hat Vorrang (bisheriges Verhalten), sonst Gemini, sonst Demo.
+  const visionMode =
+    env.VISION_PROVIDER === 'anthropic'
+      ? hasAnthropic
+        ? 'anthropic'
+        : 'demo'
+      : env.VISION_PROVIDER === 'gemini'
+        ? hasGemini
+          ? 'gemini'
+          : 'demo'
+        : hasAnthropic
+          ? 'anthropic'
+          : hasGemini
+            ? 'gemini'
+            : 'demo';
 
   const pricingMode =
     env.PRICE_PROVIDER === 'demo'
@@ -54,6 +73,7 @@ export const config = (() => {
     ...env,
     isProduction: env.NODE_ENV === 'production',
     hasAnthropic,
+    hasGemini,
     hasEbay,
     visionMode,
     pricingMode,

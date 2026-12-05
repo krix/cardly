@@ -59,8 +59,11 @@ Alle Variablen sind optional; ohne sie startet Cardly im Demo-Modus.
 | --- | --- | --- |
 | `PORT` | `8787` | Port des Express-Servers. |
 | `NODE_ENV` | `development` | `production` aktiviert Static-Serving und Trust-Proxy. |
-| `ANTHROPIC_API_KEY` | – | Aktiviert echte Bilderkennung. Ohne Key: Demo-Erkennung. |
-| `VISION_MODEL` | `claude-sonnet-4-5` | Verwendetes Vision-Modell. |
+| `VISION_PROVIDER` | `auto` | `auto`, `anthropic` oder `gemini`. `auto` nutzt Anthropic, sonst Gemini, sonst Demo. |
+| `ANTHROPIC_API_KEY` | – | Aktiviert die Bilderkennung über Anthropic. |
+| `VISION_MODEL` | `claude-sonnet-4-5` | Anthropic-Vision-Modell. |
+| `GEMINI_API_KEY` | – | Aktiviert die Bilderkennung über Google Gemini. |
+| `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini-Vision-Modell. |
 | `PRICE_PROVIDER` | `auto` | `auto`, `demo` oder `ebay`. |
 | `EBAY_CLIENT_ID` / `EBAY_CLIENT_SECRET` | – | eBay-OAuth-App-Credentials. |
 | `EBAY_MARKETPLACE_ID` | `EBAY_DE` | Marktplatz für Marketplace Insights. |
@@ -77,9 +80,22 @@ Alle Variablen sind optional; ohne sie startet Cardly im Demo-Modus.
 
 ### Demo-Modus
 
-- Ohne `ANTHROPIC_API_KEY` liefert `/api/identify` eine von vier deterministischen Beispielkarten. Die App markiert das u. a. im Scan, im Formular und im Preisbericht.
+- Ohne Vision-API-Key (`ANTHROPIC_API_KEY` bzw. `GEMINI_API_KEY`) liefert `/api/identify` eine von vier deterministischen Beispielkarten. Die App markiert das u. a. im Scan, im Formular und im Preisbericht.
 - Ohne eBay-Credentials liefert `/api/price` deterministische synthetische Verkaufsdaten mit `isDemo: true`.
 - Mit `PRICE_PROVIDER=auto` und gesetzten eBay-Credentials wird eBay verwendet; schlägt der Aufruf fehl, fällt die App auf klar gekennzeichnete Demo-Daten zurück.
+
+### Bilderkennung mit eigenem API-Key
+
+API-Keys gehören ausschließlich in die Server-Umgebung: lokal in `.env`, beim Hosting in den Environment-Variablen (Render/Railway/Fly.io/Docker) – **nie** im Browser, im PWA-Build oder im GitHub-Pages-Repository.
+
+```bash
+# Google Gemini
+GEMINI_API_KEY=dein-key
+VISION_PROVIDER=gemini
+# optional: GEMINI_MODEL=gemini-2.5-flash
+```
+
+Alternativ Anthropic mit `ANTHROPIC_API_KEY` und `VISION_PROVIDER=anthropic`. Ohne `VISION_PROVIDER` (`auto`) gewinnt Anthropic, sofern gesetzt, danach Gemini, sonst Demo. Nach dem Ändern den Server neu starten; `/api/health` zeigt den aktiven Provider und das Modell.
 
 ### eBay Marketplace Insights
 
@@ -107,7 +123,7 @@ cardly/
 │  └─ pricing/              Normalisierung, Statistik, Ausreißerfilter
 ├─ server/                  Express-API
 │  ├─ routes/               /api/identify, /api/price, /api/health
-│  ├─ services/             Vision (Anthropic), Preis-Provider, Cache
+│  ├─ services/             Vision (Anthropic/Gemini), Preis-Provider, Cache
 │  └─ http/                 Fehlertypen und Public-Error-Mapping
 ├─ tests/                   Vitest-Unit-Tests für Preislogik und Normalisierung
 ├─ public/                  Icons, Favicon, Theme-Init
@@ -117,7 +133,7 @@ cardly/
 ### Datenfluss
 
 1. **Scan:** Kamera/Galerie → Canvas-Verkleinerung (max. 1600 px) → JPEG → `POST /api/identify`.
-2. **Erkennung:** Server ruft Anthropic Vision auf (oder Demo) und validiert die Antwort mit Zod. Das Bild wird nur im Arbeitsspeicher verarbeitet, nicht persistiert und nicht geloggt.
+2. **Erkennung:** Server ruft Anthropic oder Gemini Vision auf (oder Demo) und validiert die Antwort mit Zod. Das Bild wird nur im Arbeitsspeicher verarbeitet, nicht persistiert und nicht geloggt.
 3. **Bestätigung:** Die erkannten Daten werden im `sessionStorage` als Draft gehalten, im Formular korrigiert und erst danach gespeichert.
 4. **Preis:** `POST /api/price` → Provider (Demo/eBay) → Ausreißerfilter und Statistik → 24-h-In-Memory-Cache.
 5. **Sammlung:** Karte inkl. Bild-Blob und Preis-Snapshots landen in IndexedDB (`cards`, `snapshots`).

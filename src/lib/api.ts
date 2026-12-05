@@ -117,7 +117,7 @@ export async function fetchPrice(
 
 export interface HealthResponse {
   ok: boolean;
-  vision: { provider: 'anthropic' | 'demo'; model: string };
+  vision: { provider: 'anthropic' | 'gemini' | 'demo'; model: string };
   pricing: { provider: 'demo' | 'ebay'; ebayConfigured: boolean; cache: string };
   cache: { entries: number; ttlSeconds: number };
 }
