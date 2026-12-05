@@ -9,6 +9,7 @@ const optionalString = z.preprocess(
 const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
   PORT: z.coerce.number().int().positive().default(8787),
+  CORS_ORIGIN: optionalString,
 
   ANTHROPIC_API_KEY: optionalString,
   VISION_MODEL: z.string().default('claude-sonnet-4-5'),

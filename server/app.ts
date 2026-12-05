@@ -47,6 +47,30 @@ export function createApp() {
 
   app.use(express.json({ limit: '96kb' }));
 
+  // Optional für getrenntes Hosting, z. B. GitHub Pages + eigene API.
+  if (config.CORS_ORIGIN) {
+    const allowedOrigins = new Set(
+      config.CORS_ORIGIN.split(',')
+        .map((origin) => origin.trim())
+        .filter(Boolean),
+    );
+
+    app.use((request, response, next) => {
+      const origin = request.headers.origin;
+      if (origin && allowedOrigins.has(origin)) {
+        response.setHeader('Access-Control-Allow-Origin', origin);
+        response.setHeader('Vary', 'Origin');
+        response.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+        response.setHeader('Access-Control-Allow-Headers', 'Content-Type, Accept');
+        if (request.method === 'OPTIONS') {
+          response.sendStatus(204);
+          return;
+        }
+      }
+      next();
+    });
+  }
+
   app.use((request, response, next) => {
     const startedAt = Date.now();
     response.on('finish', () => {

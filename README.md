@@ -70,6 +70,10 @@ Alle Variablen sind optional; ohne sie startet Cardly im Demo-Modus.
 | `PRICE_CACHE_STALE_SECONDS` | `604800` | Maximales Alter für Stale-Fallback (7 Tage). |
 | `RATE_LIMIT_MAX` | `60` | Requests pro Fenster und IP. |
 | `RATE_LIMIT_WINDOW_MINUTES` | `15` | Länge des Rate-Limit-Fensters. |
+| `CORS_ORIGIN` | – | Kommagetrennte erlaubte Origins, nur bei getrenntem Frontend/API-Hosting nötig. |
+| `VITE_API_BASE_URL` | – | Absolute API-Origin (z. B. `https://api.example.com`); leer = gleiche Origin. |
+| `VITE_STATIC_DEMO` | – | `true` führt Erkennung und Preise rein im Browser mit klar markierten Demo-Daten aus (z. B. GitHub Pages). |
+| `BASE_PATH` | `/` | Build-time Basis-Pfad der App, z. B. `/cardly/` für eine GitHub-Pages-Projektseite. |
 
 ### Demo-Modus
 
@@ -207,6 +211,22 @@ Kamera-Zugriff (`getUserMedia`) funktioniert nur in sicheren Kontexten: HTTPS od
 ---
 
 ## Deployment
+
+### GitHub Pages (statische Demo)
+
+`https://krix.github.io/cardly/` wird über den Workflow `.github/workflows/deploy.yml` veröffentlicht. In den Repository-Einstellungen muss unter **Settings → Pages → Build and deployment** die Quelle **GitHub Actions** gewählt sein – das ist für eine gebaute Vite-App der richtige Modus (die Option „Deploy from a branch“ liefert nur ungebaute Quellen aus).
+
+Der Workflow baut mit einem Basis-Pfad, der zum Repository-Namen passt:
+
+```bash
+BASE_PATH=/cardly/ VITE_STATIC_DEMO=true npm run build
+```
+
+- `BASE_PATH` sorgt dafür, dass Assets, Manifest, Icons und der Service Worker unter `/cardly/` geladen werden. Die App nutzt denselben Wert als Router-`basename`. Für eine User-/Org-Seite (`<user>.github.io`) `BASE_PATH=/` verwenden.
+- `VITE_STATIC_DEMO=true` lässt Erkennung und Preisabfrage direkt im Browser laufen. GitHub Pages ist rein statisch und kann die Express-API nicht hosten; ohne diesen Schalter würden Scan und Preisabfrage fehlschlagen. Alle Demo-Werte sind in der UI als solche markiert.
+- `dist/404.html` wird beim Build als Kopie von `index.html` erzeugt, damit Deep-Links wie `/cardly/karte/<id>` auch ohne Service Worker funktionieren.
+
+**Mit echter API:** API separat hosten (siehe unten), dort `CORS_ORIGIN=https://<user>.github.io` setzen und im Workflow `VITE_STATIC_DEMO` entfernen sowie `VITE_API_BASE_URL=https://api.example.com` setzen.
 
 ### Docker
 

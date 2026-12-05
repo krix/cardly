@@ -10,6 +10,17 @@ interface ServerErrorBody {
   };
 }
 
+const API_BASE = (import.meta.env.VITE_API_BASE_URL ?? '').replace(/\/+$/, '');
+const STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === 'true';
+
+function apiUrl(path: string): string {
+  return `${API_BASE}${path}`;
+}
+
+function demoDelay(ms = 650): Promise<void> {
+  return new Promise((resolve) => window.setTimeout(resolve, ms));
+}
+
 async function requestJson<T>(
   input: RequestInfo | URL,
   init: RequestInit,
@@ -52,11 +63,17 @@ async function requestJson<T>(
 }
 
 export async function identifyCard(blob: Blob): Promise<VisionResult> {
+  if (STATIC_DEMO) {
+    const { buildStaticDemoVision } = await import('./staticDemo');
+    await demoDelay();
+    return buildStaticDemoVision(blob);
+  }
+
   const form = new FormData();
   form.append('image', blob, 'card.jpg');
 
   const body = await requestJson<{ result: unknown }>(
-    '/api/identify',
+    apiUrl('/api/identify'),
     { method: 'POST', body: form, headers: { Accept: 'application/json' } },
     50_000,
   );
@@ -72,8 +89,14 @@ export async function fetchPrice(
   card: CardIdentity,
   windowDays: PriceWindow,
 ): Promise<PriceReport> {
+  if (STATIC_DEMO) {
+    const { buildStaticDemoPriceReport } = await import('./staticDemo');
+    await demoDelay();
+    return buildStaticDemoPriceReport(card, windowDays);
+  }
+
   const body = await requestJson<{ report: unknown }>(
-    '/api/price',
+    apiUrl('/api/price'),
     {
       method: 'POST',
       headers: {
@@ -100,5 +123,18 @@ export interface HealthResponse {
 }
 
 export async function fetchHealth(): Promise<HealthResponse> {
-  return requestJson<HealthResponse>('/api/health', { headers: { Accept: 'application/json' } }, 10_000);
+  if (STATIC_DEMO) {
+    return {
+      ok: true,
+      vision: { provider: 'demo', model: 'cardly-static-demo' },
+      pricing: { provider: 'demo', ebayConfigured: false, cache: 'statisch' },
+      cache: { entries: 0, ttlSeconds: 86_400 },
+    };
+  }
+
+  return requestJson<HealthResponse>(
+    apiUrl('/api/health'),
+    { headers: { Accept: 'application/json' } },
+    10_000,
+  );
 }

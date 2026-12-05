@@ -4,7 +4,10 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
+const base = process.env.BASE_PATH ?? '/';
+
 export default defineConfig({
+  base,
   plugins: [
     react(),
     tailwindcss(),
@@ -25,8 +28,8 @@ export default defineConfig({
           'Fußball-Sammelkarten fotografieren, Daten prüfen und aktuelle Vergleichspreise nachvollziehen.',
         lang: 'de',
         dir: 'ltr',
-        start_url: '/',
-        scope: '/',
+        start_url: '.',
+        scope: '.',
         display: 'standalone',
         orientation: 'portrait-primary',
         theme_color: '#0c231a',
@@ -34,19 +37,19 @@ export default defineConfig({
         categories: ['sports', 'utilities', 'lifestyle'],
         icons: [
           {
-            src: '/icons/icon-192.png',
+            src: 'icons/icon-192.png',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'any',
           },
           {
-            src: '/icons/icon-512.png',
+            src: 'icons/icon-512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any',
           },
           {
-            src: '/icons/icon-maskable-512.png',
+            src: 'icons/icon-maskable-512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',
@@ -57,23 +60,23 @@ export default defineConfig({
             name: 'Karte scannen',
             short_name: 'Scannen',
             description: 'Neue Karte mit der Kamera erfassen',
-            url: '/scan',
-            icons: [{ src: '/icons/icon-192.png', sizes: '192x192' }],
+            url: 'scan',
+            icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }],
           },
           {
             name: 'Sammlung öffnen',
             short_name: 'Sammlung',
             description: 'Gesamtwert und gespeicherte Karten ansehen',
-            url: '/sammlung',
-            icons: [{ src: '/icons/icon-192.png', sizes: '192x192' }],
+            url: 'sammlung',
+            icons: [{ src: 'icons/icon-192.png', sizes: '192x192' }],
           },
         ],
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff,woff2}'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
-        navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//],
+        navigateFallback: 'index.html',
+        navigateFallbackDenylist: [/\/api\//],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         skipWaiting: true,
