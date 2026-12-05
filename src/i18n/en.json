@@ -283,6 +283,13 @@
     "about": "About Cardly",
     "aboutBody": "Cardly is a local collection catalogue for football cards. It estimates values from sold listings and shows the source transparently.",
     "refreshStatus": "Refresh status",
+    "checkUpdate": "Check for updates",
+    "update": {
+      "current": "Cardly is up to date.",
+      "available": "A new version is available. Confirm the prompt to update.",
+      "unavailable": "Update checks are not available in this browser.",
+      "error": "Update check failed. Please try again later."
+    },
     "offlineHint": "Offline: your collection remains readable. Scans and prices need a connection.",
     "resetDone": "Cardly has been reset."
   },

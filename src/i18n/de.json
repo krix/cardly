@@ -283,6 +283,13 @@
     "about": "Über Cardly",
     "aboutBody": "Cardly ist ein lokaler Sammelkatalog für Fußballkarten. Die App schätzt Werte anhand verkaufter Angebote und zeigt die Quelle transparent an.",
     "refreshStatus": "Status aktualisieren",
+    "checkUpdate": "Nach Updates suchen",
+    "update": {
+      "current": "Cardly ist auf dem neuesten Stand.",
+      "available": "Eine neue Version ist verfügbar. Bestätige den Hinweis, um zu aktualisieren.",
+      "unavailable": "Die Update-Prüfung ist in diesem Browser nicht verfügbar.",
+      "error": "Update-Prüfung fehlgeschlagen. Bitte später erneut versuchen."
+    },
     "offlineHint": "Offline: Die Sammlung bleibt lesbar. Scans und Preise brauchen eine Verbindung.",
     "resetDone": "Cardly wurde auf den Ausgangszustand zurückgesetzt."
   },

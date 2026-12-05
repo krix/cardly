@@ -12,7 +12,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt',
       injectRegister: null,
       includeAssets: [
         'favicon.svg',
@@ -79,7 +79,6 @@ export default defineConfig({
         navigateFallbackDenylist: [/\/api\//],
         cleanupOutdatedCaches: true,
         clientsClaim: true,
-        skipWaiting: true,
       },
       devOptions: {
         enabled: false,

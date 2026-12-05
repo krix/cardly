@@ -67,6 +67,9 @@ export function SettingsPage() {
   const [hasStoredKey, setHasStoredKey] = useState(() => Boolean(getLocalGeminiKey()));
   const [keyStatus, setKeyStatus] = useState<'idle' | 'saved' | 'removed'>('idle');
   const [keyError, setKeyError] = useState<string | null>(null);
+  const [updateStatus, setUpdateStatus] = useState<
+    'idle' | 'checking' | 'current' | 'available' | 'unavailable' | 'error'
+  >('idle');
 
   const loadHealth = async () => {
     setLoadingHealth(true);
@@ -124,6 +127,27 @@ export function SettingsPage() {
     setKeyError(null);
     setKeyStatus('removed');
     void loadHealth();
+  };
+
+  const handleCheckForUpdate = async () => {
+    if (!('serviceWorker' in navigator)) {
+      setUpdateStatus('unavailable');
+      return;
+    }
+
+    setUpdateStatus('checking');
+    try {
+      const registration = await navigator.serviceWorker.getRegistration();
+      if (!registration) {
+        setUpdateStatus('unavailable');
+        return;
+      }
+
+      await registration.update();
+      setUpdateStatus(registration.waiting || registration.installing ? 'available' : 'current');
+    } catch {
+      setUpdateStatus('error');
+    }
   };
 
   return (
@@ -449,10 +473,35 @@ export function SettingsPage() {
             {t('privacy.title')}
             <ExternalLink className="h-3.5 w-3.5 text-muted" aria-hidden="true" />
           </Link>
-          <p className="mt-4 flex items-center gap-2 text-xs text-muted">
-            <Info className="h-3.5 w-3.5" aria-hidden="true" />
-            {t('settings.version')} 0.1.0
-          </p>
+          <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <p className="flex items-center gap-2 text-xs text-muted">
+              <Info className="h-3.5 w-3.5" aria-hidden="true" />
+              {t('settings.version')} {t('app.version')}
+            </p>
+            <Button
+              variant="secondary"
+              size="sm"
+              onClick={() => void handleCheckForUpdate()}
+              loading={updateStatus === 'checking'}
+            >
+              <RefreshCw className="h-4 w-4" aria-hidden="true" />
+              {t('settings.checkUpdate')}
+            </Button>
+          </div>
+          {updateStatus !== 'idle' && updateStatus !== 'checking' ? (
+            <p
+              className={cn(
+                'mt-3 rounded-xl border p-3 text-xs leading-relaxed',
+                updateStatus === 'current' && 'border-primary/30 bg-primary/10 font-bold text-primary',
+                updateStatus === 'available' && 'border-gold/30 bg-gold/10 font-bold text-muted',
+                (updateStatus === 'unavailable' || updateStatus === 'error') &&
+                  'border-line bg-canvas/60 text-muted',
+              )}
+              role="status"
+            >
+              {t(`settings.update.${updateStatus}`)}
+            </p>
+          ) : null}
         </section>
       </div>
 

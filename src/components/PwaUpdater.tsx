@@ -1,13 +1,30 @@
-import { useEffect } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { useTranslation } from 'react-i18next';
 import { Download, X } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 
 const CHECK_INTERVAL_MS = 60 * 60 * 1_000;
+const MIN_CHECK_GAP_MS = 60 * 1_000;
 
 export function PwaUpdater() {
   const { t } = useTranslation();
+  const registrationRef = useRef<ServiceWorkerRegistration | null>(null);
+  const lastCheckRef = useRef(0);
+
+  const checkForUpdate = useCallback((force = false) => {
+    const registration = registrationRef.current;
+    if (!registration) return;
+
+    const now = Date.now();
+    if (!force && now - lastCheckRef.current < MIN_CHECK_GAP_MS) return;
+    lastCheckRef.current = now;
+
+    void registration.update().catch(() => {
+      // Offline oder Update-Check gerade nicht möglich – beim nächsten Versuch erneut.
+    });
+  }, []);
+
   const {
     needRefresh: [needRefresh, setNeedRefresh],
     offlineReady: [offlineReady, setOfflineReady],
@@ -15,11 +32,29 @@ export function PwaUpdater() {
   } = useRegisterSW({
     onRegisteredSW(_swUrl, registration) {
       if (!registration) return;
+      registrationRef.current = registration;
+      checkForUpdate(true);
       window.setInterval(() => {
-        if (document.visibilityState === 'visible') void registration.update();
+        if (document.visibilityState === 'visible') checkForUpdate();
       }, CHECK_INTERVAL_MS);
     },
   });
+
+  useEffect(() => {
+    const handleVisible = () => {
+      if (document.visibilityState === 'visible') checkForUpdate();
+    };
+
+    document.addEventListener('visibilitychange', handleVisible);
+    window.addEventListener('focus', handleVisible);
+    window.addEventListener('online', handleVisible);
+
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisible);
+      window.removeEventListener('focus', handleVisible);
+      window.removeEventListener('online', handleVisible);
+    };
+  }, [checkForUpdate]);
 
   useEffect(() => {
     if (!offlineReady) return;
