@@ -141,9 +141,19 @@ export async function fetchHealth(): Promise<HealthResponse> {
     };
   }
 
-  return requestJson<HealthResponse>(
+  const health = await requestJson<HealthResponse>(
     apiUrl('/api/health'),
     { headers: { Accept: 'application/json' } },
     10_000,
   );
+
+  const localKey = getLocalGeminiKey();
+  if (localKey) {
+    return {
+      ...health,
+      vision: { provider: 'gemini', model: getLocalGeminiModel() },
+    };
+  }
+
+  return health;
 }
