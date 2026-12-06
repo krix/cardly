@@ -36,7 +36,7 @@ export function BottomNav() {
               aria-label={t(item.labelKey)}
               className={cn(
                 'group flex min-h-14 flex-col items-center justify-end gap-1 rounded-xl px-1 pb-1.5 text-[0.68rem] font-bold transition-colors',
-                isActive ? 'bg-primary/10 text-primary' : 'text-muted hover:text-ink',
+                isActive ? 'text-primary' : 'text-muted hover:text-ink',
               )}
             >
               {isScan ? (
@@ -51,7 +51,16 @@ export function BottomNav() {
                   <Icon className="h-6 w-6" aria-hidden="true" strokeWidth={2.2} />
                 </span>
               ) : (
-                <Icon className="h-[1.35rem] w-[1.35rem]" aria-hidden="true" strokeWidth={2} />
+                <span
+                  className={cn(
+                    'mb-0.5 flex h-8 w-12 items-center justify-center rounded-full transition-colors',
+                    isActive
+                      ? 'bg-primary text-on-primary shadow-soft'
+                      : 'bg-transparent group-hover:bg-surface-2',
+                  )}
+                >
+                  <Icon className="h-[1.15rem] w-[1.15rem]" aria-hidden="true" strokeWidth={2.2} />
+                </span>
               )}
               <span>{t(item.labelKey)}</span>
             </NavLink>

@@ -91,11 +91,11 @@ Alle Variablen sind optional; ohne sie startet Cardly im Demo-Modus.
 - Mit `PRICE_PROVIDER=auto` wird eBay verwendet, sofern Credentials gesetzt sind, sonst Gemini, sofern `GEMINI_API_KEY` gesetzt ist, sonst Demo. Schlägt der Aufruf fehl, fällt die App auf klar gekennzeichnete Demo-Daten zurück.
 - Explizite Modi (`ebay`, `gemini`, `hybrid`) liefern bei fehlender Konfiguration einen klaren Fehler statt stiller Demo-Daten.
 
-### Bilderkennung mit eigenem API-Key
+### Eigener Gemini-Key (Bilderkennung und Preise)
 
 Es gibt zwei Wege – je nachdem, ob die Cardly-API erreichbar ist:
 
-**1. Eigener Gemini-Key in der App (auch auf GitHub Pages).** Unter **Einstellungen → Eigene Bilderkennung** lässt sich ein Gemini-API-Key hinterlegen. Er bleibt im `localStorage` des Browsers, wird nur für die Bilderkennung direkt an die Google Generative Language API gesendet und hat Vorrang vor Server-Erkennung und Demo. Das ist der einzige Weg, auf rein statischem Hosting echte Erkennung zu nutzen. Preisabfragen benötigen weiterhin die Cardly-API; auf GitHub Pages bleiben sie im Demo-Modus. Der Key liegt unverschlüsselt auf dem Gerät: eigenen, eingeschränkten Key verwenden und nicht auf gemeinsam genutzten Geräten speichern.
+**1. Eigener Gemini-Key in der App (auch auf GitHub Pages).** Unter **Einstellungen → Eigener Gemini-Key** lässt sich ein Gemini-API-Key hinterlegen. Er bleibt im `localStorage` des Browsers, wird nur für Bilderkennung und – wenn ausgewählt – Preisrecherche direkt an die Google Generative Language API gesendet und hat Vorrang vor Server-Erkennung und Demo. Für Preise zusätzlich unter **Einstellungen → Preisquelle** „Gemini + Google Suche“ wählen; dann läuft die Recherche inklusive Grounding direkt im Browser. Das ist der einzige Weg, auf rein statischem Hosting echte Erkennung und echte Preise zu nutzen. Der Key liegt unverschlüsselt auf dem Gerät: eigenen, eingeschränkten Key verwenden und nicht auf gemeinsam genutzten Geräten speichern. Grounding-Suchen werden von Google separat abgerechnet.
 
 **2. Server-Key für gehostete API.** Für alle Nutzer ohne eigenen Key gehört der Key in die Server-Umgebung: lokal in `.env`, beim Hosting in den Environment-Variablen (Render/Railway/Fly.io/Docker) – **nie** im PWA-Build oder im Repository.
 
@@ -110,7 +110,7 @@ Alternativ Anthropic mit `ANTHROPIC_API_KEY` und `VISION_PROVIDER=anthropic`. Oh
 
 ### Gemini-Preissuche (Grounding mit Google Search)
 
-Alternativ zu eBay kann Gemini mit dem Tool `google_search` tatsächlich erzielte Verkaufspreise recherchieren. Der Key bleibt **ausschließlich serverseitig** (`GEMINI_API_KEY`) und wird nie in den PWA-Build übernommen.
+Alternativ zu eBay kann Gemini mit dem Tool `google_search` tatsächlich erzielte Verkaufspreise recherchieren. Der serverseitige Key bleibt **ausschließlich serverseitig** (`GEMINI_API_KEY`) und wird nie in den PWA-Build übernommen. Alternativ wählt man in den Einstellungen die Preisquelle **Gemini + Google Suche** und nutzt den eigenen, lokal gespeicherten Key direkt im Browser (siehe oben).
 
 ```bash
 GEMINI_API_KEY=dein-key
@@ -274,7 +274,7 @@ BASE_PATH=/cardly/ VITE_STATIC_DEMO=true npm run build
 ```
 
 - `BASE_PATH` sorgt dafür, dass Assets, Manifest, Icons und der Service Worker unter `/cardly/` geladen werden. Die App nutzt denselben Wert als Router-`basename`. Für eine User-/Org-Seite (`<user>.github.io`) `BASE_PATH=/` verwenden.
-- `VITE_STATIC_DEMO=true` lässt Erkennung und Preisabfrage direkt im Browser laufen. GitHub Pages ist rein statisch und kann die Express-API nicht hosten; ohne diesen Schalter würden Scan und Preisabfrage fehlschlagen. Alle Demo-Werte sind in der UI als solche markiert. Trag im statischen Betrieb unter **Einstellungen → Eigene Bilderkennung** einen Gemini-Key ein, um echte Erkennung zu erhalten; Preise bleiben dort Demo.
+- `VITE_STATIC_DEMO=true` lässt Erkennung und Preisabfrage direkt im Browser laufen. GitHub Pages ist rein statisch und kann die Express-API nicht hosten; ohne diesen Schalter würden Scan und Preisabfrage fehlschlagen. Alle Demo-Werte sind in der UI als solche markiert. Trag im statischen Betrieb unter **Einstellungen → Eigener Gemini-Key** einen Gemini-Key ein und wähle unter **Preisquelle** „Gemini + Google Suche“, um echte Erkennung und echte Preise zu erhalten.
 - `dist/404.html` wird beim Build als Kopie von `index.html` erzeugt, damit Deep-Links wie `/cardly/karte/<id>` auch ohne Service Worker funktionieren.
 
 **Mit echter API:** API separat hosten (siehe unten), dort `CORS_ORIGIN=https://<user>.github.io` setzen und im Workflow `VITE_STATIC_DEMO` entfernen sowie `VITE_API_BASE_URL=https://api.example.com` setzen.

@@ -1,5 +1,8 @@
 import type { CardIdentity } from '@shared/schemas/card';
 import type { PriceReport, PriceWindow } from '@shared/schemas/price';
+import { GeminiPriceError } from '@shared/pricing/gemini/errors';
+import { parseGeminiPriceResponse } from '@shared/pricing/gemini/parse';
+import type { GeminiPriceResponse } from '@shared/pricing/gemini/schema';
 import { config } from '@server/config';
 import { AppError } from '@server/http/errors';
 import type { PriceFetchOptions, PriceProvider } from '../provider';
@@ -12,17 +15,10 @@ import {
   EXTRACTION_SYSTEM_PROMPT,
   PRICE_SYSTEM_PROMPT,
   SEARCH_SYSTEM_PROMPT,
+  supportsCombinedStructuredTools,
 } from './prompt';
 import { buildGeminiPriceReport } from './report';
-import {
-  geminiPriceResponseJsonSchema,
-  geminiPriceResponseSchema,
-  type GeminiPriceResponse,
-} from './schema';
-
-function supportsCombinedStructuredTools(model: string): boolean {
-  return /gemini-(?:3|4)(?:[.\-]|$)/i.test(model);
-}
+import { geminiPriceResponseJsonSchema } from './schema';
 
 type PricingCallMode = 'combined' | 'two-stage';
 
@@ -32,60 +28,18 @@ function resolveCallMode(): PricingCallMode {
   return supportsCombinedStructuredTools(config.GEMINI_PRICING_MODEL) ? 'combined' : 'two-stage';
 }
 
-function parseJsonObject(text: string): unknown {
-  const cleaned = text
-    .replace(/^```(?:json)?\s*/i, '')
-    .replace(/\s*```$/, '')
-    .trim();
-
-  try {
-    return JSON.parse(cleaned);
-  } catch {
-    const start = cleaned.indexOf('{');
-    const end = cleaned.lastIndexOf('}');
-    if (start >= 0 && end > start) {
-      try {
-        return JSON.parse(cleaned.slice(start, end + 1));
-      } catch {
-        // unten als ungültige Antwort behandelt
-      }
-    }
-  }
-
-  throw new AppError(
-    502,
-    'PRICE_PROVIDER_ERROR',
-    'Gemini lieferte keine gültige JSON-Antwort.',
-    { reason: 'INVALID_RESPONSE' },
-  );
-}
-
 function parsePriceResponse(text: string): GeminiPriceResponse {
-  const input = parseJsonObject(text);
-  const parsed = geminiPriceResponseSchema.safeParse(input);
-
-  if (!parsed.success) {
-    throw new AppError(
-      502,
-      'PRICE_PROVIDER_ERROR',
-      'Gemini lieferte unerwartete Preisdaten.',
-      {
-        reason: 'INVALID_RESPONSE',
-        issues: parsed.error.issues.map((issue) => issue.path.join('.')),
-      },
-    );
+  try {
+    return parseGeminiPriceResponse(text);
+  } catch (error) {
+    if (error instanceof GeminiPriceError) {
+      throw new AppError(502, 'PRICE_PROVIDER_ERROR', error.message, {
+        reason: error.reason,
+        ...(error.details && typeof error.details === 'object' ? error.details : {}),
+      });
+    }
+    throw error;
   }
-
-  if (parsed.data.currency !== 'EUR') {
-    throw new AppError(
-      502,
-      'PRICE_PROVIDER_ERROR',
-      'Gemini lieferte Preise in einer nicht unterstützten Währung.',
-      { reason: 'INVALID_RESPONSE' },
-    );
-  }
-
-  return parsed.data;
 }
 
 function shouldFallBackToTwoStage(error: unknown): boolean {

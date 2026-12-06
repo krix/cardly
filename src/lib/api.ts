@@ -1,6 +1,11 @@
 import { priceReportSchema, type PriceReport, type PriceWindow } from '@shared/schemas/price';
 import { visionResultSchema, type CardIdentity, type VisionResult } from '@shared/schemas/card';
 import { ApiError, type ApiErrorCode } from './errors';
+import {
+  fetchPriceWithGemini,
+  getLocalPriceSource,
+  getLocalPricingModel,
+} from './localPricing';
 import { getLocalGeminiKey, getLocalGeminiModel, identifyWithGemini } from './localVision';
 
 interface ServerErrorBody {
@@ -95,6 +100,17 @@ export async function fetchPrice(
   card: CardIdentity,
   windowDays: PriceWindow,
 ): Promise<PriceReport> {
+  const localKey = getLocalGeminiKey();
+  if (getLocalPriceSource() === 'gemini') {
+    if (!localKey) {
+      throw new ApiError(
+        'PRICE_KEY_MISSING',
+        'Für die Gemini-Preisquelle fehlt ein API-Key in den Einstellungen.',
+      );
+    }
+    return fetchPriceWithGemini(card, windowDays, localKey, getLocalPricingModel());
+  }
+
   if (STATIC_DEMO) {
     const { buildStaticDemoPriceReport } = await import('./staticDemo');
     await demoDelay();
@@ -136,14 +152,27 @@ export interface HealthResponse {
 }
 
 export async function fetchHealth(): Promise<HealthResponse> {
+  const localKey = getLocalGeminiKey();
+  const localPricing =
+    getLocalPriceSource() === 'gemini'
+      ? ({
+          provider: 'gemini' as const,
+          configured: Boolean(localKey),
+          geminiConfigured: Boolean(localKey),
+          ebayConfigured: false,
+          model: getLocalPricingModel(),
+          cache: STATIC_DEMO ? 'lokal' : 'Browser',
+        } satisfies HealthResponse['pricing'])
+      : null;
+
   if (STATIC_DEMO) {
-    const localKey = getLocalGeminiKey();
     return {
       ok: true,
       vision: localKey
         ? { provider: 'gemini', model: getLocalGeminiModel() }
         : { provider: 'demo', model: 'cardly-static-demo' },
-      pricing: { provider: 'demo', ebayConfigured: false, cache: 'statisch' },
+      pricing:
+        localPricing ?? { provider: 'demo', ebayConfigured: false, cache: 'statisch' },
       cache: { entries: 0, ttlSeconds: 86_400 },
     };
   }
@@ -154,13 +183,9 @@ export async function fetchHealth(): Promise<HealthResponse> {
     10_000,
   );
 
-  const localKey = getLocalGeminiKey();
-  if (localKey) {
-    return {
-      ...health,
-      vision: { provider: 'gemini', model: getLocalGeminiModel() },
-    };
-  }
-
-  return health;
+  return {
+    ...health,
+    ...(localKey ? { vision: { provider: 'gemini' as const, model: getLocalGeminiModel() } } : {}),
+    ...(localPricing ? { pricing: localPricing } : {}),
+  };
 }

@@ -14,8 +14,8 @@ const REQUEST_TIMEOUT_MS = 45_000;
 /**
  * Optionaler "Bring your own key"-Modus für rein statisches Hosting.
  * Der Key bleibt in localStorage dieses Browsers und wird ausschließlich für
- * die Bilderkennung direkt an Google gesendet. Preise benötigen weiterhin die
- * Cardly-API, weil eBay-Zugangsdaten serverseitig bleiben müssen.
+ * die Bilderkennung (und optional die Preissuche, siehe localPricing.ts)
+ * direkt an Google gesendet.
  */
 
 export function getLocalGeminiKey(): string | null {

@@ -16,14 +16,24 @@ import {
   MonitorSmartphone,
   Moon,
   RefreshCw,
+  Search,
+  Server,
   ShieldCheck,
   Smartphone,
+  Sparkles,
   Sun,
   Trash2,
 } from 'lucide-react';
 import { db, deleteAllData } from '@/lib/db';
 import { exportCollectionCsv } from '@/lib/csv';
 import { fetchHealth, type HealthResponse } from '@/lib/api';
+import {
+  getLocalPriceSource,
+  getLocalPricingModel,
+  saveLocalPricingModel,
+  setLocalPriceSource,
+  type LocalPriceSource,
+} from '@/lib/localPricing';
 import {
   clearLocalGeminiKey,
   getLocalGeminiKey,
@@ -64,6 +74,8 @@ export function SettingsPage() {
 
   const [geminiKey, setGeminiKey] = useState(() => getLocalGeminiKey() ?? '');
   const [geminiModel, setGeminiModel] = useState(() => getLocalGeminiModel());
+  const [priceSource, setPriceSource] = useState<LocalPriceSource>(() => getLocalPriceSource());
+  const [pricingModel, setPricingModel] = useState(() => getLocalPricingModel());
   const [showKey, setShowKey] = useState(false);
   const [hasStoredKey, setHasStoredKey] = useState(() => Boolean(getLocalGeminiKey()));
   const [keyStatus, setKeyStatus] = useState<'idle' | 'saved' | 'removed'>('idle');
@@ -128,6 +140,17 @@ export function SettingsPage() {
     setKeyError(null);
     setKeyStatus('removed');
     void loadHealth();
+  };
+
+  const handlePriceSourceChange = (source: LocalPriceSource) => {
+    setLocalPriceSource(source);
+    setPriceSource(source);
+    void loadHealth();
+  };
+
+  const handlePricingModelChange = (value: string) => {
+    setPricingModel(value);
+    saveLocalPricingModel(value);
   };
 
   const handleCheckForUpdate = async () => {
@@ -398,6 +421,111 @@ export function SettingsPage() {
         </section>
 
         <section className="rounded-card border border-line bg-surface p-5">
+          <div className="flex items-start gap-3">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <Search className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <h2 className="text-xl">{t('settings.priceSource')}</h2>
+              <p className="mt-1 text-sm leading-relaxed text-muted">
+                {t('settings.priceSourceBody')}
+              </p>
+
+              <div
+                className="mt-4 grid gap-2 sm:grid-cols-2"
+                role="group"
+                aria-label={t('settings.priceSource')}
+              >
+                <button
+                  type="button"
+                  onClick={() => handlePriceSourceChange('auto')}
+                  aria-pressed={priceSource === 'auto'}
+                  className={cn(
+                    'flex min-h-20 flex-col justify-center gap-1 rounded-xl border px-4 py-3 text-left transition-colors',
+                    priceSource === 'auto'
+                      ? 'border-primary bg-primary/10 text-primary'
+                      : 'border-line bg-canvas text-ink hover:bg-surface-2',
+                  )}
+                >
+                  <span className="flex items-center gap-2 text-sm font-bold">
+                    <Server className="h-4 w-4" aria-hidden="true" />
+                    {t('settings.priceSourceAuto')}
+                    {priceSource === 'auto' ? (
+                      <Check className="ml-auto h-4 w-4" aria-hidden="true" />
+                    ) : null}
+                  </span>
+                  <span className="text-xs leading-relaxed text-muted">
+                    {t('settings.priceSourceAutoHint')}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handlePriceSourceChange('gemini')}
+                  aria-pressed={priceSource === 'gemini'}
+                  className={cn(
+                    'flex min-h-20 flex-col justify-center gap-1 rounded-xl border px-4 py-3 text-left transition-colors',
+                    priceSource === 'gemini'
+                      ? 'border-primary bg-primary/10 text-primary'
+                      : 'border-line bg-canvas text-ink hover:bg-surface-2',
+                  )}
+                >
+                  <span className="flex items-center gap-2 text-sm font-bold">
+                    <Sparkles className="h-4 w-4" aria-hidden="true" />
+                    {t('settings.priceSourceGemini')}
+                    {priceSource === 'gemini' ? (
+                      <Check className="ml-auto h-4 w-4" aria-hidden="true" />
+                    ) : null}
+                  </span>
+                  <span className="text-xs leading-relaxed text-muted">
+                    {t('settings.priceSourceGeminiHint')}
+                  </span>
+                </button>
+              </div>
+
+              {priceSource === 'gemini' ? (
+                <div className="mt-4 space-y-4">
+                  <Field
+                    label={t('settings.priceModel')}
+                    htmlFor="gemini-pricing-model"
+                    hint={t('settings.priceModelHint')}
+                  >
+                    <Input
+                      id="gemini-pricing-model"
+                      value={pricingModel}
+                      onChange={(event) => handlePricingModelChange(event.target.value)}
+                      onBlur={() => void loadHealth()}
+                      autoComplete="off"
+                      autoCapitalize="none"
+                      spellCheck={false}
+                      placeholder="gemini-3.8-flash"
+                    />
+                  </Field>
+
+                  {hasStoredKey ? (
+                    <Badge tone="mint">
+                      <Check className="h-3 w-3" aria-hidden="true" />
+                      {t('settings.priceSourceKeyOk')}
+                    </Badge>
+                  ) : (
+                    <p
+                      className="rounded-xl border border-gold/30 bg-gold/10 p-3 text-sm font-bold text-ink"
+                      role="alert"
+                    >
+                      {t('settings.priceSourceKeyMissing')}
+                    </p>
+                  )}
+
+                  <p className="rounded-xl border border-gold/30 bg-gold/10 p-3 text-xs leading-relaxed text-muted">
+                    {t('settings.priceSourceWarning')}
+                  </p>
+                </div>
+              ) : null}
+            </div>
+          </div>
+        </section>
+
+        <section className="rounded-card border border-line bg-surface p-5">
           <div className="flex items-start justify-between gap-3">
             <div>
               <h2 className="text-xl">{t('settings.status')}</h2>
@@ -465,7 +593,11 @@ export function SettingsPage() {
             <div className="flex items-center justify-between gap-3 py-2.5 text-sm">
               <dt className="text-muted">{t('settings.cache')}</dt>
               <dd className="text-xs font-bold">
-                {health ? `${health.cache.entries} · ${Math.round(health.cache.ttlSeconds / 3600)} h` : '–'}
+                {priceSource === 'gemini'
+                  ? t('settings.cacheLocal')
+                  : health
+                    ? `${health.cache.entries} · ${Math.round(health.cache.ttlSeconds / 3600)} h`
+                    : '–'}
               </dd>
             </div>
           </dl>

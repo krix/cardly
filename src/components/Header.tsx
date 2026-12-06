@@ -44,8 +44,10 @@ export function Header() {
               to="/einstellungen"
               className={({ isActive }) =>
                 cn(
-                  'inline-flex h-11 w-11 items-center justify-center rounded-xl text-ink transition-colors hover:bg-surface-2',
-                  isActive && 'bg-surface-2',
+                  'inline-flex h-11 w-11 items-center justify-center rounded-xl transition-colors',
+                  isActive
+                    ? 'bg-primary/10 text-primary'
+                    : 'text-ink hover:bg-surface-2',
                 )
               }
               aria-label={t('nav.settings')}
