@@ -491,7 +491,7 @@ export function SettingsPage() {
           <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p className="flex items-center gap-2 text-xs text-muted">
               <Info className="h-3.5 w-3.5" aria-hidden="true" />
-              {t('settings.version')} {t('app.version')}
+              {t('settings.version')} {__APP_VERSION__}
             </p>
             <Button
               variant="secondary"

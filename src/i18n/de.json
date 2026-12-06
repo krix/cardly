@@ -2,8 +2,7 @@
   "app": {
     "name": "Cardly",
     "tagline": "Karte scannen. Marktwert verstehen.",
-    "privacyShort": "Lokal gespeichert",
-    "version": "0.1.0"
+    "privacyShort": "Lokal gespeichert"
   },
   "nav": {
     "home": "Start",

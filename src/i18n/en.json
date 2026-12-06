@@ -2,8 +2,7 @@
   "app": {
     "name": "Cardly",
     "tagline": "Scan a card. Understand its value.",
-    "privacyShort": "Stored locally",
-    "version": "0.1.0"
+    "privacyShort": "Stored locally"
   },
   "nav": {
     "home": "Home",
