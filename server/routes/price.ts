@@ -1,5 +1,6 @@
 import { Router } from 'express';
 import { priceQuerySchema } from '@shared/schemas/price';
+import { config } from '@server/config';
 import { AppError } from '@server/http/errors';
 import { getPriceReport } from '@server/services/pricing';
 
@@ -18,7 +19,9 @@ priceRouter.post('/', async (request, response) => {
   const report = await getPriceReport(parsed.data.card, parsed.data.windowDays);
 
   console.info(
-    `[price] ${report.provider.id}, ${report.stats?.count ?? 0} Verkäufe, ${Date.now() - startedAt} ms`,
+    `[price] provider=${report.provider.id} mode=${config.pricingMode} ` +
+      `sales=${report.salesCount} sources=${report.sources.length} demo=${report.isDemo} ` +
+      `duration=${Date.now() - startedAt}ms`,
   );
 
   response.setHeader('Cache-Control', 'no-store');

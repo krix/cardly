@@ -147,6 +147,11 @@ export function buildDemoPriceReport(
     samples: [...samples]
       .sort((a, b) => Date.parse(b.soldAt) - Date.parse(a.soldAt))
       .slice(0, 18),
+    sources: [],
+    salesCount: allSamples.length,
+    periodDays: windowDays,
+    askingPriceHint: null,
+    aiEstimated: false,
     confidence: confidenceForStats(stats),
     fetchedAt: new Date().toISOString(),
     isDemo: true,

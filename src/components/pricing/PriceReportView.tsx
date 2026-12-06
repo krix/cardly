@@ -1,6 +1,7 @@
-import { ExternalLink, FlaskConical, Info, ShieldCheck } from 'lucide-react';
+import { ExternalLink, FlaskConical, Info, ScanLine, ShieldCheck, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import type { PriceReport } from '@shared/schemas/price';
+import { Link } from 'react-router-dom';
+import type { PriceReport, PriceSource } from '@shared/schemas/price';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { formatCurrency, formatDate } from '@/lib/format';
@@ -11,6 +12,14 @@ function confidenceTone(confidence: PriceReport['confidence']) {
   if (confidence === 'medium') return 'gold' as const;
   if (confidence === 'low') return 'signal' as const;
   return 'neutral' as const;
+}
+
+function hostname(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return url;
+  }
 }
 
 export function PriceReportView({
@@ -24,24 +33,43 @@ export function PriceReportView({
 }) {
   const { t } = useTranslation();
   const stats = report.stats;
+  const periodDays = report.periodDays ?? report.windowDays;
+  const salesCount = report.salesCount || stats?.count || 0;
 
   if (!stats) {
     return (
       <div className="space-y-4">
+        {report.aiEstimated ? <AiNotice /> : null}
+
         {report.warning ? (
           <div className="rounded-2xl border border-gold/30 bg-gold/10 p-4 text-sm text-ink">
             {report.warning}
           </div>
         ) : null}
         <div className="rounded-card border border-line bg-surface p-6">
-          <h3 className="text-2xl">{t('price.noDataTitle')}</h3>
-          <p className="mt-2 text-sm leading-relaxed text-muted">{t('price.noDataBody')}</p>
+          <div className="flex flex-wrap items-center gap-2">
+            <Badge tone={confidenceTone(report.confidence)}>
+              {t('price.confidence')}: {t(`confidence.${report.confidence}`)}
+            </Badge>
+            <Badge tone="neutral">{t('units.days', { count: periodDays })}</Badge>
+            {report.cached ? <Badge tone="neutral">{t('price.cached')}</Badge> : null}
+            {report.stale ? <Badge tone="signal">{t('price.stale')}</Badge> : null}
+          </div>
+          <h3 className="mt-4 text-2xl">{t('price.tooFewTitle')}</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted">{t('price.tooFewBody')}</p>
           <div className="mt-5 flex flex-wrap gap-2">
             {onRetry ? (
               <Button variant="secondary" onClick={onRetry} loading={retrying}>
                 {t('price.retry')}
               </Button>
             ) : null}
+            <Link
+              to="/scan"
+              className="inline-flex min-h-12 items-center gap-2 rounded-2xl border border-line bg-surface px-4 text-sm font-bold text-ink transition-colors hover:bg-surface-2"
+            >
+              <ScanLine className="h-4 w-4" aria-hidden="true" />
+              {t('price.adjustCard')}
+            </Link>
             <a
               href={report.provider.attributionUrl}
               target="_blank"
@@ -53,6 +81,8 @@ export function PriceReportView({
             </a>
           </div>
         </div>
+
+        <SourcesList sources={report.sources} />
         <SourceNote report={report} />
       </div>
     );
@@ -70,6 +100,8 @@ export function PriceReportView({
         </div>
       ) : null}
 
+      {report.aiEstimated ? <AiNotice /> : null}
+
       <section className="foil card-cut relative overflow-hidden rounded-card border border-line bg-surface p-5 shadow-soft sm:p-7">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
@@ -82,7 +114,7 @@ export function PriceReportView({
             <Badge tone={confidenceTone(report.confidence)}>
               {t('price.confidence')}: {t(`confidence.${report.confidence}`)}
             </Badge>
-            <Badge tone="neutral">{t('units.days', { count: report.windowDays })}</Badge>
+            <Badge tone="neutral">{t('units.days', { count: periodDays })}</Badge>
             {report.cached ? <Badge tone="neutral">{t('price.cached')}</Badge> : null}
             {report.stale ? <Badge tone="signal">{t('price.stale')}</Badge> : null}
           </div>
@@ -95,12 +127,20 @@ export function PriceReportView({
             value={`${formatCurrency(stats.min, report.currency)} – ${formatCurrency(stats.max, report.currency)}`}
             wide
           />
-          <Stat label={t('price.sales')} value={String(stats.count)} />
+          <Stat label={t('price.sales')} value={String(salesCount)} />
           <Stat label={t('price.filtered')} value={String(stats.filteredOut)} />
         </div>
 
+        {report.askingPriceHint ? (
+          <p className="mt-4 rounded-xl border border-line bg-canvas/55 p-3 text-xs leading-relaxed text-muted">
+            <span className="font-bold text-ink">{t('price.askingHint')}: </span>
+            {formatCurrency(report.askingPriceHint, report.currency)}
+          </p>
+        ) : null}
+
         <p className="mt-5 text-xs leading-relaxed text-muted">
-          {formatDate(report.fetchedAt)} · {report.provider.name}
+          {formatDate(report.fetchedAt)} · {report.provider.name} ·{' '}
+          {t('price.evidencedSales', { count: salesCount })}
         </p>
       </section>
 
@@ -108,6 +148,20 @@ export function PriceReportView({
         <div className="flex gap-2 rounded-2xl border border-gold/30 bg-gold/10 p-3.5 text-sm text-ink">
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
           <span>{report.warning}</span>
+        </div>
+      ) : null}
+
+      {report.confidence === 'low' || report.confidence === 'unknown' ? (
+        <div className="rounded-2xl border border-gold/30 bg-gold/10 p-4 text-sm leading-relaxed text-ink">
+          <p className="font-bold">{t('price.lowConfidenceTitle')}</p>
+          <p className="mt-1 text-muted">{t('price.lowConfidenceBody')}</p>
+          <Link
+            to="/scan"
+            className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-xl border border-line bg-surface px-3 text-sm font-bold text-ink transition-colors hover:bg-surface-2"
+          >
+            <ScanLine className="h-4 w-4" aria-hidden="true" />
+            {t('price.adjustCard')}
+          </Link>
         </div>
       ) : null}
 
@@ -136,6 +190,8 @@ export function PriceReportView({
           </div>
         </section>
       ) : null}
+
+      <SourcesList sources={report.sources} />
 
       <section className="rounded-card border border-line bg-surface p-5">
         <div className="flex items-center justify-between gap-3">
@@ -168,7 +224,7 @@ export function PriceReportView({
                       {sample.title}
                     </span>
                     <span className="mt-1 block text-xs text-muted">
-                      {formatDate(sample.soldAt)} · {sample.grading}
+                      {formatDate(sample.soldAt)} · {sample.condition || sample.grading}
                     </span>
                   </span>
                   <span className="tabular shrink-0 text-right text-sm font-extrabold">
@@ -183,6 +239,55 @@ export function PriceReportView({
 
       <SourceNote report={report} onRetry={onRetry} retrying={retrying} />
     </div>
+  );
+}
+
+function AiNotice() {
+  const { t } = useTranslation();
+  return (
+    <div className="flex gap-3 rounded-2xl border border-primary/30 bg-primary/10 p-4 text-sm leading-relaxed text-ink">
+      <Sparkles className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
+      <div>
+        <p className="font-bold">{t('price.aiTitle')}</p>
+        <p className="mt-1 text-muted">{t('price.aiBody')}</p>
+      </div>
+    </div>
+  );
+}
+
+function SourcesList({ sources }: { sources?: PriceSource[] }) {
+  const { t } = useTranslation();
+  if (!sources || sources.length === 0) return null;
+
+  return (
+    <section className="rounded-card border border-line bg-surface p-5">
+      <h3 className="text-xl">{t('price.sourcesTitle')}</h3>
+      <p className="mt-1 text-sm text-muted">{t('price.sourcesBody')}</p>
+      <ul className="mt-3 divide-y divide-line/70">
+        {sources.map((source) => (
+          <li key={`${source.url}-${source.kind}`} className="py-3">
+            <a
+              href={source.url}
+              target="_blank"
+              rel="noreferrer"
+              className="group flex items-start justify-between gap-3"
+            >
+              <span className="min-w-0">
+                <span className="line-clamp-2 text-sm font-bold leading-snug group-hover:text-primary">
+                  {source.title ?? hostname(source.url)}
+                </span>
+                <span className="mt-1 block text-xs text-muted">
+                  {source.kind === 'sold' ? t('price.sourceSold') : t('price.sourceReference')}
+                  {source.date ? ` · ${formatDate(source.date)}` : ''}
+                  {source.condition ? ` · ${source.condition}` : ''}
+                </span>
+              </span>
+              <ExternalLink className="mt-0.5 h-4 w-4 shrink-0 text-muted" aria-hidden="true" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

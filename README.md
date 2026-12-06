@@ -62,13 +62,19 @@ Alle Variablen sind optional; ohne sie startet Cardly im Demo-Modus.
 | `VISION_PROVIDER` | `auto` | `auto`, `anthropic` oder `gemini`. `auto` nutzt Anthropic, sonst Gemini, sonst Demo. |
 | `ANTHROPIC_API_KEY` | – | Aktiviert die Bilderkennung über Anthropic. |
 | `VISION_MODEL` | `claude-sonnet-4-5` | Anthropic-Vision-Modell. |
-| `GEMINI_API_KEY` | – | Aktiviert die Bilderkennung über Google Gemini. |
+| `GEMINI_API_KEY` | – | Aktiviert die Bilderkennung und optional die Gemini-Preissuche. Bleibt ausschließlich serverseitig. |
 | `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini-Vision-Modell. |
-| `PRICE_PROVIDER` | `auto` | `auto`, `demo` oder `ebay`. |
+| `PRICE_PROVIDER` | `auto` | `auto`, `demo`, `ebay`, `gemini` oder `hybrid`. `auto` nutzt eBay, sonst Gemini, sonst Demo. `hybrid` nutzt eBay zuerst und Gemini bei zu wenigen belegten Verkäufen. |
 | `EBAY_CLIENT_ID` / `EBAY_CLIENT_SECRET` | – | eBay-OAuth-App-Credentials. |
 | `EBAY_MARKETPLACE_ID` | `EBAY_DE` | Marktplatz für Marketplace Insights. |
 | `EBAY_OAUTH_SCOPE` | Marketplace-Insights-Scope | OAuth-Scope. |
 | `EBAY_API_BASE` | `https://api.ebay.com` | API-Basis-URL. |
+| `GEMINI_PRICING_MODEL` | `gemini-3.8-flash` | Modell für die Gemini-Preissuche. Separat von `GEMINI_MODEL` (Vision). |
+| `GEMINI_PRICING_STRUCTURED_WITH_TOOLS` | `auto` | `auto`, `on` oder `off`. `auto` kombiniert JSON-Ausgabe und Google Search nur bei Gemini 3/4, sonst automatisch zweistufig. |
+| `GEMINI_PRICING_TEMPERATURE` | `0.1` | Temperatur der Preisabfrage (0–0.2). |
+| `GEMINI_PRICING_TIMEOUT_MS` | `30000` | Timeout pro Gemini-Aufruf. |
+| `GEMINI_PRICING_MAX_RETRIES` | `2` | Retries bei 429/5xx und Netzfehlern mit Backoff (Timeouts werden nicht wiederholt). |
+| `GEMINI_PRICING_MIN_SALES` | `3` | Mindestanzahl belegter Verkäufe für eine Preisschätzung. |
 | `PRICE_CACHE_TTL_SECONDS` | `86400` | Preiscache-TTL (24 h). |
 | `PRICE_CACHE_STALE_SECONDS` | `604800` | Maximales Alter für Stale-Fallback (7 Tage). |
 | `RATE_LIMIT_MAX` | `60` | Requests pro Fenster und IP. |
@@ -81,8 +87,9 @@ Alle Variablen sind optional; ohne sie startet Cardly im Demo-Modus.
 ### Demo-Modus
 
 - Ohne Vision-API-Key (`ANTHROPIC_API_KEY` bzw. `GEMINI_API_KEY`) liefert `/api/identify` eine von vier deterministischen Beispielkarten. Die App markiert das u. a. im Scan, im Formular und im Preisbericht.
-- Ohne eBay-Credentials liefert `/api/price` deterministische synthetische Verkaufsdaten mit `isDemo: true`.
-- Mit `PRICE_PROVIDER=auto` und gesetzten eBay-Credentials wird eBay verwendet; schlägt der Aufruf fehl, fällt die App auf klar gekennzeichnete Demo-Daten zurück.
+- Ohne Preisquelle liefert `/api/price` deterministische synthetische Verkaufsdaten mit `isDemo: true`.
+- Mit `PRICE_PROVIDER=auto` wird eBay verwendet, sofern Credentials gesetzt sind, sonst Gemini, sofern `GEMINI_API_KEY` gesetzt ist, sonst Demo. Schlägt der Aufruf fehl, fällt die App auf klar gekennzeichnete Demo-Daten zurück.
+- Explizite Modi (`ebay`, `gemini`, `hybrid`) liefern bei fehlender Konfiguration einen klaren Fehler statt stiller Demo-Daten.
 
 ### Bilderkennung mit eigenem API-Key
 
@@ -100,6 +107,30 @@ VISION_PROVIDER=gemini
 ```
 
 Alternativ Anthropic mit `ANTHROPIC_API_KEY` und `VISION_PROVIDER=anthropic`. Ohne `VISION_PROVIDER` (`auto`) gewinnt Anthropic, sofern gesetzt, danach Gemini, sonst Demo. Nach dem Ändern den Server neu starten; `/api/health` zeigt den aktiven Provider und das Modell.
+
+### Gemini-Preissuche (Grounding mit Google Search)
+
+Alternativ zu eBay kann Gemini mit dem Tool `google_search` tatsächlich erzielte Verkaufspreise recherchieren. Der Key bleibt **ausschließlich serverseitig** (`GEMINI_API_KEY`) und wird nie in den PWA-Build übernommen.
+
+```bash
+GEMINI_API_KEY=dein-key
+PRICE_PROVIDER=gemini        # oder hybrid
+GEMINI_PRICING_MODEL=gemini-3.8-flash
+```
+
+Ablauf:
+
+1. Gemini sucht per Google Search nach Verkaufsdaten (eBay „Verkauft“, Cardmarket-Verkäufe, seriöse Preisportale).
+2. Die Antwort wird per Zod validiert. Nur Verkäufe mit Datum, Zustand und einer im Grounding tatsächlich belegten URL zählen.
+3. IQR-Ausreißerfilter und Median/Durchschnitt/Min/Max werden im Backend aus den belegten Verkäufen neu berechnet; Modellwerte werden nicht blind übernommen.
+4. Unter `GEMINI_PRICING_MIN_SALES` belegten Verkäufen sind `stats` und alle Preisfelder `null`, die Konfidenz ist `low` oder `unknown`.
+5. Angebotspreise fließen nie in die Statistik ein, sondern höchstens als `askingPriceHint`.
+
+Hinweis zu Modellen: `responseSchema` und `google_search` lassen sich derzeit nur bei Gemini 3/4 kombinieren. Bei anderen Modellen (und bei einem API-Fehler) läuft automatisch der zweistufige Weg: Suche als Freitext, danach JSON-Extraktion ohne Tool. `GEMINI_PRICING_STRUCTURED_WITH_TOOLS=off` erzwingt diesen Weg.
+
+**Kosten:** Grounding mit Google Search wird von Google separat abgerechnet (pro Suchanfrage bzw. nach aktuellem Google-Tarif), zusätzlich fallen Token-Kosten an. Cardly loggt pro Anfrage Dauer, Tokenverbrauch und Anzahl der Suchqueries, aber keine Keys oder vollständigen Prompts. Der 24-h-Cache reduziert Wiederholungsabfragen.
+
+**Grenzen:** Die KI-Schätzung ist keine Garantie. Preise können durch Zustand, Grading, Variante, Sprache, Versand und Nachfrage abweichen. Ohne belegte Quelle wird kein Verkauf gezählt. Ein Timeout liefert `PRICE_TIMEOUT`, ein erschöpftes Kontingent `PRICE_QUOTA`.
 
 ### eBay Marketplace Insights
 
@@ -139,7 +170,7 @@ cardly/
 1. **Scan:** Kamera/Galerie → Canvas-Verkleinerung (max. 1600 px) → JPEG → `POST /api/identify`.
 2. **Erkennung:** Server ruft Anthropic oder Gemini Vision auf (oder Demo) und validiert die Antwort mit Zod. Das Bild wird nur im Arbeitsspeicher verarbeitet, nicht persistiert und nicht geloggt.
 3. **Bestätigung:** Die erkannten Daten werden im `sessionStorage` als Draft gehalten, im Formular korrigiert und erst danach gespeichert.
-4. **Preis:** `POST /api/price` → Provider (Demo/eBay) → Ausreißerfilter und Statistik → 24-h-In-Memory-Cache.
+4. **Preis:** `POST /api/price` → Provider-Kette (Demo/eBay/Gemini, bei `hybrid` eBay → Gemini) → Quellenabgleich, Ausreißerfilter und Statistik → 24-h-In-Memory-Cache.
 5. **Sammlung:** Karte inkl. Bild-Blob und Preis-Snapshots landen in IndexedDB (`cards`, `snapshots`).
 
 ### Preislogik
@@ -148,7 +179,7 @@ cardly/
 - Ab vier Werten greift der IQR-Filter (1,5 × IQR). Bei identischen Quartilen wird die median absolute deviation als robuster Fallback genutzt.
 - Der Filter entfernt nie die komplette Stichprobe.
 - Median und Quartile werden linear interpoliert und auf Cent gerundet.
-- Konfidenz: `none` ohne Daten, `low` unter 5 Verkäufen, `high` ab 12 Verkäufen mit engem IQR, sonst `medium`.
+- Konfidenz: `none`/`unknown` ohne Daten, `low` unter 5 Verkäufen, `high` ab 12 Verkäufen mit engem IQR, sonst `medium`. Bei der Gemini-Preissuche gilt zusätzlich: unter `GEMINI_PRICING_MIN_SALES` belegten Verkäufen bleiben die Preisfelder `null` und die Konfidenz ist `low` oder `unknown`.
 
 ---
 
@@ -194,7 +225,7 @@ Liefert Provider-Status, Cache-Größe und TTL. Wird in den Einstellungen angeze
 }
 ```
 
-Antwort: `{ "report": { "stats": { "median": … }, "provider": { … }, "isDemo": true } }`.
+Antwort: `{ "report": { "provider": { "id": "gemini" }, "stats": { "median": … }, "salesCount": 3, "periodDays": 90, "sources": [{ "url": "…", "kind": "sold" }], "confidence": "medium", "askingPriceHint": null, "aiEstimated": true, "isDemo": false } }`. Ohne belegte Verkäufe ist `stats` `null`, die Preisfelder fehlen und `confidence` ist `low` oder `unknown`. Ein Timeout liefert `PRICE_TIMEOUT`, ein erschöpftes Kontingent `PRICE_QUOTA`.
 
 Fehler verwenden ein einheitliches Format:
 
@@ -208,12 +239,12 @@ Fehler verwenden ein einheitliches Format:
 
 ```bash
 npm run typecheck   # TypeScript strict, Client + Server + Shared
-npm run test        # Vitest: Preisstatistik, Ausreißerfilter, Normalisierung
+npm run test        # Vitest: Preisstatistik, Ausreißerfilter, Normalisierung, Gemini/Grounding
 npm run build       # typecheck + Produktions-Build inkl. Service Worker
 npm run icons       # PWA-/Apple-Icons aus dem SVG-Design neu erzeugen
 ```
 
-Die Unit-Tests decken u. a. Median bei gerader/ungerader Stichprobe, Quartilsinterpolation, IQR- und MAD-Ausreißer, Schutz vor leerer Stichprobe, Konfidenzlogik sowie stabile Karten-Keys und Cache-Keys ab.
+Die Unit-Tests decken u. a. Median bei gerader/ungerader Stichprobe, Quartilsinterpolation, IQR- und MAD-Ausreißer, Schutz vor leerer Stichprobe, Konfidenzlogik, stabile Karten-/Cache-Keys sowie die Gemini-Preisquelle ab: Zod-Validierung, Grounding-Quellen aus beiden Antwortformen, URL-Kanonisierung, Verwerfen nicht belegter Verkäufe, Neuberechnung der Statistik, zweistufiger Fallback und die Hybrid-Kette eBay → Gemini.
 
 `npm audit` läuft ohne offene Schwachstellen. Die Transitivabhängigkeiten `glob` und `minimatch` aus der Build-Toolchain (`vite-plugin-pwa` → `workbox-build`) sind per `overrides` auf gepatchte Versionen gehoben; sie sind nicht Teil des ausgelieferten Browser-Bundles.
 
@@ -290,7 +321,8 @@ Der Express-Server serviert `dist/` und die API unter derselben Origin. Ein sepa
 ## Bekannte Grenzen
 
 - Der Zustand wird nur grob aus dem Foto geschätzt; professionelles Grading ersetzt das nicht.
-- Ohne genehmigten eBay-Zugang bleiben Preise Demo-Daten.
+- Ohne genehmigten eBay-Zugang und ohne serverseitigen `GEMINI_API_KEY` bleiben Preise Demo-Daten.
+- Die Gemini-Preissuche liefert nur so gute Ergebnisse wie die öffentlich auffindbaren Verkaufsdaten. Unter drei belegten Verkäufen wird bewusst kein Preis geschätzt.
 - Der Preiscache ist in-memory und pro Prozess; bei mehreren Instanzen sollte ein gemeinsamer Cache (z. B. Redis) ergänzt werden.
 - Cardmarket ist nicht angebunden.
 - Die Perspektivkorrektur ist bewusst nicht initial enthalten; die Kamera zeigt nur einen Ausrichtungsrahmen.

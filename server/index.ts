@@ -1,5 +1,6 @@
 import { config } from './config';
 import { createApp } from './app';
+import { pricingStatus } from './services/pricing';
 
 const app = createApp();
 
@@ -14,7 +15,11 @@ const server = app.listen(config.PORT, '0.0.0.0', () => {
     console.warn('Hinweis: Kein Vision-API-Key gesetzt – Bilderkennung läuft im Demo-Modus.');
   }
   if (config.pricingMode === 'demo') {
-    console.warn('Hinweis: Keine eBay-Zugangsdaten – Preisabfrage läuft mit Demo-Daten.');
+    console.warn('Hinweis: Keine Preisquelle konfiguriert – Preisabfrage läuft mit Demo-Daten.');
+  } else if (!pricingStatus.configured) {
+    console.warn(
+      `Hinweis: Preisquelle "${config.pricingMode}" ist aktiv, aber nicht konfiguriert. Preisabfragen liefern einen Fehler.`,
+    );
   }
 });
 

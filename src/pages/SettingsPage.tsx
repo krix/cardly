@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useTranslation } from 'react-i18next';
 import {
+  AlertTriangle,
   Check,
   Download,
   ExternalLink,
@@ -434,13 +435,27 @@ export function SettingsPage() {
               <dt className="text-muted">{t('settings.pricing')}</dt>
               <dd>
                 {health ? (
-                  <Badge tone={health.pricing.provider === 'demo' ? 'gold' : 'mint'}>
+                  <Badge
+                    tone={
+                      health.pricing.provider === 'demo'
+                        ? 'gold'
+                        : health.pricing.configured === false
+                          ? 'signal'
+                          : 'mint'
+                    }
+                  >
                     {health.pricing.provider === 'demo' ? (
                       <FlaskConical className="h-3 w-3" aria-hidden="true" />
+                    ) : health.pricing.configured === false ? (
+                      <AlertTriangle className="h-3 w-3" aria-hidden="true" />
                     ) : (
                       <Check className="h-3 w-3" aria-hidden="true" />
                     )}
-                    {health.pricing.provider === 'demo' ? t('settings.demo') : t('settings.live')}
+                    {health.pricing.provider === 'demo'
+                      ? t('settings.demo')
+                      : health.pricing.configured === false
+                        ? t('settings.notConfigured')
+                        : t('settings.live')}
                   </Badge>
                 ) : (
                   <span className="text-xs text-muted">–</span>

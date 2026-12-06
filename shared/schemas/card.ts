@@ -85,6 +85,6 @@ export interface LastPrice {
   providerName: string;
   fetchedAt: string;
   count: number;
-  confidence: 'high' | 'medium' | 'low' | 'none';
+  confidence: 'high' | 'medium' | 'low' | 'unknown' | 'none';
   isDemo: boolean;
 }

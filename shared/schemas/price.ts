@@ -53,6 +53,20 @@ export const priceProviderSchema = z.object({
 
 export type PriceProviderInfo = z.infer<typeof priceProviderSchema>;
 
+export const priceSourceSchema = z.object({
+  url: z.string().url(),
+  title: z.string().optional(),
+  kind: z.enum(['sold', 'asking', 'reference']).default('reference'),
+  platform: z.string().optional(),
+  date: z.string().optional(),
+  condition: z.string().optional(),
+});
+
+export type PriceSource = z.infer<typeof priceSourceSchema>;
+
+export const priceConfidenceSchema = z.enum(['high', 'medium', 'low', 'unknown', 'none']);
+export type PriceConfidence = z.infer<typeof priceConfidenceSchema>;
+
 export const priceReportSchema = z.object({
   cardKey: z.string(),
   provider: priceProviderSchema,
@@ -61,7 +75,12 @@ export const priceReportSchema = z.object({
   stats: priceStatsSchema.nullable(),
   byCondition: z.array(conditionBucketSchema),
   samples: z.array(priceSampleSchema),
-  confidence: z.enum(['high', 'medium', 'low', 'none']),
+  sources: z.array(priceSourceSchema).default([]),
+  confidence: priceConfidenceSchema,
+  salesCount: z.number().int().nonnegative().default(0),
+  periodDays: z.number().int().positive().optional(),
+  askingPriceHint: z.number().nonnegative().nullable().default(null),
+  aiEstimated: z.boolean().default(false),
   fetchedAt: z.string(),
   isDemo: z.boolean(),
   cached: z.boolean().default(false),

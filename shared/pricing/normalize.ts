@@ -35,6 +35,10 @@ export function buildCardKey(card: CardIdentity): string {
     .join('|');
 }
 
+// Bei Änderungen an Prompt, Schema oder Nachbearbeitung erhöhen, damit alte
+// Cache-Einträge nicht weiterverwendet werden.
+export const PRICE_CACHE_VERSION = 'v2';
+
 export function buildCacheKey(
   cardKey: string,
   windowDays: number,
@@ -42,6 +46,7 @@ export function buildCacheKey(
   providerId: string,
 ): string {
   return [
+    PRICE_CACHE_VERSION,
     providerId,
     cardKey,
     `w${windowDays}`,
@@ -74,6 +79,11 @@ export function buildEbaySearchUrl(query: string): string {
     _sop: '13',
   });
   return `https://www.ebay.de/sch/i.html?${params.toString()}`;
+}
+
+export function buildGeminiSearchUrl(query: string): string {
+  const params = new URLSearchParams({ q: query });
+  return `https://www.google.com/search?${params.toString()}`;
 }
 
 export function conditionLabel(card: Pick<CardIdentity, 'grading' | 'conditionEstimate'>): string {

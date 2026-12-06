@@ -17,7 +17,7 @@ const envSchema = z.object({
   GEMINI_API_KEY: optionalString,
   GEMINI_MODEL: z.string().default('gemini-2.5-flash'),
 
-  PRICE_PROVIDER: z.enum(['auto', 'demo', 'ebay']).default('auto'),
+  PRICE_PROVIDER: z.enum(['auto', 'demo', 'ebay', 'gemini', 'hybrid']).default('auto'),
   EBAY_CLIENT_ID: optionalString,
   EBAY_CLIENT_SECRET: optionalString,
   EBAY_MARKETPLACE_ID: z.string().default('EBAY_DE'),
@@ -25,6 +25,13 @@ const envSchema = z.object({
     .string()
     .default('https://api.ebay.com/oauth/api_scope/buy.marketplace.insights'),
   EBAY_API_BASE: z.string().url().default('https://api.ebay.com'),
+
+  GEMINI_PRICING_MODEL: z.string().default('gemini-3.8-flash'),
+  GEMINI_PRICING_STRUCTURED_WITH_TOOLS: z.enum(['auto', 'on', 'off']).default('auto'),
+  GEMINI_PRICING_TEMPERATURE: z.coerce.number().min(0).max(0.2).default(0.1),
+  GEMINI_PRICING_TIMEOUT_MS: z.coerce.number().int().positive().default(30_000),
+  GEMINI_PRICING_MAX_RETRIES: z.coerce.number().int().min(0).max(2).default(2),
+  GEMINI_PRICING_MIN_SALES: z.coerce.number().int().positive().default(3),
 
   PRICE_CACHE_TTL_SECONDS: z.coerce.number().int().positive().default(86_400),
   PRICE_CACHE_STALE_SECONDS: z.coerce.number().int().nonnegative().default(604_800),
@@ -60,14 +67,22 @@ export const config = (() => {
             ? 'gemini'
             : 'demo';
 
+  // Explizite Modi bleiben erhalten, auch wenn Zugangsdaten fehlen. So kann
+  // die Route einen klaren Fehler statt stiller Demo-Daten liefern.
   const pricingMode =
     env.PRICE_PROVIDER === 'demo'
       ? 'demo'
       : env.PRICE_PROVIDER === 'ebay'
         ? 'ebay'
-        : hasEbay
-          ? 'ebay'
-          : 'demo';
+        : env.PRICE_PROVIDER === 'gemini'
+          ? 'gemini'
+          : env.PRICE_PROVIDER === 'hybrid'
+            ? 'hybrid'
+            : hasEbay
+              ? 'ebay'
+              : hasGemini
+                ? 'gemini'
+                : 'demo';
 
   return {
     ...env,

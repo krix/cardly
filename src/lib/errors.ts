@@ -12,6 +12,8 @@ export type ApiErrorCode =
   | 'PRICE_INVALID'
   | 'PRICE_ACCESS_DENIED'
   | 'PRICE_RATE_LIMIT'
+  | 'PRICE_QUOTA'
+  | 'PRICE_TIMEOUT'
   | 'PRICE_PROVIDER_ERROR'
   | 'RATE_LIMITED'
   | 'NOT_FOUND'

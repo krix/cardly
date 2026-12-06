@@ -111,7 +111,7 @@ export async function fetchPrice(
       },
       body: JSON.stringify({ card, windowDays }),
     },
-    30_000,
+    90_000,
   );
 
   const parsed = priceReportSchema.safeParse(body.report);
@@ -124,7 +124,14 @@ export async function fetchPrice(
 export interface HealthResponse {
   ok: boolean;
   vision: { provider: 'anthropic' | 'gemini' | 'demo'; model: string };
-  pricing: { provider: 'demo' | 'ebay'; ebayConfigured: boolean; cache: string };
+  pricing: {
+    provider: 'demo' | 'ebay' | 'gemini' | 'hybrid';
+    configured?: boolean;
+    ebayConfigured: boolean;
+    geminiConfigured?: boolean;
+    model?: string;
+    cache: string;
+  };
   cache: { entries: number; ttlSeconds: number };
 }
 

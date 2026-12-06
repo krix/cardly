@@ -246,6 +246,14 @@ export async function buildEbayPriceReport(
   if (removedOutliers > 0) warnings.push(`${removedOutliers} Preis-Ausreißer gefiltert.`);
   if (rawSamples.length === 0) warnings.push('Für diese Karte wurden keine passenden Verkäufe gefunden.');
 
+  const sources = [...new Set(samples.map((sample) => sample.url).filter((url): url is string => Boolean(url)))]
+    .slice(0, 12)
+    .map((url) => ({
+      url,
+      kind: 'sold' as const,
+      title: 'eBay-Verkauf',
+    }));
+
   return {
     cardKey: buildCardKey(card),
     provider: {
@@ -261,6 +269,11 @@ export async function buildEbayPriceReport(
     samples: [...samples]
       .sort((a, b) => Date.parse(b.soldAt) - Date.parse(a.soldAt))
       .slice(0, 18),
+    sources,
+    salesCount: rawSamples.length,
+    periodDays: windowDays,
+    askingPriceHint: null,
+    aiEstimated: false,
     confidence: confidenceForStats(stats),
     fetchedAt: new Date().toISOString(),
     isDemo: false,
