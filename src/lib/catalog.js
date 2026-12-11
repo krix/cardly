@@ -5,6 +5,7 @@
  * sets/*.json one file per set (season/series) with its checklist.
  */
 const base = import.meta.env.BASE_URL + 'catalog/';
+// GitHub Pages sends max-age=600: revalidate so a new catalog shows up right after a deployment.
 
 let indexPromise;
 const setCache = new Map();
@@ -14,7 +15,7 @@ export function cardId(setId, number) {
 }
 
 export function loadIndex() {
-  indexPromise ??= fetch(base + 'index.json').then((r) => {
+  indexPromise ??= fetch(base + 'index.json', { cache: 'no-cache' }).then((r) => {
     if (!r.ok) throw new Error('Katalog konnte nicht geladen werden.');
     return r.json();
   });
@@ -27,7 +28,7 @@ export async function loadSet(setId) {
       const index = await loadIndex();
       const meta = index.sets.find((s) => s.id === setId);
       if (!meta) throw new Error(`Set ${setId} nicht im Katalog.`);
-      const r = await fetch(base + meta.file);
+      const r = await fetch(base + meta.file, { cache: 'no-cache' });
       if (!r.ok) throw new Error(`Set ${setId} konnte nicht geladen werden.`);
       const set = await r.json();
       const rarities = { ...index.rarities, ...(set.rarities ?? {}) };
