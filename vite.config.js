@@ -32,12 +32,26 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
+        // OpenCV.js (~10 MB) is not precached; it is loaded on the first scan and cached below.
+        globIgnores: ['**/vendor/**'],
         runtimeCaching: [
           {
             // Catalog JSON: use the network when online, fall back to cache offline.
             urlPattern: ({ url }) => url.pathname.includes('/catalog/') && url.pathname.endsWith('.json'),
             handler: 'NetworkFirst',
             options: { cacheName: 'cardly-catalog', networkTimeoutSeconds: 4 }
+          },
+          {
+            // Large scan libraries (OpenCV.js chunk), loaded on demand.
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.includes('/vendor/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'cardly-scan-libs', expiration: { maxEntries: 4 } }
+          },
+          {
+            // Tesseract.js worker, WebAssembly core and language data from jsDelivr.
+            urlPattern: ({ url }) => url.origin === 'https://cdn.jsdelivr.net' && /tesseract/.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'cardly-ocr', expiration: { maxEntries: 20 }, cacheableResponse: { statuses: [0, 200] } }
           },
           {
             // Catalog reference images: cache first, they rarely change.

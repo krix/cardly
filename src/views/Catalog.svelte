@@ -31,7 +31,6 @@
         </li>
       {/each}
     </ul>
-    <p class="hint">Die echte Checkliste wird ergänzt, sobald die Startsaison feststeht.</p>
   {:catch e}
     <p class="error">{e.message}</p>
   {/await}

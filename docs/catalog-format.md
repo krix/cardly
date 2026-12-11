@@ -4,6 +4,8 @@ Der Kartenkatalog liegt als statische JSON-Dateien in `public/catalog/` und wird
 
 Prüfen: `npm run validate:catalog` (läuft auch in der CI).
 
+Die Set-Dateien werden aus einfachen Textlisten in `scripts/data/<id>.txt` erzeugt: `npm run build:catalog`. Das Format steht oben in jeder Textdatei. Korrekturen also dort machen und neu erzeugen.
+
 ## `public/catalog/index.json`
 
 ```json

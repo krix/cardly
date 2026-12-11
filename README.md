@@ -11,8 +11,11 @@ Cardly ist eine Progressive Web App (PWA) zum Verwalten von **Topps Match Attax*
 
 Danach funktioniert die App auch offline.
 
-## Funktionen (Stand Phase 0)
+## Funktionen
 
+- **Kartenscan:** Foto aufnehmen, die App findet die Karte im Bild, schneidet sie entzerrt aus (OpenCV.js) und erkennt Name und Kartennummer auf dem Gerät (Tesseract.js). Treffer bestätigen, fertig. Der Ausschnitt wird als eigenes Kartenbild gespeichert.
+- Optional: schwierige Karten per Gemini erkennen lassen (eigener API-Schlüssel, nur der Kartenausschnitt wird gesendet)
+- Katalog: **Match Attax Bundesliga 2025/26** mit 625 Karten (Basis, Spezial, Icons, Limited Editions, Extras, Trikotkarten)
 - Katalog durchsuchen und Karten mit +/− zur Sammlung hinzufügen (Doppelte werden gezählt)
 - Sammlung gruppieren (Set, Verein, Kartentyp, Seltenheit) und sortieren (Nummer, Name, Wert)
 - Filter „Besitze ich“, „Doppelte“, „Fehlen“ (Fehlliste) und Fortschritt pro Set
@@ -20,11 +23,16 @@ Danach funktioniert die App auch offline.
 - Sicherung als JSON exportieren und importieren (zusammenführen oder ersetzen)
 - Optionaler Gemini-API-Schlüssel, nur lokal gespeichert, nie im Code oder in der Sicherung
 
+## Hinweise zum Scan
+
+- Karte auf einen ruhigen, möglichst dunklen Untergrund legen und von oben fotografieren.
+- Beim ersten Scan lädt die App die Bildverarbeitung (ca. 3,4 MB komprimiert) und die Texterkennung (ca. 5 MB). Danach funktioniert der Scan auch offline.
+- Nicht enthalten: Parallels (Blue, Green, Gold …) und die 24 Autogrammkarten ohne Nummer.
+
 ## Geplant
 
-- **Automatischer Zuschnitt:** Karte im Foto finden und entzerren (OpenCV.js), nur der Zuschnitt geht in die Erkennung.
-- **Kartenerkennung:** Bildähnlichkeit plus OCR der Kartennummer auf dem Gerät, Gemini nur als optionaler Fallback.
-- **Echte Checkliste** der ersten Saison (aktuell nur ein fiktives Demo-Set).
+- Bildähnlichkeit als zweites Erkennungsmerkmal, auf Basis deiner eigenen Scans.
+- Weitere Sets (z. B. UEFA Club Competitions).
 
 ## Entwicklung
 
@@ -33,10 +41,11 @@ npm install
 npm run dev               # Entwicklungsserver
 npm test                  # Tests
 npm run validate:catalog  # Katalog prüfen
+npm run build:catalog     # Set-JSON aus scripts/data/*.txt erzeugen
 npm run build             # Produktions-Build nach dist/
 ```
 
-Tech: Vite, Svelte 5, vite-plugin-pwa (Workbox), Dexie (IndexedDB).
+Tech: Vite, Svelte 5, vite-plugin-pwa (Workbox), Dexie (IndexedDB), OpenCV.js, Tesseract.js.
 
 Katalogformat: [docs/catalog-format.md](docs/catalog-format.md)
 
