@@ -42,6 +42,16 @@ describe('rankCandidates', () => {
     expect(r[0].card.number).toBe('339');
   });
 
+  it('does not offer a card that only shares the number', () => {
+    // A Champions League card: number 63 is Jonathan Burkardt in the Bundesliga set.
+    expect(rankCandidates('63\nErling Haaland\nManchester City', cards)).toEqual([]);
+  });
+
+  it('accepts a number when club or card type confirm it', () => {
+    const r = rankCandidates('63\nEintracht Frankfurt', cards);
+    expect(r.map((x) => x.card.number)).toContain('63');
+  });
+
   it('returns nothing for unrelated text', () => {
     expect(rankCandidates('lorem ipsum dolor', cards)).toEqual([]);
   });

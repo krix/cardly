@@ -9,6 +9,13 @@ const SETS = [
     series: 'Match Attax Bundesliga',
     season: '2025/26',
     note: 'Checkliste nach öffentlichen Angaben (collectosk.com). Autogrammkarten ohne Nummer und Parallels (Blue, Green, Gold …) sind nicht enthalten.'
+  },
+  {
+    id: 'ucc-2025-26',
+    name: 'Champions League 2025/26',
+    series: 'Match Attax UEFA Club Competitions',
+    season: '2025/26',
+    note: 'Checkliste nach öffentlichen Angaben (collectosk.com). Parallels, Autogrammkarten und Medal Winner Relics sind nicht enthalten.'
   }
 ];
 
