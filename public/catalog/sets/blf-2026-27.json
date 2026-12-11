@@ -1,0 +1,3790 @@
+{
+ "formatVersion": 1,
+ "id": "blf-2026-27",
+ "name": "Bundesliga Flagship 2026/27",
+ "series": "Topps Bundesliga Flagship",
+ "season": "2026/27",
+ "note": "Checkliste nach öffentlichen Angaben (collectosk.com, vorläufige Topps-Angabe). Parallels, Golden Spektrum Redemptions, Autogramme und Relics sind nicht enthalten.",
+ "cards": [
+  {
+   "number": "1",
+   "name": "Chrislain Matsima",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "2",
+   "name": "Mert Kömür",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "3",
+   "name": "Alexis Claude-Maurice",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "4",
+   "name": "Marius Wolf",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "5",
+   "name": "Fabian Rieder",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "6",
+   "name": "Noahkai Banks",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "7",
+   "name": "Anton Kade",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "8",
+   "name": "Leopold Querfeld",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "9",
+   "name": "Tom Rothe",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "10",
+   "name": "Ilyas Ansah",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "11",
+   "name": "Oliver Burke",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "12",
+   "name": "Andrej Ilić",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "13",
+   "name": "Josip Juranovic",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "14",
+   "name": "Woo-yeong Jeong",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "15",
+   "name": "Romano Schmid",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "16",
+   "name": "Mitchell Weiser",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "17",
+   "name": "Salim Musah",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "18",
+   "name": "Keke Topp",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "19",
+   "name": "Karim Coulibaly",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "20",
+   "name": "Samuel Mbangula",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "21",
+   "name": "Mick Schmetgens",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "22",
+   "name": "Jens Stage",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "23",
+   "name": "Mathis Albert",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "24",
+   "name": "Nico Schlotterbeck",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "25",
+   "name": "Jobe Bellingham",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "26",
+   "name": "Kauã Prates",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "27",
+   "name": "Serhou Guirassy",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "28",
+   "name": "Justin Lerma",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "29",
+   "name": "Luca Reggiani",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "30",
+   "name": "Samuele Inácio",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "31",
+   "name": "Felix Nmecha",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "32",
+   "name": "Maximilian Beier",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "33",
+   "name": "Lasse Günther",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "34",
+   "name": "Lukas Pinckert",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "35",
+   "name": "Lukas Petkov",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "36",
+   "name": "David Mokwa",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "37",
+   "name": "Francis Onyeka",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "38",
+   "name": "Ritsu Doan",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "39",
+   "name": "Oscar Højlund",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "40",
+   "name": "Younes Ebnoutalib",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "41",
+   "name": "Can Uzun",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "42",
+   "name": "Jonathan Burkardt",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "43",
+   "name": "Keita Kosugi",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "44",
+   "name": "Jean-Matteo Bahoya",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "45",
+   "name": "Matthias Ginter",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "46",
+   "name": "Vincenzo Grifo",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "47",
+   "name": "Derry Scherhant",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "48",
+   "name": "Bruno Ogbus",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "49",
+   "name": "Cyriaque Irié",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "50",
+   "name": "Yuito Suzuki",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "51",
+   "name": "Niklas Beste",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "52",
+   "name": "Philipp Lienhart",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "53",
+   "name": "Patrick Osterhage",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "54",
+   "name": "Jordy Makengo",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "55",
+   "name": "Otto Stange",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "56",
+   "name": "Sambi Lokonga",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "57",
+   "name": "Nicolás Capaldo",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "58",
+   "name": "Nicolai Remberg",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "59",
+   "name": "Rayan Philippe",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "60",
+   "name": "Warmed Omari",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "61",
+   "name": "Kofi Amoako",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "62",
+   "name": "Yannick Eduardo",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "63",
+   "name": "Fisnik Asllani",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "64",
+   "name": "Adam Hložek",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "65",
+   "name": "Wouter Burger",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "66",
+   "name": "Andrej Kramarić",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "67",
+   "name": "Leon Avdullahu",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "68",
+   "name": "Vladimir Coufal",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "69",
+   "name": "Alessandro Vogt",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "70",
+   "name": "Said El Mala",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "71",
+   "name": "Rav van den Berg",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "72",
+   "name": "Ragnar Ache",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "73",
+   "name": "Ísak Jóhannesson",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "74",
+   "name": "Timo Hübers",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "75",
+   "name": "Jan Thielmann",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "76",
+   "name": "Youssoupha Niang",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "77",
+   "name": "Nicolas Seiwald",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "78",
+   "name": "Ayodele Thomas",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "79",
+   "name": "Samba Konaté",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "80",
+   "name": "Christoph Baumgartner",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "81",
+   "name": "Assan Ouédraogo",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "82",
+   "name": "Antonio Nusa",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "83",
+   "name": "Yan Diomande",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "84",
+   "name": "Rômulo Cardoso",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "85",
+   "name": "Abdoul Koné",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "86",
+   "name": "Rocco Reitz",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "87",
+   "name": "Conrad Harder",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "88",
+   "name": "David Raum",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "89",
+   "name": "Kennet Eichhorn",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "90",
+   "name": "Montrell Culbreath",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "91",
+   "name": "Robert Andrich",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "92",
+   "name": "Axel Tape",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "93",
+   "name": "Ernest Poku",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "94",
+   "name": "Malik Tillman",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "95",
+   "name": "Ibrahim Maza",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "96",
+   "name": "Exequiel Palacios",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "97",
+   "name": "Christian Kofane",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "98",
+   "name": "Edmond Tapsoba",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "99",
+   "name": "Kaishu Sano",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "100",
+   "name": "Nadiem Amiri",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "101",
+   "name": "Eric Martel",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "102",
+   "name": "Lennard Maloney",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "103",
+   "name": "Jae-sung Lee",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "104",
+   "name": "Kacper Potulski",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "105",
+   "name": "Phillip Tietz",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "106",
+   "name": "Kevin Stöger",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "107",
+   "name": "Hugo Bolin",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "108",
+   "name": "Wael Mohya",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "109",
+   "name": "Tim Kleindienst",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "110",
+   "name": "Iaia Manco Danfa",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "111",
+   "name": "Franck Honorat",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "112",
+   "name": "Shuto Machino",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "113",
+   "name": "Robin Hack",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "114",
+   "name": "Cassiano Kiala",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "115",
+   "name": "Jonathan Tah",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "116",
+   "name": "Maycon Cardozo",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "117",
+   "name": "Michael Olise",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "118",
+   "name": "Jamal Musiala",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "119",
+   "name": "Lennart Karl",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "120",
+   "name": "Luis Díaz",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "121",
+   "name": "Harry Kane",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "122",
+   "name": "Joshua Kimmich",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "123",
+   "name": "Tom Bischof",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "124",
+   "name": "Felix Götze",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "125",
+   "name": "Laurin Curda",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "126",
+   "name": "Luka Duric",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "127",
+   "name": "Santiago Castañeda",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "128",
+   "name": "Steffen Tigges",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "129",
+   "name": "Stefano Marino",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "130",
+   "name": "Mertcan Ayhan",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "131",
+   "name": "Soufiane El-Faouzi",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "132",
+   "name": "Adil Aouchiche",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "133",
+   "name": "Dejan Ljubicic",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "134",
+   "name": "Timo Becker",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "135",
+   "name": "Kenan Karaman",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "136",
+   "name": "Junior Adamu",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "137",
+   "name": "Chema",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "138",
+   "name": "Angelo Stiller",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "139",
+   "name": "Finn Jeltsch",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "140",
+   "name": "Bilal El Khannouss",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "141",
+   "name": "Deniz Undav",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "142",
+   "name": "Jamie Leweling",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "143",
+   "name": "Dennis Seimen",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "144",
+   "name": "Josha Vagnoman",
+   "type": "Bundesliga",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "145",
+   "name": "Ezechiel Banzuzi",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "146",
+   "name": "Lennart Karl",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "147",
+   "name": "Yan Diomande",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "148",
+   "name": "Andrija Maksimović",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "149",
+   "name": "Said El Mala",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "150",
+   "name": "Fisnik Asllani",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "151",
+   "name": "Alexander Røssing-Lelesiit",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "152",
+   "name": "Jeanuël Belocian",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "153",
+   "name": "Finn Jeltsch",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "154",
+   "name": "Wouter Burger",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "155",
+   "name": "Christian Kofane",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "156",
+   "name": "Rômulo Cardoso",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "157",
+   "name": "Chema",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "158",
+   "name": "Noah Darvich",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "159",
+   "name": "Karim Coulibaly",
+   "type": "Future Stars",
+   "rarity": "common",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "160",
+   "name": "Paul Seguin",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Hertha BSC"
+  },
+  {
+   "number": "161",
+   "name": "Josip Brekalo",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Hertha BSC"
+  },
+  {
+   "number": "162",
+   "name": "Joel Grodowski",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "DSC Arminia Bielefeld"
+  },
+  {
+   "number": "163",
+   "name": "Marius Wörl",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "DSC Arminia Bielefeld"
+  },
+  {
+   "number": "164",
+   "name": "Maximilian Wittek",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "VfL Bochum 1848"
+  },
+  {
+   "number": "165",
+   "name": "Mats Pannewig",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "VfL Bochum 1848"
+  },
+  {
+   "number": "166",
+   "name": "Mehmet Aydin",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Braunschweig"
+  },
+  {
+   "number": "167",
+   "name": "Max Marie",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Eintracht Braunschweig"
+  },
+  {
+   "number": "168",
+   "name": "Tolcay Ciğerci",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "FC Energie Cottbus"
+  },
+  {
+   "number": "169",
+   "name": "Erik Engelhardt",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "FC Energie Cottbus"
+  },
+  {
+   "number": "170",
+   "name": "Fabian Nürnberger",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "SV Darmstadt 98"
+  },
+  {
+   "number": "171",
+   "name": "Patric Pfeiffer",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "SV Darmstadt 98"
+  },
+  {
+   "number": "172",
+   "name": "Niklas Hauptmann",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "SG Dynamo Dresden"
+  },
+  {
+   "number": "173",
+   "name": "Christoph Daferner",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "SG Dynamo Dresden"
+  },
+  {
+   "number": "174",
+   "name": "Shinta Appelkamp",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "SpVgg Greuther Fürth"
+  },
+  {
+   "number": "175",
+   "name": "Maximilian Dietz",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "SpVgg Greuther Fürth"
+  },
+  {
+   "number": "176",
+   "name": "Hayate Matsuda",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Hannover 96"
+  },
+  {
+   "number": "177",
+   "name": "Benjamin Källman",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Hannover 96"
+  },
+  {
+   "number": "178",
+   "name": "Patrick Mainka",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Heidenheim 1846"
+  },
+  {
+   "number": "179",
+   "name": "Tim Siersleben",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Heidenheim 1846"
+  },
+  {
+   "number": "180",
+   "name": "Naatan Skyttä",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Kaiserslautern"
+  },
+  {
+   "number": "181",
+   "name": "Mika Haas",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Kaiserslautern"
+  },
+  {
+   "number": "182",
+   "name": "Rafael Pinto Pedrosa",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Karlsruher SC"
+  },
+  {
+   "number": "183",
+   "name": "Marvin Wanitzek",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Karlsruher SC"
+  },
+  {
+   "number": "184",
+   "name": "Alexander Bernhardsson",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Holstein Kiel"
+  },
+  {
+   "number": "185",
+   "name": "Jonas Therkelsen",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "Holstein Kiel"
+  },
+  {
+   "number": "186",
+   "name": "Mateusz Zukowski",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Magdeburg"
+  },
+  {
+   "number": "187",
+   "name": "Doyoung Yoon",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Magdeburg"
+  },
+  {
+   "number": "188",
+   "name": "Julian Justvan",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Nürnberg"
+  },
+  {
+   "number": "189",
+   "name": "Winners Osawe",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "1. FC Nürnberg"
+  },
+  {
+   "number": "190",
+   "name": "Jannik Müller",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "VfL Osnabrück"
+  },
+  {
+   "number": "191",
+   "name": "Robin Meißner",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "VfL Osnabrück"
+  },
+  {
+   "number": "192",
+   "name": "Jackson Irvine",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "FC St. Pauli"
+  },
+  {
+   "number": "193",
+   "name": "Martijn Kaars",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "FC St. Pauli"
+  },
+  {
+   "number": "194",
+   "name": "Aaron Zehnter",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "VfL Wolfsburg"
+  },
+  {
+   "number": "195",
+   "name": "Dženan Pejčinović",
+   "type": "2. Bundesliga",
+   "rarity": "common",
+   "club": "VfL Wolfsburg"
+  },
+  {
+   "number": "196",
+   "name": "FC Bayern München",
+   "type": "League Leaders",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "197",
+   "name": "Harry Kane",
+   "type": "League Leaders",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "198",
+   "name": "Michael Olise",
+   "type": "League Leaders",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "199",
+   "name": "Gregor Kobel",
+   "type": "League Leaders",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "200",
+   "name": "Yan Diomande",
+   "type": "League Leaders",
+   "rarity": "common",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "AK-01",
+   "name": "Can Uzun",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "AK-02",
+   "name": "Yan Diomande",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "AK-03",
+   "name": "Michael Olise",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "AK-04",
+   "name": "Harry Kane",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "AK-05",
+   "name": "Ibrahim Maza",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "AK-06",
+   "name": "Florian Wirtz",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "AK-07",
+   "name": "Erling Haaland",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "AK-08",
+   "name": "Arjen Robben",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "AK-09",
+   "name": "Uwe Seeler",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "AK-10",
+   "name": "Franz Beckenbauer",
+   "type": "All Kings",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BM-01",
+   "name": "Keven Schlotterbeck",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "BM-02",
+   "name": "Ilyas Ansah",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "BM-03",
+   "name": "Jens Stage",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "BM-04",
+   "name": "Ramy Bensebaini",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "BM-05",
+   "name": "Younes Ebnoutalib",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "BM-06",
+   "name": "Farès Chaïbi",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "BM-07",
+   "name": "Bruno Ogbus",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "BM-08",
+   "name": "Fabio Baldé",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "BM-09",
+   "name": "Lasse Günther",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "BM-10",
+   "name": "Robin Hranáč",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "BM-11",
+   "name": "Jan Thielmann",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "BM-12",
+   "name": "El Chadaille Bitshiabu",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "BM-13",
+   "name": "David Raum",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "BM-14",
+   "name": "Ezechiel Banzuzi",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "BM-15",
+   "name": "Tim Oermann",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "BM-16",
+   "name": "Axel Tape",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "BM-17",
+   "name": "Martin Terrier",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "BM-18",
+   "name": "Shuto Machino",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "BM-19",
+   "name": "Josip Stanišić",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BM-20",
+   "name": "Ismael Saibari",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BM-21",
+   "name": "Lennart Karl",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BM-22",
+   "name": "Nikola Katic",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "BM-23",
+   "name": "Atakan Karazor",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "BM-24",
+   "name": "Noah Darvich",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "BM-25",
+   "name": "Mattes Hansen",
+   "type": "Beast Mode",
+   "rarity": "special",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "BE-01",
+   "name": "Anton Kade",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "BE-02",
+   "name": "Mert Kömür",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "BE-03",
+   "name": "Leopold Querfeld",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "BE-04",
+   "name": "Ilyas Ansah",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "BE-05",
+   "name": "Salim Musah",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "BE-06",
+   "name": "Samuel Mbangula",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "BE-07",
+   "name": "Felix Nmecha",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "BE-08",
+   "name": "Jobe Bellingham",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "BE-09",
+   "name": "Joane Gadou",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "BE-10",
+   "name": "Keita Kosugi",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "BE-11",
+   "name": "Ayoube Amaimouni-Echghouyab",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "BE-12",
+   "name": "Yuito Suzuki",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "BE-13",
+   "name": "Cyriaque Irié",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "BE-14",
+   "name": "Sambi Lokonga",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "BE-15",
+   "name": "Otto Stange",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "BE-16",
+   "name": "Fredi Bobic",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "BE-17",
+   "name": "Dedê",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "BE-18",
+   "name": "Alessandro Vogt",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "BE-19",
+   "name": "Tim Lemperle",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "BE-20",
+   "name": "Fynn Schenten",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "BE-21",
+   "name": "Jan Thielmann",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "BE-22",
+   "name": "Samba Konaté",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "BE-23",
+   "name": "Assan Ouédraogo",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "BE-24",
+   "name": "Conrad Harder",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "BE-25",
+   "name": "Aleix García",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "BE-26",
+   "name": "Francis Onyeka",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "BE-27",
+   "name": "Eliesse Ben Seghir",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "BE-28",
+   "name": "Otto Ruoppi",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "BE-29",
+   "name": "Kacper Potulski",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "BE-30",
+   "name": "Hugo Bolin",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "BE-31",
+   "name": "Jens Castrop",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "BE-32",
+   "name": "Tom Bischof",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BE-33",
+   "name": "Aleksandar Pavlović",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BE-34",
+   "name": "Nathaniel Brown",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BE-35",
+   "name": "Kenan Karaman",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "BE-36",
+   "name": "Timo Becker",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "BE-37",
+   "name": "Dennis Seimen",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "BE-38",
+   "name": "Jeremy Arévalo",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "BE-39",
+   "name": "Mika Baur",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "BE-40",
+   "name": "Yildiray Bastürk",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "VfL Bochum 1848"
+  },
+  {
+   "number": "BE-41",
+   "name": "Johan Micoud",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "BE-42",
+   "name": "Marco Bode",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "BE-43",
+   "name": "Stefan Effenberg",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "BE-44",
+   "name": "Papiss Demba Cissé",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "BE-45",
+   "name": "Alexander Meier",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "BE-46",
+   "name": "Manfred Kaltz",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "BE-47",
+   "name": "Michael Zorc",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "BE-48",
+   "name": "Marcelo Bordon",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "BE-49",
+   "name": "Emile Mpenza",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "BE-50",
+   "name": "Oliver Kahn",
+   "type": "Black Edge",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "CI-01",
+   "name": "Chrislain Matsima",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "CI-02",
+   "name": "Derrick Köhn",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "CI-03",
+   "name": "Jens Stage",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "CI-04",
+   "name": "Carney Chukwuemeka",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "CI-05",
+   "name": "Ritsu Doan",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "CI-06",
+   "name": "Derry Scherhant",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "CI-07",
+   "name": "Miro Muheim",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "CI-08",
+   "name": "Manuel Neuer",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "CI-09",
+   "name": "Mats Rots",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "CI-10",
+   "name": "Ragnar Ache",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "CI-11",
+   "name": "Christoph Baumgartner",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "CI-12",
+   "name": "Eliesse Ben Seghir",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "CI-13",
+   "name": "Kaishu Sano",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "CI-14",
+   "name": "Tim Kleindienst",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "CI-15",
+   "name": "Jamal Musiala",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "CI-16",
+   "name": "Satoshi Tanaka",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "CI-17",
+   "name": "Bilal El Khannouss",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "CI-18",
+   "name": "Kennedy Okpala",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "CI-19",
+   "name": "Lukas Podolski",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "CI-20",
+   "name": "Lincoln",
+   "type": "Chrome Icons",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "DR-01",
+   "name": "Justin Lerma",
+   "type": "Diamond Rookies",
+   "rarity": "superRare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "DR-02",
+   "name": "Samuele Inácio",
+   "type": "Diamond Rookies",
+   "rarity": "superRare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "DR-03",
+   "name": "Montrell Culbreath",
+   "type": "Diamond Rookies",
+   "rarity": "superRare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "DR-04",
+   "name": "Ayodele Thomas",
+   "type": "Diamond Rookies",
+   "rarity": "superRare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "DR-05",
+   "name": "Kennet Eichhorn",
+   "type": "Diamond Rookies",
+   "rarity": "superRare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "GG-01",
+   "name": "Dimitrios Giannoulis",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "GG-02",
+   "name": "Leopold Querfeld",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "GG-03",
+   "name": "Karim Coulibaly",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "GG-04",
+   "name": "Waldemar Anton",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "GG-05",
+   "name": "Jobe Bellingham",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "GG-06",
+   "name": "Arthur Theate",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "GG-07",
+   "name": "Ellyes Skhiri",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "GG-08",
+   "name": "Warmed Omari",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "GG-09",
+   "name": "Bakery Jatta",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "GG-10",
+   "name": "David Mokwa",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "GG-11",
+   "name": "Bernardo",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "GG-12",
+   "name": "Wouter Burger",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "GG-13",
+   "name": "Ísak Jóhannesson",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "GG-14",
+   "name": "Castello Lukeba",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "GG-15",
+   "name": "Willi Orban",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "GG-16",
+   "name": "Edmond Tapsoba",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "GG-17",
+   "name": "Exequiel Palacios",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "GG-18",
+   "name": "Kaishu Sano",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "GG-19",
+   "name": "Kevin Diks",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "GG-20",
+   "name": "Konrad Laimer",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "GG-21",
+   "name": "Dayot Upamecano",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "GG-22",
+   "name": "Adil Aouchiche",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "GG-23",
+   "name": "Ramon Hendriks",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "GG-24",
+   "name": "Ermedin Demirović",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "GG-25",
+   "name": "Santiago Castañeda",
+   "type": "Global Gladiators",
+   "rarity": "special",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "GS-01",
+   "name": "Alexis Claude-Maurice",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "GS-02",
+   "name": "Andrej Ilić",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "GS-03",
+   "name": "Marco Grüll",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "GS-04",
+   "name": "Mussa Kaba",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "GS-05",
+   "name": "Jonathan Burkardt",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "GS-06",
+   "name": "Rihito Yamamoto",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "GS-07",
+   "name": "Rayan Philippe",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "GS-08",
+   "name": "Tony Yeboah",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "GS-09",
+   "name": "Fisnik Asllani",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "GS-10",
+   "name": "Rav van den Berg",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "GS-11",
+   "name": "Antonio Nusa",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "GS-12",
+   "name": "Afonso Moreira",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "GS-13",
+   "name": "Benedict Hollerbach",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "GS-14",
+   "name": "Jens Castrop",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "GS-15",
+   "name": "Luis Díaz",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "GS-16",
+   "name": "Klaas-Jan Huntelaar",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "GS-17",
+   "name": "Maximilian Mittelstädt",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "GS-18",
+   "name": "Laurin Curda",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "GS-19",
+   "name": "Dieter Müller",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "GS-20",
+   "name": "Erich Beer",
+   "type": "Golden Spektrum",
+   "rarity": "superRare",
+   "club": "Hertha BSC"
+  },
+  {
+   "number": "HP-01",
+   "name": "Maycon Cardozo",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "HP-02",
+   "name": "Kauã Prates",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "HP-03",
+   "name": "Maximilian Beier",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "HP-04",
+   "name": "Mathis Albert",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "HP-05",
+   "name": "Nnamdi Collins",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "HP-06",
+   "name": "Hugo Larsson",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "HP-07",
+   "name": "Vincenzo Grifo",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "HP-08",
+   "name": "Alexander Røssing-Lelesiit",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "HP-09",
+   "name": "Luis Engelns",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "HP-10",
+   "name": "Bambasé Conté",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "HP-11",
+   "name": "Rômulo Cardoso",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "HP-12",
+   "name": "Andrija Maksimović",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "HP-13",
+   "name": "Kerim Alajbegović",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "HP-14",
+   "name": "Ernest Poku",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "HP-15",
+   "name": "Nadiem Amiri",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "HP-16",
+   "name": "Lennart Karl",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "HP-17",
+   "name": "Joshua Kimmich",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "HP-18",
+   "name": "David Santos Daiber",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "HP-19",
+   "name": "Finn Jeltsch",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "HP-20",
+   "name": "Mirza Ćatović",
+   "type": "Home Pitch",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "KT-01",
+   "name": "Chrislain Matsima",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "KT-02",
+   "name": "Felix Agu",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "KT-03",
+   "name": "Samuel Mbangula",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "KT-04",
+   "name": "Kauã Prates",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "KT-05",
+   "name": "Justin Lerma",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "KT-06",
+   "name": "Luca Reggiani",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "KT-07",
+   "name": "Ayoube Amaimouni-Echghouyab",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "KT-08",
+   "name": "Rihito Yamamoto",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "KT-09",
+   "name": "Oscar Højlund",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "KT-10",
+   "name": "Cyriaque Irié",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "KT-11",
+   "name": "Sambi Lokonga",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "KT-12",
+   "name": "Jean-Luc Dompé",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "KT-13",
+   "name": "Tim Lemperle",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "KT-14",
+   "name": "Alessandro Vogt",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "KT-15",
+   "name": "Said El Mala",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "KT-16",
+   "name": "Suleman Sani",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "KT-17",
+   "name": "Abdoul Koné",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "KT-18",
+   "name": "Jeremiah Mensah",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "KT-19",
+   "name": "Malik Tillman",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "KT-20",
+   "name": "Cassiano Kiala",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "KT-21",
+   "name": "Harry Kane",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "KT-22",
+   "name": "Michael Olise",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "KT-23",
+   "name": "Mirza Ćatović",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "KT-24",
+   "name": "Noah Darvich",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "KT-25",
+   "name": "Ruben Müller",
+   "type": "Kinetic",
+   "rarity": "special",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "LE-01",
+   "name": "Han-Noah Massengo",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "LE-02",
+   "name": "Rani Khedira",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "LE-03",
+   "name": "Mitchell Weiser",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "LE-04",
+   "name": "Maximilian Beier",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "LE-05",
+   "name": "Younes Ebnoutalib",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "LE-06",
+   "name": "Matthias Ginter",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "LE-07",
+   "name": "Yussuf Poulsen",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "LE-08",
+   "name": "Thimothée Atouba",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "LE-09",
+   "name": "Tim Lemperle",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "LE-10",
+   "name": "Lukas Podolski",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "LE-11",
+   "name": "Johan Bakayoko",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "LE-12",
+   "name": "Jarell Quansah",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "LE-13",
+   "name": "Linus Güther",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "LE-14",
+   "name": "Berti Vogts",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "LE-15",
+   "name": "Jonathan Tah",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "LE-16",
+   "name": "Ebbe Sand",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "LE-17",
+   "name": "Chris Führich",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "LE-18",
+   "name": "Sven Michel",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "LE-19",
+   "name": "Marek Mintál",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "1. FC Nürnberg"
+  },
+  {
+   "number": "LE-20",
+   "name": "Theofanis Gekas",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "VfL Bochum 1848"
+  },
+  {
+   "number": "MW-01",
+   "name": "Noahkai Banks",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "MW-02",
+   "name": "Robin Fellhauer",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "MW-03",
+   "name": "Livan Burcu",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "MW-04",
+   "name": "Marco Friedl",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "MW-05",
+   "name": "Senne Lynen",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "MW-06",
+   "name": "Gregor Kobel",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "MW-07",
+   "name": "Julian Ryerson",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "MW-08",
+   "name": "Serhou Guirassy",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "MW-09",
+   "name": "Kaua Santos",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "MW-10",
+   "name": "Oscar Højlund",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "MW-11",
+   "name": "Maximilian Eggestein",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "MW-12",
+   "name": "Matthias Ginter",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "MW-13",
+   "name": "Igor Matanovic",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "MW-14",
+   "name": "Nicolai Remberg",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "MW-15",
+   "name": "Nicolás Capaldo",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "MW-16",
+   "name": "Lukas Petkov",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "MW-17",
+   "name": "Oliver Baumann",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "MW-18",
+   "name": "Adam Hložek",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "MW-19",
+   "name": "Jahmai Simpson-Pusey",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "MW-20",
+   "name": "Marius Bülter",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "MW-21",
+   "name": "Nicolas Seiwald",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "MW-22",
+   "name": "Antonio Nusa",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "MW-23",
+   "name": "Johan Bakayoko",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "MW-24",
+   "name": "Robert Andrich",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "MW-25",
+   "name": "Malik Tillman",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "MW-26",
+   "name": "Martin Terrier",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "MW-27",
+   "name": "Jae-sung Lee",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "MW-28",
+   "name": "Anthony Caci",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "MW-29",
+   "name": "Lukas Ullrich",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "MW-30",
+   "name": "Tim Kleindienst",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "MW-31",
+   "name": "Josip Stanišić",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "MW-32",
+   "name": "Aleksandar Pavlović",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "MW-33",
+   "name": "Luis Díaz",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "MW-34",
+   "name": "Soufiane El-Faouzi",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "MW-35",
+   "name": "Dejan Ljubicic",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "MW-36",
+   "name": "Jamie Leweling",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "MW-37",
+   "name": "Josha Vagnoman",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "MW-38",
+   "name": "Nikolas Nartey",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "MW-39",
+   "name": "Stefano Marino",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "MW-40",
+   "name": "Sebastian Klaas",
+   "type": "Matchwinner",
+   "rarity": "special",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "OF-01",
+   "name": "Justin Njinmah",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "OF-02",
+   "name": "Carney Chukwuemeka",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "OF-03",
+   "name": "Farès Chaïbi",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "OF-04",
+   "name": "Kofi Amoako",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "OF-05",
+   "name": "Andrej Kramarić",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "OF-06",
+   "name": "Ísak Jóhannesson",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "OF-07",
+   "name": "Rômulo Cardoso",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "OF-08",
+   "name": "Ibrahim Maza",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "OF-09",
+   "name": "Nadiem Amiri",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "OF-10",
+   "name": "Giovanni Reyna",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "OF-11",
+   "name": "Joshua Kimmich",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "OF-12",
+   "name": "Julian Ryerson",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "OF-13",
+   "name": "Angelo Stiller",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "OF-14",
+   "name": "Philipp Lienhart",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "OF-15",
+   "name": "Fabian Rieder",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "FC Augsburg"
+  },
+  {
+   "number": "OF-16",
+   "name": "Aljoscha Kemlein",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "1. FC Union Berlin"
+  },
+  {
+   "number": "OF-17",
+   "name": "Niklas Beste",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "OF-18",
+   "name": "Dejan Ljubicic",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "OF-19",
+   "name": "Steffen Tigges",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "SC Paderborn"
+  },
+  {
+   "number": "OF-20",
+   "name": "Benjamin Henrichs",
+   "type": "On Fire",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "PT-01",
+   "name": "Luis Díaz",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "PT-02",
+   "name": "Mathis Albert",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "PT-03",
+   "name": "Ayodele Thomas",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "PT-04",
+   "name": "Montrell Culbreath",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "PT-05",
+   "name": "Keita Kosugi",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "PT-06",
+   "name": "Ramon Hendriks",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "PT-07",
+   "name": "Yannick Eduardo",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "PT-08",
+   "name": "Cajetan Lenz",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "PT-09",
+   "name": "Sambi Lokonga",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "PT-10",
+   "name": "Jamal Musiala",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "PT-11",
+   "name": "Kennet Eichhorn",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "PT-12",
+   "name": "Nadiem Amiri",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "PT-13",
+   "name": "Yan Diomande",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "PT-14",
+   "name": "Jamie Leweling",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "PT-15",
+   "name": "Malik Tillman",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "PT-16",
+   "name": "Marvin Dills",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "PT-17",
+   "name": "Samuele Inácio",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "PT-18",
+   "name": "Mertcan Ayhan",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "PT-19",
+   "name": "Francis Onyeka",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "PT-20",
+   "name": "Maycon Cardozo",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "PT-21",
+   "name": "Fisnik Asllani",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "PT-22",
+   "name": "Assan Ouédraogo",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "PT-23",
+   "name": "Christian Kofane",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "PT-24",
+   "name": "Love Arrhov",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "PT-25",
+   "name": "Said El Mala",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "PT-26",
+   "name": "Jarell Quansah",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "PT-27",
+   "name": "Lennart Karl",
+   "type": "Prime Time",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "SB-01",
+   "name": "Nico Schlotterbeck",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "SB-02",
+   "name": "Robin Koch",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "SB-03",
+   "name": "Can Uzun",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "SB-04",
+   "name": "Said El Mala",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "1. FC Köln"
+  },
+  {
+   "number": "SB-05",
+   "name": "Yan Diomande",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "SB-06",
+   "name": "Nadiem Amiri",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "1. FSV Mainz 05"
+  },
+  {
+   "number": "SB-07",
+   "name": "Michael Olise",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "SB-08",
+   "name": "Deniz Undav",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "SB-09",
+   "name": "Ismael Saibari",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "SB-10",
+   "name": "Aleix García",
+   "type": "Stars of the Bundesliga",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "TF-01",
+   "name": "Uwe Seeler",
+   "type": "Tifo",
+   "rarity": "superRare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "TF-02",
+   "name": "Michael Olise",
+   "type": "Tifo",
+   "rarity": "superRare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "TF-03",
+   "name": "Samuele Inácio",
+   "type": "Tifo",
+   "rarity": "superRare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "UBM-01",
+   "name": "Jens Stage",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "SV Werder Bremen"
+  },
+  {
+   "number": "UBM-02",
+   "name": "Ramy Bensebaini",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "UBM-03",
+   "name": "Younes Ebnoutalib",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "UBM-04",
+   "name": "Fabio Baldé",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "UBM-05",
+   "name": "David Raum",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "UBM-06",
+   "name": "Tim Oermann",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "UBM-07",
+   "name": "Shuto Machino",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "Borussia Mönchengladbach"
+  },
+  {
+   "number": "UBM-08",
+   "name": "Ismael Saibari",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "UBM-09",
+   "name": "Nikola Katic",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "FC Schalke 04"
+  },
+  {
+   "number": "UBM-10",
+   "name": "Noah Darvich",
+   "type": "Ultra Beast Mode",
+   "rarity": "superRare",
+   "club": "SV Elversberg"
+  },
+  {
+   "number": "VS-01",
+   "name": "Felix Nmecha",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "VS-02",
+   "name": "Jean-Matteo Bahoya",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "VS-03",
+   "name": "Derry Scherhant",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "SC Freiburg"
+  },
+  {
+   "number": "VS-04",
+   "name": "Otto Stange",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "Hamburger SV"
+  },
+  {
+   "number": "VS-05",
+   "name": "Yannick Eduardo",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "TSG 1899 Hoffenheim"
+  },
+  {
+   "number": "VS-06",
+   "name": "Christian Kofane",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "VS-07",
+   "name": "Lennart Karl",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "VS-08",
+   "name": "Chema",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "VS-09",
+   "name": "Tidiam Gomis",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "RB Leipzig"
+  },
+  {
+   "number": "VS-10",
+   "name": "Phillip Tietz",
+   "type": "Vision",
+   "rarity": "rare",
+   "club": "1. FSV Mainz 05"
+  }
+ ]
+}

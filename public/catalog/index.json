@@ -49,6 +49,13 @@
       "series": "Match Attax UEFA Club Competitions",
       "season": "2026/27",
       "file": "sets/ucc-2026-27.json"
+    },
+    {
+      "id": "blf-2026-27",
+      "name": "Bundesliga Flagship 2026/27",
+      "series": "Topps Bundesliga Flagship",
+      "season": "2026/27",
+      "file": "sets/blf-2026-27.json"
     }
   ]
 }

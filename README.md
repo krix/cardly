@@ -15,7 +15,7 @@ Danach funktioniert die App auch offline.
 
 - **Kartenscan:** Foto aufnehmen, die App findet die Karte im Bild, schneidet sie entzerrt aus (OpenCV.js) und erkennt Name und Kartennummer auf dem Gerät (Tesseract.js). Treffer bestätigen, fertig. Der Ausschnitt wird als eigenes Kartenbild gespeichert.
 - Optional: schwierige Karten per Gemini erkennen lassen (eigener API-Schlüssel, nur der Kartenausschnitt wird gesendet)
-- Katalog: **Match Attax Bundesliga 2025/26** (625 Karten), **Champions League / UEFA Club Competitions 2025/26** (705 Karten) und **2026/27** (559 Karten, Checkliste noch vorläufig)
+- Katalog: **Match Attax Bundesliga 2025/26** (625 Karten), **Champions League / UEFA Club Competitions 2025/26** (705 Karten) und **2026/27** (559 Karten, Checkliste noch vorläufig) sowie **Topps Bundesliga Flagship 2026/27** (540 Karten, vorläufig)
 - Katalog durchsuchen und Karten mit +/− zur Sammlung hinzufügen (Doppelte werden gezählt)
 - Sammlung gruppieren (Set, Verein, Kartentyp, Seltenheit) und sortieren (Nummer, Name, Wert)
 - Filter „Besitze ich“, „Doppelte“, „Fehlen“ (Fehlliste) und Fortschritt pro Set

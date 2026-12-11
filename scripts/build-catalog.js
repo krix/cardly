@@ -23,6 +23,13 @@ const SETS = [
     series: 'Match Attax UEFA Club Competitions',
     season: '2026/27',
     note: 'Checkliste nach öffentlichen Angaben (checklistinsider.com, dort noch als vorläufig markiert). Parallels und Autogramme sind nicht enthalten.'
+  },
+  {
+    id: 'blf-2026-27',
+    name: 'Bundesliga Flagship 2026/27',
+    series: 'Topps Bundesliga Flagship',
+    season: '2026/27',
+    note: 'Checkliste nach öffentlichen Angaben (collectosk.com, vorläufige Topps-Angabe). Parallels, Golden Spektrum Redemptions, Autogramme und Relics sind nicht enthalten.'
   }
 ];
 
