@@ -45,6 +45,26 @@ describe('findCardQuad', () => {
     img.delete(); out.delete();
   });
 
+  for (const deg of [45, 85, 135, 172, -60]) {
+    it(`crops a card rotated by ${deg}° (card fills the crop)`, () => {
+      const cx = 600, cy = 450, w = 480, h = 670, r = (deg * Math.PI) / 180;
+      const corners = [[-w, -h], [w, -h], [w, h], [-w, h]].map(([x, y]) => ({
+        x: Math.round(cx + (x * Math.cos(r) - y * Math.sin(r)) / 2),
+        y: Math.round(cy + (x * Math.sin(r) + y * Math.cos(r)) / 2)
+      }));
+      const img = syntheticPhoto(corners);
+      const quad = findCardQuad(cv, img);
+      expect(quad).not.toBeNull();
+      const out = warpCard(cv, img, quad);
+      // Sample a 5x5 grid inside the crop: every point must be card, not background.
+      for (let i = 1; i <= 5; i++) for (let j = 1; j <= 5; j++) {
+        const px = out.ucharPtr(Math.round((out.rows * j) / 6), Math.round((out.cols * i) / 6));
+        expect(px[0]).toBeGreaterThan(150);
+      }
+      img.delete(); out.delete();
+    });
+  }
+
   it('returns null when there is no card', () => {
     const img = new cv.Mat(600, 800, cv.CV_8UC4, new cv.Scalar(40, 45, 50, 255));
     expect(findCardQuad(cv, img)).toBeNull();

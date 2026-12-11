@@ -23,21 +23,31 @@ export async function cropPhoto(photo) {
 }
 
 /**
- * Reads the crop and ranks catalog cards. Tries the crop upside down too
- * if the upright reading gives no confident match.
+ * Picks the better of two readings (upright vs. turned 180°): a catalog match
+ * wins; without one, the reading that looks more like real text wins.
+ */
+export function betterReading(a, b) {
+  const sa = a.ranked[0]?.score ?? 0;
+  const sb = b.ranked[0]?.score ?? 0;
+  if (Math.abs(sa - sb) >= 1) return sa > sb ? a : b;
+  return b.quality > a.quality ? b : a;
+}
+
+/**
+ * Reads the crop in both orientations (the crop can't know which way is up
+ * when the card lay sideways or upside down) and ranks catalog cards.
  * @param onStep optional progress callback(text)
  */
 export async function recognize(crop, cards, onStep = () => {}) {
   onStep('Lese Text auf der Karte …');
-  let best = null;
-  for (const [i, canvas] of [crop, null].entries()) {
-    const c = canvas ?? rotate180(crop);
-    const { text } = await readText(c);
-    const ranked = rankCandidates(text, cards);
-    const top = ranked[0]?.score ?? 0;
-    if (!best || top > (best.ranked[0]?.score ?? 0)) best = { text, ranked, rotated: i === 1, canvas: c };
-    if (isConfident(ranked)) break;
-    if (i === 0) onStep('Versuche die Karte gedreht …');
+  const read = async (canvas, rotated) => {
+    const { text, quality } = await readText(canvas);
+    return { text, quality, ranked: rankCandidates(text, cards), rotated, canvas };
+  };
+  let best = await read(crop, false);
+  if (!isConfident(best.ranked)) {
+    onStep('Prüfe, ob die Karte auf dem Kopf steht …');
+    best = betterReading(best, await read(rotate180(crop), true));
   }
   return { ...best, confident: isConfident(best.ranked) };
 }

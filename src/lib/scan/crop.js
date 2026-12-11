@@ -10,11 +10,18 @@ export const CARD_W = 630;
 export const CARD_H = 880;
 const DETECT_MAX = 900; // detection runs on a downscaled copy
 
-/** Orders 4 points as top-left, top-right, bottom-right, bottom-left. */
+/**
+ * Orders 4 points clockwise as top-left, top-right, bottom-right, bottom-left.
+ * Sorting by angle around the centre also works for cards rotated by ~45°,
+ * where sorting by x+y / y-x picks the same point twice.
+ */
 export function orderCorners(pts) {
-  const bySum = [...pts].sort((a, b) => a.x + a.y - (b.x + b.y));
-  const byDiff = [...pts].sort((a, b) => a.y - a.x - (b.y - b.x));
-  return [bySum[0], byDiff[0], bySum[3], byDiff[3]];
+  const cx = pts.reduce((s, p) => s + p.x, 0) / pts.length;
+  const cy = pts.reduce((s, p) => s + p.y, 0) / pts.length;
+  const sorted = [...pts].sort((a, b) => Math.atan2(a.y - cy, a.x - cx) - Math.atan2(b.y - cy, b.x - cx));
+  let start = 0;
+  sorted.forEach((p, i) => { if (p.x + p.y < sorted[start].x + sorted[start].y) start = i; });
+  return [...sorted.slice(start), ...sorted.slice(0, start)];
 }
 
 const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
