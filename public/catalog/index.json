@@ -49,14 +49,6 @@
       "series": "Match Attax UEFA Club Competitions",
       "season": "2026/27",
       "file": "sets/ucc-2026-27.json"
-    },
-    {
-      "id": "demo",
-      "name": "Demo-Set (fiktiv)",
-      "series": "Demo",
-      "season": "Demo",
-      "file": "sets/demo.json",
-      "demo": true
     }
   ]
 }
