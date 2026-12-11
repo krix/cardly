@@ -1,4 +1,5 @@
 <script>
+  import Art from '../components/Art.svelte';
   import { loadSet } from '../lib/catalog.js';
   import { changeCount, updateItem, latestScan } from '../lib/db.js';
   import { ownedItems } from '../lib/stores.js';
@@ -42,7 +43,7 @@
 
     <div class="detail">
       <div class="card-image">
-        {#if card.image}<img src={card.image} alt={card.name} />{:else if scanUrl}<img src={scanUrl} alt={'Eigener Scan: ' + card.name} />{:else}<span>Kein Bild</span>{/if}
+        {#if card.image}<img src={card.image} alt={card.name} />{:else if scanUrl}<img src={scanUrl} alt={'Eigener Scan: ' + card.name} />{:else}<Art name="cardback" class="cardback" /><span class="no-image">Kein Bild</span>{/if}
       </div>
       <dl>
         {#if card.club}<dt>Verein</dt><dd>{card.club}</dd>{/if}

@@ -4,6 +4,8 @@
   import { enrich, groupCards, summarize, GROUPS, SORTS, FILTERS } from '../lib/grouping.js';
   import { formatEuro } from '../lib/value.js';
   import CardRow from './CardRow.svelte';
+  import PageHero from '../components/PageHero.svelte';
+  import Art from '../components/Art.svelte';
 
   const saved = JSON.parse(localStorage.getItem('cardly.view') ?? '{}');
   let group = $state(saved.group ?? 'set');
@@ -26,7 +28,7 @@
   );
 </script>
 
-<header><h1>Meine Sammlung</h1></header>
+<PageHero title="Meine Sammlung" subtitle="Karten, Doppelte und Lücken" art="collection" />
 
 {#if error}
   <p class="error">{error}</p>
@@ -78,8 +80,11 @@
   {:else}
     <div class="empty">
       {#if filter === 'owned'}
+        <Art name="empty" class="empty-art" />
         <p>Noch keine Karten in der Sammlung.</p>
-        <p><a class="button" href="#/catalog">Karten im Katalog hinzufügen</a></p>
+        <p class="muted">Scanne deine erste Karte oder hake sie im Katalog ab.</p>
+        <p><a class="button" href="#/scan">Karte scannen</a></p>
+        <p><a class="button secondary" href="#/catalog">Karten im Katalog hinzufügen</a></p>
       {:else}
         <p class="muted">Keine Karten für diesen Filter.</p>
       {/if}

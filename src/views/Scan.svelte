@@ -1,4 +1,5 @@
 <script>
+  import PageHero from '../components/PageHero.svelte';
   import { loadAllSets } from '../lib/catalog.js';
   import { changeCount, getSetting, saveScan } from '../lib/db.js';
   import { rankCandidates, isConfident } from '../lib/scan/match.js';
@@ -145,7 +146,7 @@
   }
 </script>
 
-<header><h1>Karte scannen</h1></header>
+<PageHero title="Karte scannen" subtitle="Foto machen, die App erkennt sie" art="scan" />
 
 {#if phase === 'idle'}
   <section class="panel scan-actions">
