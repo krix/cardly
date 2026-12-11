@@ -1,7 +1,7 @@
 <script>
   import { loadAllSets } from '../lib/catalog.js';
   import { changeCount, getSetting, saveScan } from '../lib/db.js';
-  import { rankCandidates } from '../lib/scan/match.js';
+  import { rankCandidates, isConfident } from '../lib/scan/match.js';
   import { identifyWithGemini, geminiToText, DEFAULT_GEMINI_MODEL } from '../lib/scan/gemini.js';
 
   // idle → working → result → added
@@ -80,6 +80,29 @@
     }
   }
 
+  // Turn the crop by 180° and read it again (if the automatic orientation was wrong).
+  async function rotateAndRetry() {
+    if (!cropCanvas) return;
+    error = '';
+    phase = 'working';
+    try {
+      const { rotate180, readText } = await import('../lib/scan/ocr.js');
+      const turned = rotate180(cropCanvas);
+      step = 'Lese die gedrehte Karte …';
+      const { text } = await readText(turned);
+      cropCanvas = turned;
+      if (cropUrl) URL.revokeObjectURL(cropUrl);
+      cropUrl = URL.createObjectURL(await toBlob(turned));
+      ocrText = text;
+      candidates = rankCandidates(text, allCards);
+      confident = isConfident(candidates);
+      selected = confident ? candidates[0].card : null;
+    } catch (err) {
+      error = 'Lesen fehlgeschlagen: ' + (err?.message ?? err);
+    }
+    phase = 'result';
+  }
+
   function toBlob(canvas) {
     return new Promise((r) => canvas.toBlob(r, 'image/jpeg', 0.85));
   }
@@ -143,7 +166,10 @@
 {:else if phase === 'result'}
   <section class="scan-result">
     {#if cropUrl}
-      <img class="scan-crop" src={cropUrl} alt="Ausgeschnittene Karte" />
+      <div>
+        <img class="scan-crop" src={cropUrl} alt="Ausgeschnittene Karte" />
+        <button class="linklike" onclick={rotateAndRetry}>↻ Steht auf dem Kopf? Drehen</button>
+      </div>
     {/if}
     <div class="scan-side">
       {#if !cropFound}
