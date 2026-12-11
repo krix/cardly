@@ -12,11 +12,15 @@
     <span class="num">{card.number}</span>
     <span class="info">
       <span class="name">{card.name}</span>
-      <span class="meta">{card.club ?? ''}{card.club && card.type ? ' · ' : ''}{card.type ?? ''}</span>
+      {#if showButtons}
+        <span class="meta"><span class="value-inline">{formatEuro(value.value)}{value.source === 'rarity' ? '*' : ''}</span>{card.club || card.type ? ' · ' : ''}{card.club ?? ''}{card.club && card.type ? ' · ' : ''}{card.type ?? ''}</span>
+      {:else}
+        <span class="meta">{card.club ?? ''}{card.club && card.type ? ' · ' : ''}{card.type ?? ''}</span>
+      {/if}
     </span>
-    <span class="value" title={value.source === 'manual' ? 'Eigener Preis' : 'Schätzung nach Seltenheit'}>
+    {#if !showButtons}<span class="value" title={value.source === 'manual' ? 'Eigener Preis' : 'Schätzung nach Seltenheit'}>
       {formatEuro(value.value)}{value.source === 'rarity' ? '*' : ''}
-    </span>
+    </span>{/if}
   </a>
   {#if showButtons}
     <span class="counter">

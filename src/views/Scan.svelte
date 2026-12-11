@@ -148,7 +148,7 @@
 <header><h1>Karte scannen</h1></header>
 
 {#if phase === 'idle'}
-  <section class="panel">
+  <section class="panel scan-actions">
     <p>Leg die Karte auf einen ruhigen, möglichst einfarbigen Untergrund und fotografiere sie von oben. Die App schneidet die Karte automatisch aus und erkennt sie auf dem Gerät.</p>
     <label class="button">
       Foto aufnehmen
@@ -238,7 +238,7 @@
   <section class="panel">
     <p class="success">„{added.card.name}“ ({added.card.number}) hinzugefügt. Du hast sie jetzt {added.count}×.</p>
     {#if cropUrl}<img class="scan-crop small" src={cropUrl} alt="" />{/if}
-    <div>
+    <div class="scan-actions">
       <label class="button">
         Nächste Karte
         <input type="file" accept="image/*" capture="environment" onchange={onFile} hidden />

@@ -15,6 +15,8 @@
   ];
 </script>
 
+<div class="statusbar-bg" aria-hidden="true"></div>
+
 <main>
   {#if route.name === 'catalog'}
     <Catalog setId={route.params[0]} />

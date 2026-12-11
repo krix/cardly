@@ -23,9 +23,11 @@
 <style>
   .update-banner {
     position: fixed;
-    left: 12px;
-    right: 12px;
-    bottom: calc(72px + env(safe-area-inset-bottom));
+    left: calc(var(--sa-left) + 12px);
+    right: calc(var(--sa-right) + 12px);
+    bottom: calc(var(--tabbar-h) + var(--sa-bottom) + 10px);
+    max-width: 696px;
+    margin: 0 auto;
     z-index: 50;
     display: flex;
     align-items: center;
@@ -43,7 +45,9 @@
     color: var(--accent-ink);
     border: 0;
     border-radius: 8px;
-    padding: 8px 14px;
+    min-height: 44px;
+    padding: 10px 16px;
+    font: inherit;
     font-weight: 600;
     white-space: nowrap;
   }
