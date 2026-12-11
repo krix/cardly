@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "currency": "EUR",
+  "rarities": {
+    "common": { "label": "Basis", "order": 0, "estimate": 0.05 },
+    "special": { "label": "Spezial", "order": 1, "estimate": 0.3 },
+    "rare": { "label": "Limited Edition", "order": 2, "estimate": 2.0 },
+    "superRare": { "label": "100 Club / Man of the Match", "order": 3, "estimate": 5.0 },
+    "ultraRare": { "label": "Ultra selten", "order": 4, "estimate": 20.0 }
+  },
+  "sets": [
+    {
+      "id": "demo",
+      "name": "Demo-Set (fiktiv)",
+      "series": "Demo",
+      "season": "Demo",
+      "file": "sets/demo.json",
+      "demo": true
+    }
+  ]
+}
