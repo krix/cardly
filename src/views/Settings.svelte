@@ -1,15 +1,18 @@
 <script>
   import { downloadBackup, restoreBackup } from '../lib/backup.js';
   import { getSetting, setSetting } from '../lib/db.js';
+  import { DEFAULT_GEMINI_MODEL } from '../lib/scan/gemini.js';
 
   let message = $state('');
   let error = $state('');
   let mode = $state('merge');
   let apiKey = $state('');
+  let model = $state('');
   let keySaved = $state(false);
   let storage = $state(null);
 
   getSetting('geminiApiKey').then((k) => { apiKey = k ?? ''; keySaved = !!k; });
+  getSetting('geminiModel').then((m) => (model = m ?? ''));
   navigator.storage?.estimate?.().then((s) => (storage = s));
 
   async function exportBackup() {
@@ -39,6 +42,7 @@
 
   async function saveKey() {
     await setSetting('geminiApiKey', apiKey.trim());
+    await setSetting('geminiModel', model.trim());
     keySaved = !!apiKey.trim();
     message = keySaved ? 'Schlüssel gespeichert (nur auf diesem Gerät).' : 'Schlüssel entfernt.';
   }
@@ -68,10 +72,14 @@
 <section class="panel">
   <h2>Gemini (optional)</h2>
   <p class="muted">
-    Wird später nur genutzt, wenn die Erkennung auf dem Gerät unsicher ist. Der Schlüssel bleibt auf diesem
+    Beim Scannen erscheint dann der Knopf „Mit Gemini erkennen“ für Karten, die auf dem Gerät nicht sicher
+    erkannt werden. Dabei wird nur der Kartenausschnitt an Google geschickt. Der Schlüssel bleibt auf diesem
     Gerät und ist nicht Teil der Sicherung.
   </p>
   <input type="password" autocomplete="off" placeholder="API-Schlüssel" bind:value={apiKey} />
+  <label>Modell (leer = {DEFAULT_GEMINI_MODEL})
+    <input type="text" autocomplete="off" placeholder={DEFAULT_GEMINI_MODEL} bind:value={model} />
+  </label>
   <button class="button secondary" onclick={saveKey}>{keySaved ? 'Aktualisieren' : 'Speichern'}</button>
 </section>
 

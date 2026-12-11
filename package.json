@@ -4,14 +4,18 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/copy-vendor.js",
     "dev": "vite",
+    "prebuild": "node scripts/copy-vendor.js",
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "validate:catalog": "node scripts/validate-catalog.js"
+    "validate:catalog": "node scripts/validate-catalog.js",
+    "build:catalog": "node scripts/build-catalog.js"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@techstark/opencv-js": "^4.10.0-release.1",
     "fake-indexeddb": "^6.2.9",
     "svelte": "^5.60.2",
     "vite": "^8.4.2",
@@ -19,6 +23,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "dexie": "^4.4.7"
+    "dexie": "^4.4.7",
+    "tesseract.js": "^7.0.0"
   }
 }

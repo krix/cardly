@@ -96,3 +96,17 @@ dd { margin: 0; }
 .tabbar a { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 8px 0; font-size: 0.72rem; color: var(--muted); text-decoration: none; }
 .tabbar a.active { color: var(--accent); }
 .tabbar .icon { font-size: 1.25rem; line-height: 1.3; }
+
+/* Scan */
+.scan-working { display: flex; align-items: center; gap: 12px; }
+.spinner { width: 28px; height: 28px; border-radius: 50%; border: 3px solid var(--surface-2); border-top-color: var(--accent); animation: spin 0.9s linear infinite; flex: none; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.scan-result { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 12px; align-items: start; margin-top: 8px; }
+.scan-crop { width: 100%; border-radius: 10px; display: block; box-shadow: 0 4px 16px rgb(0 0 0 / 0.4); }
+.scan-crop.small { max-width: 160px; margin: 8px 0; }
+.candidates { display: flex; flex-direction: column; gap: 6px; margin-bottom: 6px; }
+.candidate { width: 100%; display: flex; gap: 10px; align-items: center; text-align: left; padding: 8px 10px; margin-bottom: 6px; background: var(--surface); color: var(--text); border: 2px solid transparent; }
+.candidate.active { border-color: var(--accent); }
+.linklike { background: none; color: var(--accent); padding: 6px 0; display: block; }
+.ocr-text { white-space: pre-wrap; font-size: 0.75rem; color: var(--muted); background: var(--bg); padding: 8px; border-radius: 8px; max-height: 200px; overflow: auto; }
+@media (max-width: 420px) { .scan-result { grid-template-columns: 1fr; } .scan-crop { max-width: 260px; margin: 0 auto; } }

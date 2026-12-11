@@ -1,0 +1,706 @@
+# Topps Match Attax Bundesliga 2025/26 – Checkliste (Quelle: öffentliche Checkliste auf collectosk.com, Stand Dez. 2026)
+# Format: "@ <Kartentyp> | <rarity> [| logo]" startet einen Abschnitt, "% <Verein>" setzt den Verein für folgende Zeilen.
+# Kartenzeile: "<Nummer> <Name> (<Verein>)". Ohne Klammer gilt der aktuelle Verein (bei logo: der Name selbst).
+# Erzeugen: node scripts/build-catalog.js
+
+@ Vereinswappen | common | logo
+1 FC Augsburg
+2 1. FC Union Berlin
+3 SV Werder Bremen
+4 Borussia Dortmund
+5 Eintracht Frankfurt
+6 SC Freiburg
+7 Hamburger SV
+8 1. FC Heidenheim 1846
+9 TSG 1899 Hoffenheim
+10 1. FC Köln
+11 RB Leipzig
+12 Bayer 04 Leverkusen
+13 1. FSV Mainz 05
+14 Borussia Mönchengladbach
+15 FC Bayern München
+16 FC St. Pauli
+17 VfB Stuttgart
+18 VfL Wolfsburg
+
+@ Spieler | common
+% FC Augsburg
+19 Finn Dahmen
+20 Keven Schlotterbeck
+21 Noahkai Banks
+22 Henri Koudossou
+23 Mert Kömür
+24 Arne Maier
+25 Elvis Rexhbecaj
+26 Alexis Claude-Maurice
+27 Phillip Tietz
+% 1. FC Union Berlin
+28 Leopold Querfeld
+29 Tom Rothe
+30 Lucas Tousart
+31 András Schäfer
+32 László Bénes
+33 Robert Skov
+34 Tim Skarke
+35 Ilyas Ansah
+36 Marin Ljubičić
+% SV Werder Bremen
+37 Michael Zetterer
+38 Amos Pieper
+39 Felix Agu
+40 Julián Malatini
+41 Romano Schmid
+42 Senne Lynen
+43 Isak Hansen-Aarøen
+44 Justin Njinmah
+45 Keke Topp
+% Borussia Dortmund
+46 Niklas Süle
+47 Julian Ryerson
+48 Ramy Bensebaini
+49 Felix Nmecha
+50 Pascal Groß
+51 Jobe Bellingham
+52 Cole Campbell
+53 Karim Adeyemi
+54 Julien Duranville
+% Eintracht Frankfurt
+55 Kevin Trapp
+56 Nnamdi Collins
+57 Rasmus Kristensen
+58 Nathaniel Brown
+59 Elias Baum
+60 Paxten Aaronson
+61 Ansgar Knauff
+62 Elye Wahi
+63 Jonathan Burkardt
+% SC Freiburg
+64 Noah Atubolu
+65 Philipp Lienhart
+66 Jordy Makengo
+67 Merlin Röhl
+68 Maximilian Eggestein
+69 Jan-Niklas Beste
+70 Cyriaque Irié
+71 Michael Gregoritsch
+72 Eren Sami Dinkçi
+% Hamburger SV
+73 Daniel Heuer Fernandes
+74 Aboubaka Soumahoro
+75 William Mikelbrencis
+76 Silvan Hefti
+77 Jordan Torunarigha
+78 Jonas Meffert
+79 Nicolai Remberg
+80 Immanuel Pherai
+81 Jean-Luc Dompé
+% 1. FC Heidenheim 1846
+82 Kevin Müller
+83 Benedikt Gimber
+84 Omar Traoré
+85 Patrick Mainka
+86 Marnon Busch
+87 Tim Siersleben
+88 Niklas Dorsch
+89 Maximilian Breunig
+90 Budu Zivzivadze
+% TSG 1899 Hoffenheim
+91 Oliver Baumann
+92 Arthur Chaves
+93 Ozan Kabak
+94 Bernardo
+95 Muhammed Damar
+96 Grischa Prömel
+97 Leon Avdullahu
+98 Fisnik Asllani
+99 Max Moerstedt
+% 1. FC Köln
+100 Marvin Schwäbe
+101 Leart Paqarada
+102 Timo Hübers
+103 Dominique Heintz
+104 Jusuf Gazibegović
+105 Jan Thielmann
+106 Said El Mala
+107 Ragnar Ache
+108 Luca Waldschmidt
+% RB Leipzig
+109 Maarten Vandevoordt
+110 Benjamin Henrichs
+111 El Chadaille Bitshiabu
+112 Arthur Vermeeren
+113 Christoph Baumgartner
+114 Assan Ouédraogo
+115 Xavi Simons
+116 Antonio Nusa
+117 Benjamin Šeško
+% Bayer 04 Leverkusen
+118 Mark Flekken
+119 Piero Hincapié
+120 Arthur
+121 Jeanuël Belocian
+122 Axel Tape
+123 Exequiel Palacios
+124 Amine Adli
+125 Martin Terrier
+126 Victor Boniface
+% 1. FSV Mainz 05
+127 Robin Zentner
+128 Maxim Dal
+129 Maxim Leitsch
+130 Silvan Widmer
+131 Lennard Maloney
+132 Nikolas Veratschnig
+133 Hyun-seok Hong
+134 Benedict Hollerbach
+135 Armindo Sieb
+% Borussia Mönchengladbach
+136 Moritz Nicolas
+137 Joe Scally
+138 Marvin Friedrich
+139 Luca Netz
+140 Fabio Chiarodia
+141 Jens Castrop
+142 Nathan Ngoumou
+143 Tim Kleindienst
+144 Shiō Fukuda
+% FC Bayern München
+145 Raphaël Guerreiro
+146 Kim Minjae
+147 Hiroki Ito
+148 Josip Stanišić
+149 João Palhinha
+150 Konrad Laimer
+151 Tom Bischof
+152 Serge Gnabry
+153 Kingsley Coman
+% FC St. Pauli
+154 Hauke Wahl
+155 Manolis Saliakas
+156 David Nemeth
+157 Lars Ritzka
+158 Joel Chima Fujita
+159 Connor Metcalfe
+160 Ricky-Jade Jones
+161 Danel Sinani
+162 Scott Banks
+% VfB Stuttgart
+163 Alexander Nübel
+164 Jeff Chabot
+165 Lorenz Assignon
+166 Ameen Al-Dakhil
+167 Luca Jaquez
+168 Yannik Keitel
+169 Enzo Millot
+170 Jamie Leweling
+171 Nick Woltemade
+% VfL Wolfsburg
+172 Kamil Grabara
+173 Konstantinos Koulierakis
+174 Kilian Fischer
+175 Joakim Maehle
+176 Patrick Wimmer
+177 Mattias Svanberg
+178 Vinícius Souza
+179 Bence Dardai
+180 Andreas Skov Olsen
+
+@ Game Changer | common
+181 Dimitrios Giannoulis (FC Augsburg)
+182 Aljoscha Kemlein (1. FC Union Berlin)
+183 Marco Grüll (SV Werder Bremen)
+184 Marcel Sabitzer (Borussia Dortmund)
+185 Can Uzun (Eintracht Frankfurt)
+186 Vincenzo Grifo (SC Freiburg)
+187 Ransford Königsdörffer (Hamburger SV)
+188 Marvin Pieringer (1. FC Heidenheim 1846)
+189 David Mokwa (TSG 1899 Hoffenheim)
+190 Jakub Kamiński (1. FC Köln)
+191 David Raum (RB Leipzig)
+192 Granit Xhaka (Bayer 04 Leverkusen)
+193 Paul Nebel (1. FSV Mainz 05)
+194 Rocco Reitz (Borussia Mönchengladbach)
+195 Harry Kane (FC Bayern München)
+196 Oladapo Afolayan (FC St. Pauli)
+197 Deniz Undav (VfB Stuttgart)
+198 Jonas Wind (VfL Wolfsburg)
+
+@ International Stars | common
+199 Han-Noah Massengo (FC Augsburg)
+200 Josip Juranovic (1. FC Union Berlin)
+201 Jens Stage (SV Werder Bremen)
+202 Daniel Svensson (Borussia Dortmund)
+203 Arthur Theate (Eintracht Frankfurt)
+204 Junior Adamu (SC Freiburg)
+205 Daniel Elfadli (Hamburger SV)
+206 Mathias Honsak (1. FC Heidenheim 1846)
+207 Alexander Prass (TSG 1899 Hoffenheim)
+208 Joël Schmied (1. FC Köln)
+209 Nicolas Seiwald (RB Leipzig)
+210 Ibrahim Maza (Bayer 04 Leverkusen)
+211 Lee Jae-sung (1. FSV Mainz 05)
+212 Ko Itakura (Borussia Mönchengladbach)
+213 Michael Olise (FC Bayern München)
+214 Eric Smith (FC St. Pauli)
+215 Lazar Jovanović (VfB Stuttgart)
+216 Lovro Majer (VfL Wolfsburg)
+
+@ Heritage | common
+217 Jeffrey Gouweleeuw (FC Augsburg)
+218 Rani Khedira (1. FC Union Berlin)
+219 Niklas Stark (SV Werder Bremen)
+220 Emre Can (Borussia Dortmund)
+221 Robin Koch (Eintracht Frankfurt)
+222 Lucas Höler (SC Freiburg)
+223 Daniel Heuer Fernandes (Hamburger SV)
+224 Jonas Föhrenbach (1. FC Heidenheim 1846)
+225 Kevin Akpoguma (TSG 1899 Hoffenheim)
+226 Timo Hübers (1. FC Köln)
+227 Willi Orban (RB Leipzig)
+228 Robert Andrich (Bayer 04 Leverkusen)
+229 Dominik Kohr (1. FSV Mainz 05)
+230 Nico Elvedi (Borussia Mönchengladbach)
+231 Dayot Upamecano (FC Bayern München)
+232 Karol Mets (FC St. Pauli)
+233 Maximilian Mittelstädt (VfB Stuttgart)
+234 Maximilian Arnold (VfL Wolfsburg)
+
+@ Vereinswappen 2. Bundesliga | common | logo
+235 Hertha BSC
+236 DSC Arminia Bielefeld
+237 VfL Bochum 1848
+238 Eintracht Braunschweig
+239 SV Darmstadt 98
+240 SG Dynamo Dresden
+241 Fortuna Düsseldorf
+242 SV Elversberg
+243 SpVgg Greuther Fürth
+244 Hannover 96
+245 1. FC Kaiserslautern
+246 Karlsruher SC
+247 Holstein Kiel
+248 SC Preußen Münster
+249 1. FC Magdeburg
+250 1. FC Nürnberg
+251 SC Paderborn
+252 FC Schalke 04
+
+@ Spieler 2. Bundesliga | common
+253 Márton Dárdai (Hertha BSC)
+254 Michaël Cuisance (Hertha BSC)
+255 Fabian Reese (Hertha BSC)
+256 Maximilian Großer (DSC Arminia Bielefeld)
+257 Joel Felix (DSC Arminia Bielefeld)
+258 Joel Grodowski (DSC Arminia Bielefeld)
+259 Maximilian Wittek (VfL Bochum 1848)
+260 Koji Miyoshi (VfL Bochum 1848)
+261 Philipp Hofmann (VfL Bochum 1848)
+262 Kevin Ehlers (Eintracht Braunschweig)
+263 Sven Köhler (Eintracht Braunschweig)
+264 Johan Gómez (Eintracht Braunschweig)
+265 Fabian Nürnberger (SV Darmstadt 98)
+266 Luca Marseiler (SV Darmstadt 98)
+267 Isac Lidberg (SV Darmstadt 98)
+268 Tim Schreiber (SG Dynamo Dresden)
+269 Lukas Boeder (SG Dynamo Dresden)
+270 Aljaz Casar (SG Dynamo Dresden)
+271 Florian Kastenmeier (Fortuna Düsseldorf)
+272 Tim Oberdorf (Fortuna Düsseldorf)
+273 Sotiris Alexandropoulos (Fortuna Düsseldorf)
+274 Lukas Pinckert (SV Elversberg)
+275 Lukas Petkov (SV Elversberg)
+276 Bambasé Conté (SV Elversberg)
+277 Maximilian Dietz (SpVgg Greuther Fürth)
+278 Julian Green (SpVgg Greuther Fürth)
+279 Branimir Hrgota (SpVgg Greuther Fürth)
+280 Boris Tomiak (Hannover 96)
+281 Jannik Rochelt (Hannover 96)
+282 Enzo Leopold (Hannover 96)
+283 Jannis Heuer (1. FC Kaiserslautern)
+284 Marlon Ritter (1. FC Kaiserslautern)
+285 Faride Alidou (1. FC Kaiserslautern)
+286 Marcel Franke (Karlsruher SC)
+287 Nicolai Rapp (Karlsruher SC)
+288 Marvin Wanitzek (Karlsruher SC)
+289 Lasse Rosenboom (Holstein Kiel)
+290 Finn Porath (Holstein Kiel)
+291 Kasper Davidsen (Holstein Kiel)
+292 Dominik Reimann (1. FC Magdeburg)
+293 Marcus Mathisen (1. FC Magdeburg)
+294 Martijn Kaars (1. FC Magdeburg)
+295 Johannes Schenk (SC Preußen Münster)
+296 Marc Lorenz (SC Preußen Münster)
+297 Joshua Mees (SC Preußen Münster)
+298 Julian Justvan (1. FC Nürnberg)
+299 Caspar Jander (1. FC Nürnberg)
+300 Semir Telalović (1. FC Nürnberg)
+301 Felix Götze (SC Paderborn)
+302 Raphael Obermair (SC Paderborn)
+303 Filip Bilbija (SC Paderborn)
+304 Max Grüger (FC Schalke 04)
+305 Kenan Karaman (FC Schalke 04)
+306 Moussa Sylla (FC Schalke 04)
+
+@ Matchwinner | special
+307 Chrislain Matsima (FC Augsburg)
+308 Marin Ljubičić (1. FC Union Berlin)
+309 Romano Schmid (SV Werder Bremen)
+310 Serhou Guirassy (Borussia Dortmund)
+311 Hugo Larsson (Eintracht Frankfurt)
+312 Vincenzo Grifo (SC Freiburg)
+313 Miro Muheim (Hamburger SV)
+314 Jan Schöppner (1. FC Heidenheim 1846)
+315 Andrej Kramarić (TSG 1899 Hoffenheim)
+316 Ísak Jóhannesson (1. FC Köln)
+317 Loïs Openda (RB Leipzig)
+318 Exequiel Palacios (Bayer 04 Leverkusen)
+319 Benedict Hollerbach (1. FSV Mainz 05)
+320 Franck Honorat (Borussia Mönchengladbach)
+321 Michael Olise (FC Bayern München)
+322 Nikola Vasilj (FC St. Pauli)
+323 Nick Woltemade (VfB Stuttgart)
+324 Tiago Tomas (VfL Wolfsburg)
+
+@ Star Spieler | special
+325 Alexis Claude-Maurice (FC Augsburg)
+326 Andrej Ilić (1. FC Union Berlin)
+327 Mitchell Weiser (SV Werder Bremen)
+328 Nico Schlotterbeck (Borussia Dortmund)
+329 Jonathan Burkardt (Eintracht Frankfurt)
+330 Matthias Ginter (SC Freiburg)
+331 Robert Glatzel (Hamburger SV)
+332 Léo Scienza (1. FC Heidenheim 1846)
+333 Adam Hložek (TSG 1899 Hoffenheim)
+334 Eric Martel (1. FC Köln)
+335 Xavi Simons (RB Leipzig)
+336 Patrik Schick (Bayer 04 Leverkusen)
+337 Nadiem Amiri (1. FSV Mainz 05)
+338 Tim Kleindienst (Borussia Mönchengladbach)
+339 Jamal Musiala (FC Bayern München)
+340 Jackson Irvine (FC St. Pauli)
+341 Ermedin Demirović (VfB Stuttgart)
+342 Mohammed Amoura (VfL Wolfsburg)
+
+@ Rising Stars | special
+343 Kyliane Dong (FC Augsburg)
+344 Leopold Querfeld (1. FC Union Berlin)
+345 Patrice Čović (SV Werder Bremen)
+346 Almugera Kabar (Borussia Dortmund)
+347 Kaua Santos (Eintracht Frankfurt)
+348 Max Rosenfelder (SC Freiburg)
+349 Otto Stange (Hamburger SV)
+350 Luca Kerber (1. FC Heidenheim 1846)
+351 Bazoumana Touré (TSG 1899 Hoffenheim)
+352 Julian Pauli (1. FC Köln)
+353 Ezechiel Banzuzi (RB Leipzig)
+354 Alejo Sarco (Bayer 04 Leverkusen)
+355 Armindo Sieb (1. FSV Mainz 05)
+356 Lukas Ullrich (Borussia Mönchengladbach)
+357 Adam Aznou (FC Bayern München)
+358 Abdoulie Ceesay (FC St. Pauli)
+359 Finn Jeltsch (VfB Stuttgart)
+360 David Odogu (VfL Wolfsburg)
+
+@ Vivid Vectors | special
+361 Kristijan Jakić (FC Augsburg)
+362 Danilho Doekhi (1. FC Union Berlin)
+363 Maximilian Wöber (SV Werder Bremen)
+364 Yan Couto (Borussia Dortmund)
+365 Jean-Matteo Bahoya (Eintracht Frankfurt)
+366 Matthias Ginter (SC Freiburg)
+367 Emir Sahiti (Hamburger SV)
+368 Sirlord Conteh (1. FC Heidenheim 1846)
+369 Gift Orban (TSG 1899 Hoffenheim)
+
+@ Monochrome Masterpieces | special
+370 Eric Martel (1. FC Köln)
+371 Castello Lukeba (RB Leipzig)
+372 Álex Grimaldo (Bayer 04 Leverkusen)
+373 Anthony Caci (1. FSV Mainz 05)
+374 Julian Weigl (Borussia Mönchengladbach)
+375 Aleksandar Pavlović (FC Bayern München)
+376 Eric Smith (FC St. Pauli)
+377 Jamie Leweling (VfB Stuttgart)
+378 Konstantinos Koulierakis (VfL Wolfsburg)
+
+@ Tornado | special
+379 Marius Wolf (FC Augsburg)
+380 Patrick Osterhage (SC Freiburg)
+381 Alejandro Grimaldo (Bayer 04 Leverkusen)
+382 Kaishu Sano (1. FSV Mainz 05)
+383 Franck Honorat (Borussia Mönchengladbach)
+384 Elye Wahi (Eintracht Frankfurt)
+
+@ Hydro | special
+385 Danilho Doekhi (1. FC Union Berlin)
+386 Niklas Dorsch (1. FC Heidenheim 1846)
+387 Atakan Karazor (VfB Stuttgart)
+388 Jean-Luc Dompé (Hamburger SV)
+389 Oladapo Afolayan (FC St. Pauli)
+390 Ísak Jóhannesson (1. FC Köln)
+
+@ Lightning | special
+391 Tiago Tomas (VfL Wolfsburg)
+392 Maximilian Beier (Borussia Dortmund)
+393 Alphonso Davies (FC Bayern München)
+394 Antonio Nusa (RB Leipzig)
+395 Bazoumana Touré (TSG 1899 Hoffenheim)
+396 Justin Njinmah (SV Werder Bremen)
+
+@ Honors | common
+397 Julian Brandt (Borussia Dortmund)
+398 Mario Götze (Eintracht Frankfurt)
+399 Christian Günter (SC Freiburg)
+400 Ridle Baku (RB Leipzig)
+401 Nathan Tella (Bayer 04 Leverkusen)
+402 Andreas Hanche-Olsen (1. FSV Mainz 05)
+403 Julian Weigl (Borussia Mönchengladbach)
+404 Jamal Musiala (FC Bayern München)
+405 Mohammed Amoura (VfL Wolfsburg)
+
+@ Victory | special
+406 Aleksandar Pavlović (FC Bayern München)
+407 Edmond Tapsoba (Bayer 04 Leverkusen)
+408 Mario Götze (Eintracht Frankfurt)
+409 Christoph Baumgartner (RB Leipzig)
+410 Nico Schlotterbeck (Borussia Dortmund)
+411 Ermedin Demirović (VfB Stuttgart)
+412 Nathan Ngoumou (Borussia Mönchengladbach)
+413 Michael Zetterer (SV Werder Bremen)
+414 Paul Nebel (1. FSV Mainz 05)
+
+@ Club 100 | superRare
+415 Robin Zentner (1. FSV Mainz 05)
+416 Willi Orban (RB Leipzig)
+417 Vincenzo Grifo (SC Freiburg)
+418 Harry Kane (FC Bayern München)
+419 Michael Olise (FC Bayern München)
+420 Topps
+
+@ Icons | rare
+421 Mert Kömür Bronze (FC Augsburg)
+422 Mert Kömür Silber (FC Augsburg)
+423 Mert Kömür Gold (FC Augsburg)
+424 Diogo Leite Bronze (1. FC Union Berlin)
+425 Diogo Leite Silber (1. FC Union Berlin)
+426 Diogo Leite Gold (1. FC Union Berlin)
+427 Leonardo Bittencourt Bronze (SV Werder Bremen)
+428 Leonardo Bittencourt Silber (SV Werder Bremen)
+429 Leonardo Bittencourt Gold (SV Werder Bremen)
+430 Julian Brandt Bronze (Borussia Dortmund)
+431 Julian Brandt Silber (Borussia Dortmund)
+432 Julian Brandt Gold (Borussia Dortmund)
+433 Oscar Højlund Bronze (Eintracht Frankfurt)
+434 Oscar Højlund Silber (Eintracht Frankfurt)
+435 Oscar Højlund Gold (Eintracht Frankfurt)
+436 Cyriaque Irié Bronze (SC Freiburg)
+437 Cyriaque Irié Silber (SC Freiburg)
+438 Cyriaque Irié Gold (SC Freiburg)
+439 Patrick Mainka Bronze (1. FC Heidenheim 1846)
+440 Patrick Mainka Silber (1. FC Heidenheim 1846)
+441 Patrick Mainka Gold (1. FC Heidenheim 1846)
+442 Marius Bülter Bronze (TSG 1899 Hoffenheim)
+443 Marius Bülter Silber (TSG 1899 Hoffenheim)
+444 Marius Bülter Gold (TSG 1899 Hoffenheim)
+445 Tidiam Gomis Bronze (RB Leipzig)
+446 Tidiam Gomis Silber (RB Leipzig)
+447 Tidiam Gomis Gold (RB Leipzig)
+448 Amine Adli Bronze (Bayer 04 Leverkusen)
+449 Amine Adli Silber (Bayer 04 Leverkusen)
+450 Amine Adli Gold (Bayer 04 Leverkusen)
+451 Kaishu Sano Bronze (1. FSV Mainz 05)
+452 Kaishu Sano Silber (1. FSV Mainz 05)
+453 Kaishu Sano Gold (1. FSV Mainz 05)
+454 Joe Scally Bronze (Borussia Mönchengladbach)
+455 Joe Scally Silber (Borussia Mönchengladbach)
+456 Joe Scally Gold (Borussia Mönchengladbach)
+457 Alphonso Davies Bronze (FC Bayern München)
+458 Alphonso Davies Silber (FC Bayern München)
+459 Alphonso Davies Gold (FC Bayern München)
+460 Jackson Irvine Bronze (FC St. Pauli)
+461 Jackson Irvine Silber (FC St. Pauli)
+462 Jackson Irvine Gold (FC St. Pauli)
+463 Chris Führich Bronze (VfB Stuttgart)
+464 Chris Führich Silber (VfB Stuttgart)
+465 Chris Führich Gold (VfB Stuttgart)
+466 Joakim Maehle Bronze (VfL Wolfsburg)
+467 Joakim Maehle Silber (VfL Wolfsburg)
+468 Joakim Maehle Gold (VfL Wolfsburg)
+
+@ Super Power | special
+469 Samuel Essende (FC Augsburg)
+470 Oliver Burke (1. FC Union Berlin)
+471 Senne Lynen (SV Werder Bremen)
+472 Felix Nmecha (Borussia Dortmund)
+473 Michy Batshuayi (Eintracht Frankfurt)
+474 Maximilian Eggestein (SC Freiburg)
+475 Valentin Gendrey (TSG 1899 Hoffenheim)
+476 Benjamin Šeško (RB Leipzig)
+477 Patrik Schick (Bayer 04 Leverkusen)
+478 Nelson Weiper (1. FSV Mainz 05)
+479 Robin Hack (Borussia Mönchengladbach)
+480 Dayot Upamecano (FC Bayern München)
+481 Josha Vagnoman (VfB Stuttgart)
+482 Kamil Grabara (VfL Wolfsburg)
+
+@ DFL | common
+DFL-1 Meisterschale Bundesliga
+DFL-2 Meisterschale 2. Bundesliga
+DFL-3 Offizieller Spielball
+DFL-4 Match Attax Logo
+
+@ Tactic Card | common
+T1 Tactic Card
+
+@ Aquarelle | superRare
+AQ-1 Steve Mounié (FC Augsburg)
+AQ-2 András Schäfer (1. FC Union Berlin)
+AQ-3 Felix Agu (SV Werder Bremen)
+AQ-4 Pascal Groß (Borussia Dortmund)
+AQ-5 Hugo Larsson (Eintracht Frankfurt)
+AQ-6 Adam Hložek (TSG 1899 Hoffenheim)
+# In der Quelle ebenfalls als AQ-6 geführt, vermutlich AQ-7.
+AQ-7 Philipp Lienhart (SC Freiburg)
+AQ-8 Loïs Openda (RB Leipzig)
+AQ-9 Victor Boniface (Bayer 04 Leverkusen)
+AQ-10 Robin Zentner (1. FSV Mainz 05)
+AQ-11 Kevin Stöger (Borussia Mönchengladbach)
+AQ-12 Kingsley Coman (FC Bayern München)
+AQ-13 Erik Ahlstrand (FC St. Pauli)
+AQ-14 Enzo Millot (VfB Stuttgart)
+AQ-15 Denis Vavro (VfL Wolfsburg)
+
+@ Chrome Spektrum | rare
+C-1 Alexis Claude-Maurice (FC Augsburg)
+C-2 Tom Rothe (1. FC Union Berlin)
+C-3 Jens Stage (SV Werder Bremen)
+C-4 Serhou Guirassy (Borussia Dortmund)
+C-5 Can Uzun (Eintracht Frankfurt)
+C-6 Vincenzo Grifo (SC Freiburg)
+C-7 Fabio Baldé (Hamburger SV)
+C-8 Marvin Pieringer (1. FC Heidenheim 1846)
+C-9 Muhammed Damar (TSG 1899 Hoffenheim)
+C-10 Leart Paqarada (1. FC Köln)
+C-11 Amadou Haidara (RB Leipzig)
+C-12 Granit Xhaka (Bayer 04 Leverkusen)
+C-13 Exequiel Palacios (Bayer 04 Leverkusen)
+C-14 Nadiem Amiri (1. FSV Mainz 05)
+C-15 Tim Kleindienst (Borussia Mönchengladbach)
+C-16 Jamal Musiala (FC Bayern München)
+C-17 Joshua Kimmich (FC Bayern München)
+C-18 Mathias Pereira Lage (FC St. Pauli)
+C-19 Angelo Stiller (VfB Stuttgart)
+C-20 Andreas Skov Olsen (VfL Wolfsburg)
+
+@ First Edition | special
+FE-1 Dimitrios Giannoulis (FC Augsburg)
+FE-2 Frederik Rønnow (1. FC Union Berlin)
+FE-3 Marco Friedl (SV Werder Bremen)
+FE-4 Gregor Kobel (Borussia Dortmund)
+FE-5 Ellyes Skhiri (Eintracht Frankfurt)
+FE-6 Lukas Kübler (SC Freiburg)
+FE-7 Adrian Beck (1. FC Heidenheim 1846)
+FE-8 Marius Bülter (TSG 1899 Hoffenheim)
+FE-9 Denis Huseinbašić (1. FC Köln)
+FE-10 Willi Orban (RB Leipzig)
+FE-11 Nathan Tella (Bayer 04 Leverkusen)
+FE-12 Phillipp Mwene (1. FSV Mainz 05)
+FE-13 Rocco Reitz (Borussia Mönchengladbach)
+FE-14 Manuel Neuer (FC Bayern München)
+FE-15 Arkadiusz Pyrka (FC St. Pauli)
+FE-16 Angelo Stiller (VfB Stuttgart)
+FE-17 Maximilian Arnold (VfL Wolfsburg)
+FE-18 Clemens Riedel (SV Darmstadt 98)
+FE-19 Miro Muheim (Hamburger SV)
+FE-20 Lilian Egloff (Karlsruher SC)
+FE-21 Kevin Diks (Borussia Mönchengladbach)
+FE-22 Timo Becker (FC Schalke 04)
+FE-23 Maurice Neubauer (Hannover 96)
+FE-24 Leon Jensen (Hertha BSC)
+FE-25 Yuito Suzuki (SC Freiburg)
+FE-26 Maël Corboz (DSC Arminia Bielefeld)
+FE-27 Jonathan Tah (FC Bayern München)
+FE-28 Aleix García (Bayer 04 Leverkusen)
+FE-29 Maximilian Beier (Borussia Dortmund)
+FE-30 Farès Chaïbi (Eintracht Frankfurt)
+FE-31 Lutsharel Geertruida (RB Leipzig)
+
+@ Hurrikane | ultraRare
+KANE Harry Kane (FC Bayern München)
+
+@ Update | special
+U-1 Johan Bakayoko (RB Leipzig)
+U-2 Fábio Vieira (Hamburger SV)
+U-3 Ritsu Doan (Eintracht Frankfurt)
+U-4 Wouter Burger (TSG 1899 Hoffenheim)
+U-5 Malik Tillman (Bayer 04 Leverkusen)
+U-6 Luis Díaz (FC Bayern München)
+U-7 Bilal El Khannouss (VfB Stuttgart)
+U-8 Jarell Quansah (Bayer 04 Leverkusen)
+U-9 Fabian Rieder (FC Augsburg)
+U-10 Christian Eriksen (VfL Wolfsburg)
+U-11 Samuel Mbangula (SV Werder Bremen)
+U-12 Carney Chukwuemeka (Borussia Dortmund)
+U-13 Rômulo Cardoso (RB Leipzig)
+U-14 Conrad Harder (RB Leipzig)
+U-15 Badredine Bouanani (VfB Stuttgart)
+U-16 Lucas Vazquez (Bayer 04 Leverkusen)
+U-17 Luka Vušković (Hamburger SV)
+U-18 Rav van den Berg (1. FC Köln)
+U-19 William Bøving (1. FSV Mainz 05)
+U-20 Nicolas Jackson (FC Bayern München)
+
+@ Limited Edition | rare
+LE1 Robert Andrich (Bayer 04 Leverkusen)
+LE2 Stefan Effenberg (FC Bayern München)
+LE3 Diogo Leite (1. FC Union Berlin)
+LE4 Harry Kane (FC Bayern München)
+LE5 Gift Orban (TSG 1899 Hoffenheim)
+LE6 Maximilian Mittelstädt (VfB Stuttgart)
+LE7 Marius Ebbers (FC St. Pauli)
+LE8 Andreas Skov Olsen (VfL Wolfsburg)
+LE9 Mitchell Weiser (SV Werder Bremen)
+LE10 Oladapo Afolayan (FC St. Pauli)
+LE11 Nathaniel Brown (Eintracht Frankfurt)
+LE12 Léo Scienza (1. FC Heidenheim 1846)
+LE13 Dimitar Berbatov (Bayer 04 Leverkusen)
+LE14 Robert Glatzel (Hamburger SV)
+LE15 Lutsharel Geertruida (RB Leipzig)
+LE16 Deniz Undav (VfB Stuttgart)
+LE17 Kevin Stöger (Borussia Mönchengladbach)
+LE18 Torsten Mattuschka (1. FC Union Berlin)
+LE19 Daniel Svensson (Borussia Dortmund)
+LE20 Linton Maina (1. FC Köln)
+LE21 Mattias Svanberg (VfL Wolfsburg)
+LE22 Christian Günter (SC Freiburg)
+LE23 Raúl (FC Schalke 04)
+LE24 Chrislain Matsima (FC Augsburg)
+LE25 Piero Hincapié (Bayer 04 Leverkusen)
+LE26 Tom Bischof (FC Bayern München)
+LE27 Jonathan Burkardt (Eintracht Frankfurt)
+LE28 Waldemar Anton (Borussia Dortmund)
+LE29 Xaver Schlager (RB Leipzig)
+LE30 Rocco Reitz (Borussia Mönchengladbach)
+LE31 Michael Olise (FC Bayern München)
+LE32 Lee Jae-sung (1. FSV Mainz 05)
+LE33 Nick Woltemade (VfB Stuttgart)
+
+@ Jersey Relic | ultraRare
+JR-AS Armindo Sieb (1. FSV Mainz 05)
+JR-CG Christian Günter (SC Freiburg)
+JR-CM Connor Metcalfe (FC St. Pauli)
+JR-JC Jeff Chabot (VfB Stuttgart)
+JR-JM Julián Malatini (SV Werder Bremen)
+JR-JW Julian Weigl (Borussia Mönchengladbach)
+JR-KF Kilian Fischer (VfL Wolfsburg)
+JR-KK Kenan Karaman (FC Schalke 04)
+JR-LK Lukas Kübler (SC Freiburg)
+JR-MA Maximilian Arnold (VfL Wolfsburg)
+JR-MF Marco Friedl (SV Werder Bremen)
+JR-MG Michael Gregoritsch (SC Freiburg)
+JR-MS Marcel Sabitzer (Borussia Dortmund)
+JR-NS Nicolas Seiwald (RB Leipzig)
+JR-PH Philipp Hofmann (VfL Bochum 1848)
+JR-RA Robert Andrich (Bayer 04 Leverkusen)
+JR-RH Robin Hranáč (TSG 1899 Hoffenheim)
+JR-RK Rasmus Kristensen (Eintracht Frankfurt)

@@ -88,3 +88,14 @@ export async function setSetting(key, value) {
     await db.settings.put({ key, value });
   }
 }
+
+/** Stores the cropped scan of a card (JPEG blob) on the device. */
+export async function saveScan(cardId, blob) {
+  return db.scans.add({ cardId, blob, createdAt: new Date().toISOString() });
+}
+
+/** Most recent own scan of a card, or undefined. */
+export async function latestScan(cardId) {
+  const rows = await db.scans.where('cardId').equals(cardId).sortBy('createdAt');
+  return rows.at(-1);
+}

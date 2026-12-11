@@ -1,6 +1,6 @@
 <script>
   import { loadSet } from '../lib/catalog.js';
-  import { changeCount, updateItem } from '../lib/db.js';
+  import { changeCount, updateItem, latestScan } from '../lib/db.js';
   import { ownedItems } from '../lib/stores.js';
   import { estimateValue, formatEuro } from '../lib/value.js';
 
@@ -8,6 +8,14 @@
   const setId = $derived(id?.split(':')[0]);
   const setPromise = $derived(setId ? loadSet(setId) : Promise.reject(new Error('Keine Karte angegeben.')));
   const item = $derived($ownedItems?.get(id));
+
+  // Own scan of this card (stored on the device), shown when there is no catalog image.
+  let scanUrl = $state(null);
+  $effect(() => {
+    let url = null;
+    latestScan(id).then((s) => { if (s?.blob) scanUrl = url = URL.createObjectURL(s.blob); else scanUrl = null; });
+    return () => url && URL.revokeObjectURL(url);
+  });
 
   function savePrice(card, e) {
     const raw = e.currentTarget.value.replace(',', '.').trim();
@@ -34,7 +42,7 @@
 
     <div class="detail">
       <div class="card-image">
-        {#if card.image}<img src={card.image} alt={card.name} />{:else}<span>Kein Bild</span>{/if}
+        {#if card.image}<img src={card.image} alt={card.name} />{:else if scanUrl}<img src={scanUrl} alt={'Eigener Scan: ' + card.name} />{:else}<span>Kein Bild</span>{/if}
       </div>
       <dl>
         {#if card.club}<dt>Verein</dt><dd>{card.club}</dd>{/if}
