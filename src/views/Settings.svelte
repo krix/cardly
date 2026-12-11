@@ -2,6 +2,7 @@
   import { downloadBackup, restoreBackup } from '../lib/backup.js';
   import { getSetting, setSetting } from '../lib/db.js';
   import { DEFAULT_GEMINI_MODEL } from '../lib/scan/gemini.js';
+  import { pwaUpdate, checkForUpdate, applyUpdate } from '../lib/pwa-update.svelte.js';
 
   let message = $state('');
   let error = $state('');
@@ -47,6 +48,15 @@
     message = keySaved ? 'Schlüssel gespeichert (nur auf diesem Gerät).' : 'Schlüssel entfernt.';
   }
 
+  let updateInfo = $state('');
+
+  async function searchUpdate() {
+    updateInfo = 'Suche nach Updates…';
+    const found = await checkForUpdate({ force: true });
+    if (!navigator.onLine) updateInfo = 'Keine Internetverbindung.';
+    else updateInfo = found ? 'Neue Version gefunden.' : 'Du hast die neueste Version.';
+  }
+
   const mb = (b) => (b / 1024 / 1024).toFixed(1) + ' MB';
 </script>
 
@@ -85,5 +95,11 @@
 
 <section class="panel">
   <h2>Über</h2>
-  <p class="muted">Cardly {__APP_VERSION__}{storage ? ` · Speicher belegt: ${mb(storage.usage)}` : ''}</p>
+  <p class="muted">Cardly {__APP_VERSION__} (Build {__APP_BUILD__}){storage ? ` · Speicher belegt: ${mb(storage.usage)}` : ''}</p>
+  {#if pwaUpdate.available}
+    <button class="button" onclick={applyUpdate}>Jetzt aktualisieren</button>
+  {:else}
+    <button class="button secondary" onclick={searchUpdate} disabled={pwaUpdate.checking}>Nach Updates suchen</button>
+  {/if}
+  {#if updateInfo && !pwaUpdate.available}<p class="muted">{updateInfo}</p>{/if}
 </section>
