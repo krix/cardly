@@ -6,12 +6,13 @@
   import Scan from './views/Scan.svelte';
   import Settings from './views/Settings.svelte';
   import UpdateBanner from './components/UpdateBanner.svelte';
+  import TabIcon from './components/TabIcon.svelte';
 
   const tabs = [
-    { name: 'collection', label: 'Sammlung', icon: '▦' },
-    { name: 'catalog', label: 'Katalog', icon: '☰' },
-    { name: 'scan', label: 'Scannen', icon: '◉' },
-    { name: 'settings', label: 'Mehr', icon: '⚙' }
+    { name: 'collection', label: 'Sammlung' },
+    { name: 'catalog', label: 'Katalog' },
+    { name: 'scan', label: 'Scannen' },
+    { name: 'settings', label: 'Mehr' }
   ];
 </script>
 
@@ -36,7 +37,7 @@
 <nav class="tabbar">
   {#each tabs as tab}
     <a href={'#/' + tab.name} class:active={route.name === tab.name || (tab.name === 'collection' && route.name === 'card')}>
-      <span class="icon" aria-hidden="true">{tab.icon}</span>
+      <TabIcon name={tab.name} />
       <span>{tab.label}</span>
     </a>
   {/each}

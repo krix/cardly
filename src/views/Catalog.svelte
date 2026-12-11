@@ -2,6 +2,7 @@
   import { loadIndex, loadSet } from '../lib/catalog.js';
   import { ownedItems } from '../lib/stores.js';
   import CardRow from './CardRow.svelte';
+  import PageHero from '../components/PageHero.svelte';
 
   let { setId } = $props();
   let query = $state('');
@@ -17,16 +18,26 @@
 </script>
 
 {#if !setId}
-  <header><h1>Katalog</h1></header>
+  <PageHero title="Katalog" subtitle="Alle Sets zum Abhaken" art="catalog" />
   {#await indexPromise}
     <p class="muted">Lade Katalog …</p>
   {:then index}
     <ul class="list">
       {#each index.sets as set}
         <li>
-          <a class="set-link" href={'#/catalog/' + encodeURIComponent(set.id)}>
-            <strong>{set.name}</strong>
-            <span class="muted">{set.series} · {set.season}</span>
+          <a class="set-link" class:cl={/champions/i.test(set.name + ' ' + set.series)} href={'#/catalog/' + encodeURIComponent(set.id)}>
+            <span class="set-badge" aria-hidden="true">
+              {#if /champions/i.test(set.name + ' ' + set.series)}
+                <svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" fill="currentColor"/></svg>
+              {:else}
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5l4.3 3.1-1.6 5h-5.4l-1.6-5z" fill="currentColor"/></svg>
+              {/if}
+            </span>
+            <span class="set-text">
+              <strong>{set.name}</strong>
+              <span class="muted">{set.series} · {set.season}</span>
+            </span>
+            <span class="chev" aria-hidden="true">›</span>
           </a>
         </li>
       {/each}

@@ -1,4 +1,5 @@
 <script>
+  import PageHero from '../components/PageHero.svelte';
   import { downloadBackup, restoreBackup } from '../lib/backup.js';
   import { getSetting, setSetting } from '../lib/db.js';
   import { DEFAULT_GEMINI_MODEL } from '../lib/scan/gemini.js';
@@ -60,7 +61,7 @@
   const mb = (b) => (b / 1024 / 1024).toFixed(1) + ' MB';
 </script>
 
-<header><h1>Einstellungen</h1></header>
+<PageHero title="Einstellungen" subtitle="Sicherung und Updates" art="settings" />
 
 {#if message}<p class="success">{message}</p>{/if}
 {#if error}<p class="error">{error}</p>{/if}
