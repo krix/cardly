@@ -5,6 +5,7 @@
   import CardDetail from './views/CardDetail.svelte';
   import Scan from './views/Scan.svelte';
   import Settings from './views/Settings.svelte';
+  import UpdateBanner from './components/UpdateBanner.svelte';
 
   const tabs = [
     { name: 'collection', label: 'Sammlung', icon: '▦' },
@@ -27,6 +28,8 @@
     <Collection />
   {/if}
 </main>
+
+<UpdateBanner />
 
 <nav class="tabbar">
   {#each tabs as tab}

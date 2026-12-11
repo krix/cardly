@@ -7,11 +7,21 @@ const base = process.env.BASE_PATH ?? '/cardly/';
 
 export default defineConfig({
   base,
-  define: { __APP_VERSION__: JSON.stringify(process.env.npm_package_version ?? 'dev') },
+  define: {
+    __APP_VERSION__: JSON.stringify(process.env.npm_package_version ?? 'dev'),
+    // Shown in Settings so it is easy to see which build is running.
+    __APP_BUILD__: JSON.stringify(
+      `${new Date().toISOString().slice(0, 16).replace('T', ' ')}${process.env.GITHUB_SHA ? ' · ' + process.env.GITHUB_SHA.slice(0, 7) : ''}`
+    )
+  },
   plugins: [
     svelte(),
     VitePWA({
-      registerType: 'autoUpdate',
+      // 'prompt': a new version waits until the user taps "Aktualisieren" in the
+      // update banner (src/lib/pwa-update.svelte.js), so a running scan is never
+      // interrupted by an automatic reload.
+      registerType: 'prompt',
+      injectRegister: false,
       includeAssets: ['icons/favicon.svg', 'icons/apple-touch-icon.png'],
       manifest: {
         name: 'Cardly – Match Attax Sammlung',
@@ -34,6 +44,8 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
         // OpenCV.js (~10 MB) is not precached; it is loaded on the first scan and cached below.
         globIgnores: ['**/vendor/**'],
+        cleanupOutdatedCaches: true,
+        clientsClaim: true,
         runtimeCaching: [
           {
             // Catalog JSON: use the network when online, fall back to cache offline.
