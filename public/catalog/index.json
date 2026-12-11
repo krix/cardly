@@ -13,12 +13,12 @@
       "estimate": 0.3
     },
     "rare": {
-      "label": "Selten (Limited Edition, Icons, Chrome)",
+      "label": "Selten (Limited Edition, Icons, Chrome, Extras)",
       "order": 2,
       "estimate": 2.0
     },
     "superRare": {
-      "label": "Sehr selten (Club 100, Aquarelle)",
+      "label": "Sehr selten (100 Club, Aquarelle, Gold-LE)",
       "order": 3,
       "estimate": 5.0
     },
@@ -35,6 +35,13 @@
       "series": "Match Attax Bundesliga",
       "season": "2025/26",
       "file": "sets/bl-2025-26.json"
+    },
+    {
+      "id": "ucc-2025-26",
+      "name": "Champions League 2025/26",
+      "series": "Match Attax UEFA Club Competitions",
+      "season": "2025/26",
+      "file": "sets/ucc-2025-26.json"
     },
     {
       "id": "demo",

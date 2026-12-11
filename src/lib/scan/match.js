@@ -121,6 +121,9 @@ export function rankCandidates(text, cards, limit = 6) {
       const want = { Bronze: 'bronze', Silber: 'silver', Gold: 'gold' }[tier[1]];
       if (tokens.includes(want) || tokens.includes(normalize(tier[1]))) { score += 1; reasons.push('Stufe'); }
     }
+    // A number alone is too weak (OCR reads digits everywhere, and other sets reuse numbers):
+    // without a matching name it needs the club or card type to back it up.
+    if (nameScore < 0.5 && !reasons.includes('Verein') && !reasons.includes('Kartentyp')) continue;
     scored.push({ card, score, reasons });
   }
   scored.sort((a, b) => b.score - a.score);

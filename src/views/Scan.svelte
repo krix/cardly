@@ -23,9 +23,11 @@
 
   let cropCanvas = null;
   let allCards = [];
+  let setNames = $state('');
   const setsPromise = loadAllSets().then((sets) => {
     // Demo set only if it is the only one.
     const real = sets.filter((s) => !s.demo);
+    setNames = (real.length ? real : sets).map((s) => s.name).join(', ');
     allCards = (real.length ? real : sets).flatMap((s) => s.cards.map((c) => ({ ...c, setName: s.name })));
     return sets;
   });
@@ -187,7 +189,7 @@
                 <span class="num">{card.number}</span>
                 <span class="info">
                   <span class="name">{card.name}</span>
-                  <span class="meta">{card.club ?? ''}{card.type ? ' · ' + card.type : ''}</span>
+                  <span class="meta">{card.club ?? ''}{card.type ? ' · ' + card.type : ''}{card.setName ? ' · ' + card.setName : ''}</span>
                   <span class="meta">Treffer: {reasons.join(', ')}</span>
                 </span>
               </button>
@@ -195,7 +197,8 @@
           {/each}
         </ul>
       {:else}
-        <p>Keine passende Karte erkannt. Such sie unten von Hand{geminiKey ? ' oder frag Gemini' : ''}.</p>
+        <p>Keine passende Karte im Katalog gefunden.</p>
+        <p class="hint">Im Katalog sind: {setNames}. Stammt die Karte aus einer anderen Ausgabe, fehlt sie noch im Katalog. Sonst such sie unten von Hand{geminiKey ? ' oder frag Gemini' : ''}. Den gelesenen Text siehst du unten.</p>
         {#if selected}
           <button class="button" onclick={() => add(selected)}>„{selected.name}“ hinzufügen</button>
         {/if}
@@ -212,7 +215,7 @@
         <span class="num">{card.number}</span>
         <span class="info">
           <span class="name">{card.name}</span>
-          <span class="meta">{card.club ?? ''}{card.type ? ' · ' + card.type : ''}</span>
+          <span class="meta">{card.club ?? ''}{card.type ? ' · ' + card.type : ''}{card.setName ? ' · ' + card.setName : ''}</span>
         </span>
       </button>
     {/each}

@@ -1,0 +1,4944 @@
+{
+ "formatVersion": 1,
+ "id": "ucc-2025-26",
+ "name": "Champions League 2025/26",
+ "series": "Match Attax UEFA Club Competitions",
+ "season": "2025/26",
+ "note": "Checkliste nach öffentlichen Angaben (collectosk.com). Parallels, Autogrammkarten und Medal Winner Relics sind nicht enthalten.",
+ "cards": [
+  {
+   "number": "1",
+   "name": "Tottenham Hotspur",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "2",
+   "name": "Guglielmo Vicario",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "3",
+   "name": "Micky van de Ven",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "4",
+   "name": "Cristian Romero",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "5",
+   "name": "Destiny Udogie",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "6",
+   "name": "James Maddison",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "7",
+   "name": "Son Heung-Min",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "8",
+   "name": "Brennan Johnson",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "9",
+   "name": "Dominic Solanke",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "10",
+   "name": "Liverpool FC",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "11",
+   "name": "Alisson Becker",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "12",
+   "name": "Virgil van Dijk",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "13",
+   "name": "Ibrahima Konaté",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "14",
+   "name": "Jeremie Frimpong",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "15",
+   "name": "Andy Robertson",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "16",
+   "name": "Milos Kerkez",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "17",
+   "name": "Conor Bradley",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "18",
+   "name": "Joe Gomez",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "19",
+   "name": "Dominik Szoboszlai",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "20",
+   "name": "Alexis Mac Allister",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "21",
+   "name": "Ryan Gravenberch",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "22",
+   "name": "Florian Wirtz",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "23",
+   "name": "Curtis Jones",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "24",
+   "name": "Wataru Endo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "25",
+   "name": "Luis Díaz",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "26",
+   "name": "Mohamed Salah",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "27",
+   "name": "Cody Gakpo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "28",
+   "name": "Arsenal",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "29",
+   "name": "David Raya",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "30",
+   "name": "William Saliba",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "31",
+   "name": "Ben White",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "32",
+   "name": "Gabriel",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "33",
+   "name": "Riccardo Calafiori",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "34",
+   "name": "Jurriën Timber",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "35",
+   "name": "Myles Lewis-Skelly",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "36",
+   "name": "Martín Zubimendi",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "37",
+   "name": "Martin Ødegaard",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "38",
+   "name": "Declan Rice",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "39",
+   "name": "Mikel Merino",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "40",
+   "name": "Ethan Nwaneri",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "41",
+   "name": "Kai Havertz",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "42",
+   "name": "Bukayo Saka",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "43",
+   "name": "Leandro Trossard",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "44",
+   "name": "Gabriel Martinelli",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "45",
+   "name": "Noni Madueke",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Arsenal"
+  },
+  {
+   "number": "46",
+   "name": "Manchester City",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "47",
+   "name": "Ederson",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "48",
+   "name": "Rúben Dias",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "49",
+   "name": "John Stones",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "50",
+   "name": "Joško Gvardiol",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "51",
+   "name": "Manuel Akanji",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "52",
+   "name": "Nathan Aké",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "53",
+   "name": "Abdukodir Khusanov",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "54",
+   "name": "Vitor Reis",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "55",
+   "name": "Bernardo Silva",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "56",
+   "name": "Claudio Echeverri",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "57",
+   "name": "Phil Foden",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "58",
+   "name": "Rodri",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "59",
+   "name": "Nico González",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "60",
+   "name": "Jérémy Doku",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "61",
+   "name": "Sávio",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "62",
+   "name": "Omar Marmoush",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "63",
+   "name": "Erling Haaland",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "64",
+   "name": "Chelsea FC",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "65",
+   "name": "Robert Sanchez",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "66",
+   "name": "Reece James",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "67",
+   "name": "Tosin Adarabioyo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "68",
+   "name": "Enzo Fernández",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "69",
+   "name": "Moisés Caicedo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "70",
+   "name": "Estêvão",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "71",
+   "name": "Liam Delap",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "72",
+   "name": "Cole Palmer",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "73",
+   "name": "Newcastle United",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "74",
+   "name": "Nick Pope",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "75",
+   "name": "Lewis Hall",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "76",
+   "name": "Dan Burn",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "77",
+   "name": "Bruno Guimaraes",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "78",
+   "name": "Sandro Tonali",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "79",
+   "name": "Joelinton",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "80",
+   "name": "Alexander Isak",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "81",
+   "name": "Anthony Gordon",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "82",
+   "name": "Aston Villa",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "83",
+   "name": "Emiliano Martínez",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "84",
+   "name": "Ezri Konsa",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "85",
+   "name": "Pau Torres",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "86",
+   "name": "John McGinn",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "87",
+   "name": "Youri Tielemans",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "88",
+   "name": "Morgan Rogers",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "89",
+   "name": "Ollie Watkins",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "90",
+   "name": "Donyell Malen",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "91",
+   "name": "Nottingham Forest FC",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "92",
+   "name": "Matz Sels",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "93",
+   "name": "Nikola Milenkovic",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "94",
+   "name": "Murillo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "95",
+   "name": "Ola Aina",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "96",
+   "name": "Morgan Gibbs-White",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "97",
+   "name": "Ryan Yates",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "98",
+   "name": "Chris Wood",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "99",
+   "name": "Callum Hudson-Odoi",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "100",
+   "name": "FC Barcelona",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "101",
+   "name": "Inigo Martinez",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "102",
+   "name": "Ronald Araújo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "103",
+   "name": "Jules Koundé",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "104",
+   "name": "Pau Cubarsi",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "105",
+   "name": "Alejandro Balde",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "106",
+   "name": "Marc Bernal",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "107",
+   "name": "Frenkie de Jong",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "108",
+   "name": "Fermín López",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "109",
+   "name": "Pedri",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "110",
+   "name": "Gavi",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "111",
+   "name": "Marc Casado",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "112",
+   "name": "Dani Olmo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "113",
+   "name": "Lamine Yamal",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "114",
+   "name": "Robert Lewandowski",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "115",
+   "name": "Ferran Torres",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "116",
+   "name": "Pau Víctor",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "117",
+   "name": "Raphinha",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "118",
+   "name": "Real Madrid C.F.",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "119",
+   "name": "Thibaut Courtois",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "120",
+   "name": "Antonio Rüdiger",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "121",
+   "name": "Éder Militão",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "122",
+   "name": "Daniel Carvajal",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "123",
+   "name": "Trent Alexander-Arnold",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "124",
+   "name": "Ferland Mendy",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "125",
+   "name": "Dean Huijsen",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "126",
+   "name": "David Alaba",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "127",
+   "name": "Aurélien Tchouameni",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "128",
+   "name": "Eduardo Camavinga",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "129",
+   "name": "Federico Valverde",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "130",
+   "name": "Jude Bellingham",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "131",
+   "name": "Arda Güler",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "132",
+   "name": "Kylian Mbappé",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "133",
+   "name": "Rodrygo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "134",
+   "name": "Endrick",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "135",
+   "name": "Vini Jr.",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "136",
+   "name": "Atlético de Madrid",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "137",
+   "name": "Jan Oblak",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "138",
+   "name": "José María Giménez",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "139",
+   "name": "Koke",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "140",
+   "name": "Conor Gallagher",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "141",
+   "name": "Pablo Barrios",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "142",
+   "name": "Marcos Llorente",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "143",
+   "name": "Antoine Griezmann",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "144",
+   "name": "Julián Álvarez",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "145",
+   "name": "VfB Stuttgart",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "146",
+   "name": "Alexander Nübel",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "147",
+   "name": "Josha Vagnoman",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "148",
+   "name": "Maximilian Mittelstädt",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "149",
+   "name": "Jeff Chabot",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "150",
+   "name": "Atakan Karazor",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "151",
+   "name": "Angelo Stiller",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "152",
+   "name": "Deniz Undav",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "153",
+   "name": "Ermedin Demirović",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "154",
+   "name": "FC Bayern München",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "155",
+   "name": "Manuel Neuer",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "156",
+   "name": "Josip Stanišić",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "157",
+   "name": "Kim Minjae",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "158",
+   "name": "Alphonso Davies",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "159",
+   "name": "Dayot Upamecano",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "160",
+   "name": "Raphaël Guerreiro",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "161",
+   "name": "Jonathan Tah",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "162",
+   "name": "Hiroki Ito",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "163",
+   "name": "Joshua Kimmich",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "164",
+   "name": "João Palhinha",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "165",
+   "name": "Konrad Laimer",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "166",
+   "name": "Aleksandar Pavlović",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "167",
+   "name": "Leon Goretzka",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "168",
+   "name": "Michael Olise",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "169",
+   "name": "Jamal Musiala",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "170",
+   "name": "Serge Gnabry",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "171",
+   "name": "Harry Kane",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "172",
+   "name": "Bayer 04 Leverkusen",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "173",
+   "name": "Lukas Hradecky",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "174",
+   "name": "Alejandro Grimaldo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "175",
+   "name": "Piero Hincapié",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "176",
+   "name": "Robert Andrich",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "177",
+   "name": "Exequiel Palacios",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "178",
+   "name": "Granit Xhaka",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "179",
+   "name": "Aleix García",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "180",
+   "name": "Patrik Schick",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "181",
+   "name": "Eintracht Frankfurt",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "182",
+   "name": "Kevin Trapp",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "183",
+   "name": "Robin Koch",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "184",
+   "name": "Rasmus Kristensen",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "185",
+   "name": "Arthur Theate",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "186",
+   "name": "Mario Götze",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "187",
+   "name": "Hugo Larsson",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "188",
+   "name": "Ellyes Skhiri",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "189",
+   "name": "Hugo Ékitike",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "190",
+   "name": "Borussia Dortmund",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "191",
+   "name": "Gregor Kobel",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "192",
+   "name": "Nico Schlotterbeck",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "193",
+   "name": "Waldemar Anton",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "194",
+   "name": "Marcel Sabitzer",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "195",
+   "name": "Emre Can",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "196",
+   "name": "Julian Brandt",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "197",
+   "name": "Maximilian Beier",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "198",
+   "name": "Serhou Guirassy",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "199",
+   "name": "Sporting CP",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "200",
+   "name": "Ousmane Diomande",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "201",
+   "name": "Zeno Debast",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "202",
+   "name": "Gonçalo Inácio",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "203",
+   "name": "Morten Hjulmand",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "204",
+   "name": "Pedro Gonçalves",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "205",
+   "name": "Viktor Gyökeres",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "206",
+   "name": "Francisco Trincão",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "207",
+   "name": "Geovany Quenda",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "208",
+   "name": "SL Benfica",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "209",
+   "name": "Antonio Silva",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "210",
+   "name": "Nicolás Otamendi",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "211",
+   "name": "Gianluca Prestianni",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "212",
+   "name": "Fredrik Aursnes",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "213",
+   "name": "Florentino",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "214",
+   "name": "Andreas Schjelderup",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "215",
+   "name": "Kerem Akturkoglu",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "216",
+   "name": "Vangelis Pavlidis",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "217",
+   "name": "AFC Ajax",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "218",
+   "name": "Remko Pasveer",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "219",
+   "name": "Jorrel Hato",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "220",
+   "name": "Youri Baas",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "221",
+   "name": "Youri Regeer",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "222",
+   "name": "Davy Klaassen",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "223",
+   "name": "Kenneth Taylor",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "224",
+   "name": "Brian Brobbey",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "225",
+   "name": "Mika Godts",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "226",
+   "name": "Paris Saint-Germain",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "227",
+   "name": "Gianluigi Donnarumma",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "228",
+   "name": "Marquinhos",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "229",
+   "name": "Willian Pacho",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "230",
+   "name": "Nuno Mendes",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "231",
+   "name": "Lucas Beraldo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "232",
+   "name": "Achraf Hakimi",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "233",
+   "name": "Lucas Hernández",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "234",
+   "name": "João Neves",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "235",
+   "name": "Warren Zaïre-Emery",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "236",
+   "name": "Vitinha",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "237",
+   "name": "Fabián Ruiz",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "238",
+   "name": "Lee Kang-in",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "239",
+   "name": "Désiré Doué",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "240",
+   "name": "Bradley Barcola",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "241",
+   "name": "Khvicha Kvaratskhelia",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "242",
+   "name": "Ousmane Dembélé",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "243",
+   "name": "Gonçalo Ramos",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "244",
+   "name": "SSC Napoli",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "245",
+   "name": "Alex Meret",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "246",
+   "name": "Giovanni Di Lorenzo",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "247",
+   "name": "Alessandro Buongiorno",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "248",
+   "name": "Billy Gilmour",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "249",
+   "name": "André-Frank Zambo Anguissa",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "250",
+   "name": "Scott McTominay",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "251",
+   "name": "Romelu Lukaku",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "252",
+   "name": "Matteo Politano",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "253",
+   "name": "FC Internazionale Milano",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "254",
+   "name": "Yann Sommer",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "255",
+   "name": "Alessandro Bastoni",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "256",
+   "name": "Federico Dimarco",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "257",
+   "name": "Denzel Dumfries",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "258",
+   "name": "Nicolò Barella",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "259",
+   "name": "Hakan Çalhanoğlu",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "260",
+   "name": "Lautaro Martínez",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "261",
+   "name": "Marcus Thuram",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "262",
+   "name": "Juventus",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "263",
+   "name": "Michele di Gregorio",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "264",
+   "name": "Pierre Kalulu",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "265",
+   "name": "Andrea Cambiaso",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "266",
+   "name": "Manuel Locatelli",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "267",
+   "name": "Teun Koopmeiners",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "268",
+   "name": "Weston McKennie",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "269",
+   "name": "Khéphren Thuram",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "270",
+   "name": "Kenan Yıldız",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Juventus"
+  },
+  {
+   "number": "271",
+   "name": "Bologna FC 1909",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "272",
+   "name": "Łukasz Skorupski",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "273",
+   "name": "Juan Miranda",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "274",
+   "name": "Lewis Ferguson",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "275",
+   "name": "Remo Freuler",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "276",
+   "name": "Jens Odgaard",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "277",
+   "name": "Dan Ndoye",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "278",
+   "name": "Riccardo Orsolini",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "279",
+   "name": "Santiago Castro",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "280",
+   "name": "ACF Fiorentina",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "281",
+   "name": "David de Gea",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "282",
+   "name": "Luca Ranieri",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "283",
+   "name": "Dodo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "284",
+   "name": "Pietro Comuzzo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "285",
+   "name": "Rolando Mandragora",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "286",
+   "name": "Nicolò Fagioli",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "287",
+   "name": "Cher Ndour",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "288",
+   "name": "Moise Kean",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "289",
+   "name": "FC Salzburg",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "290",
+   "name": "Alexander Schlager",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "291",
+   "name": "Samson Baidoo",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "292",
+   "name": "Aleksa Terzic",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "293",
+   "name": "Mads Bidstrup",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "294",
+   "name": "Oscar Gloukh",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "295",
+   "name": "Bobby Clark",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "296",
+   "name": "Dorgeles Nene",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "297",
+   "name": "Karim Konaté",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "298",
+   "name": "Celtic FC",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "299",
+   "name": "Kasper Schmeichel",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "300",
+   "name": "Cameron Carter-Vickers",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "301",
+   "name": "Callum McGregor",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "302",
+   "name": "Daizen Maeda",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "303",
+   "name": "Athletic Club",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "304",
+   "name": "Unai Simon",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "305",
+   "name": "Dani Vivian",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "306",
+   "name": "Iñaki Williams",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "307",
+   "name": "Rangers FC",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "308",
+   "name": "Jack Butland",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "309",
+   "name": "James Tavernier",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "310",
+   "name": "Robin Pröpper",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "311",
+   "name": "Nedim Bajrami",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "312",
+   "name": "FC Porto",
+   "type": "Vereinswappen",
+   "rarity": "common",
+   "club": "FC Porto"
+  },
+  {
+   "number": "313",
+   "name": "Diogo Costa",
+   "type": "Leader",
+   "rarity": "common",
+   "club": "FC Porto"
+  },
+  {
+   "number": "314",
+   "name": "Alan Varela",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Porto"
+  },
+  {
+   "number": "315",
+   "name": "Samu Aghehowa",
+   "type": "Spieler",
+   "rarity": "common",
+   "club": "FC Porto"
+  },
+  {
+   "number": "316",
+   "name": "Jeremie Frimpong",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "317",
+   "name": "William Saliba",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Arsenal"
+  },
+  {
+   "number": "318",
+   "name": "Joško Gvardiol",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "319",
+   "name": "Reece James",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "320",
+   "name": "Dan Burn",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "321",
+   "name": "Pau Torres",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "322",
+   "name": "Elliot Anderson",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "323",
+   "name": "Pedro Porro",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "324",
+   "name": "Pedri",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "325",
+   "name": "Jude Bellingham",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "326",
+   "name": "José María Giménez",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "327",
+   "name": "Oihan Sancet",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "328",
+   "name": "Gorka Guruzeta",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "329",
+   "name": "Alphonso Davies",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "330",
+   "name": "Alejandro Grimaldo",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "331",
+   "name": "Emre Can",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "332",
+   "name": "Nuno Mendes",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "333",
+   "name": "Zeno Debast",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "334",
+   "name": "João Mário",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "FC Porto"
+  },
+  {
+   "number": "335",
+   "name": "Youri Baas",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "336",
+   "name": "David Neres",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "337",
+   "name": "Federico Dimarco",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "338",
+   "name": "Michele di Gregorio",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Juventus"
+  },
+  {
+   "number": "339",
+   "name": "Juan Miranda",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "340",
+   "name": "Dodo",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "341",
+   "name": "Arthur Theate",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "342",
+   "name": "Cyriel Dessers",
+   "type": "Man of the Match Wildcard",
+   "rarity": "special",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "MAW1",
+   "name": "Phil Foden",
+   "type": "Design a Match Attax Card Winner",
+   "rarity": "common",
+   "club": "Manchester City"
+  },
+  {
+   "number": "343",
+   "name": "Virgil van Dijk",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "344",
+   "name": "Xabi Alonso",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "345",
+   "name": "Rúben Dias",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "346",
+   "name": "Ashley Cole",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Arsenal"
+  },
+  {
+   "number": "347",
+   "name": "Frank Lampard",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "348",
+   "name": "Fernando Torres",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "349",
+   "name": "Xavi Hernández",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "350",
+   "name": "Andrés Iniesta",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "351",
+   "name": "Lionel Messi",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "352",
+   "name": "Daniel Carvajal",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "353",
+   "name": "Toni Kroos",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "354",
+   "name": "Raúl",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "355",
+   "name": "Diego Godín",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "356",
+   "name": "Antoine Griezmann",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "357",
+   "name": "Manuel Neuer",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "358",
+   "name": "Bastian Schweinsteiger",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "359",
+   "name": "Samuel Eto'o",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "360",
+   "name": "Alessandro Del Piero",
+   "type": "Cup Champions",
+   "rarity": "special",
+   "club": "Juventus"
+  },
+  {
+   "number": "361",
+   "name": "Ryan Gravenberch",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "362",
+   "name": "Mikel Merino",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Arsenal"
+  },
+  {
+   "number": "363",
+   "name": "Rodri",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "364",
+   "name": "Tosin Adarabioyo",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "365",
+   "name": "Chris Wood",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "366",
+   "name": "Brennan Johnson",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "367",
+   "name": "Frenkie de Jong",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "368",
+   "name": "Koke",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "369",
+   "name": "Iñaki Williams",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "370",
+   "name": "Mario Götze",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "371",
+   "name": "Marcel Sabitzer",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "372",
+   "name": "Vitinha",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "373",
+   "name": "Gonçalo Inácio",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "374",
+   "name": "Kenneth Taylor",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "375",
+   "name": "Weston McKennie",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Juventus"
+  },
+  {
+   "number": "376",
+   "name": "Riccardo Orsolini",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "377",
+   "name": "Daizen Maeda",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "378",
+   "name": "Mohamed Diomande",
+   "type": "All-Action Hero",
+   "rarity": "special",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "379",
+   "name": "Ibrahima Konaté",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "380",
+   "name": "Nicolas Jackson",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "381",
+   "name": "Donyell Malen",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "382",
+   "name": "Micky van de Ven",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "383",
+   "name": "Dani Olmo",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "384",
+   "name": "Aurélien Tchouameni",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "385",
+   "name": "Pepê",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "FC Porto"
+  },
+  {
+   "number": "386",
+   "name": "Alessandro Buongiorno",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "387",
+   "name": "Andrea Cambiaso",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Juventus"
+  },
+  {
+   "number": "388",
+   "name": "David Raya",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Arsenal"
+  },
+  {
+   "number": "389",
+   "name": "Jan Oblak",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "390",
+   "name": "Unai Simon",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "391",
+   "name": "Kevin Trapp",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "392",
+   "name": "Gregor Kobel",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "393",
+   "name": "Gianluigi Donnarumma",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "394",
+   "name": "Yann Sommer",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "395",
+   "name": "Manuel Neuer",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "396",
+   "name": "Kasper Schmeichel",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "397",
+   "name": "Bruno Guimaraes",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "398",
+   "name": "Ryan Yates",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Nottingham Forest FC"
+  },
+  {
+   "number": "399",
+   "name": "Atakan Karazor",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "400",
+   "name": "Morten Hjulmand",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "401",
+   "name": "Bernardo Silva",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "402",
+   "name": "Lewis Ferguson",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "403",
+   "name": "Luca Ranieri",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "404",
+   "name": "Mads Bidstrup",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "FC Salzburg"
+  },
+  {
+   "number": "405",
+   "name": "James Tavernier",
+   "type": "Heritage",
+   "rarity": "special",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "406",
+   "name": "Harvey Elliott",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "407",
+   "name": "Mohamed Salah",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "408",
+   "name": "Erling Haaland",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "409",
+   "name": "Fernando Torres",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "410",
+   "name": "Ollie Watkins",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "411",
+   "name": "Endrick",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "412",
+   "name": "Julián Álvarez",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "413",
+   "name": "Ousmane Dembélé",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "414",
+   "name": "Weston McKennie",
+   "type": "Counter Attax",
+   "rarity": "special",
+   "club": "Juventus"
+  },
+  {
+   "number": "415",
+   "name": "Roberto Firmino",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "416",
+   "name": "Eden Hazard",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "417",
+   "name": "Ronaldinho",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "418",
+   "name": "Ronaldo",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "419",
+   "name": "David Villa",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "420",
+   "name": "Franck Ribéry",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "421",
+   "name": "Dimitar Berbatov",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "422",
+   "name": "Adriano",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "423",
+   "name": "Zinédine Zidane",
+   "type": "Showboat",
+   "rarity": "special",
+   "club": "Juventus"
+  },
+  {
+   "number": "424",
+   "name": "Jerzy Dudek",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "425",
+   "name": "Rodri",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "426",
+   "name": "Didier Drogba",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "427",
+   "name": "Morgan Rogers",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "428",
+   "name": "Brennan Johnson",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "429",
+   "name": "David Villa",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "430",
+   "name": "Lionel Messi",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "431",
+   "name": "Neymar Jr",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "432",
+   "name": "Gareth Bale",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "433",
+   "name": "Rodrygo",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "434",
+   "name": "Antoine Griezmann",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "435",
+   "name": "Joshua Kimmich",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "436",
+   "name": "Harry Kane",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "437",
+   "name": "Patrik Schick",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "438",
+   "name": "Gianluigi Donnarumma",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "439",
+   "name": "Francesco Acerbi",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "440",
+   "name": "Shunsuke Nakamura",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "441",
+   "name": "James Tavernier",
+   "type": "Magic Memories",
+   "rarity": "special",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "442",
+   "name": "Cody Gakpo",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "443",
+   "name": "Kai Havertz",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Arsenal"
+  },
+  {
+   "number": "444",
+   "name": "Omar Marmoush",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Manchester City"
+  },
+  {
+   "number": "445",
+   "name": "Cole Palmer",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "446",
+   "name": "Anthony Gordon",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "447",
+   "name": "Dominic Solanke",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "448",
+   "name": "Lamine Yamal",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "449",
+   "name": "Vini Jr.",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "450",
+   "name": "Antoine Griezmann",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "451",
+   "name": "Nico Williams",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "452",
+   "name": "Michael Olise",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "453",
+   "name": "Deniz Undav",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "454",
+   "name": "Bradley Barcola",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "455",
+   "name": "Romelu Lukaku",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "456",
+   "name": "Denzel Dumfries",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "457",
+   "name": "Moise Kean",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "ACF Fiorentina"
+  },
+  {
+   "number": "458",
+   "name": "Samu Aghehowa",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "FC Porto"
+  },
+  {
+   "number": "459",
+   "name": "Conrad Harder",
+   "type": "Stealth Strike",
+   "rarity": "special",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "460",
+   "name": "Gianluigi Donnarumma",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "461",
+   "name": "Trent Alexander-Arnold",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "462",
+   "name": "Denzel Dumfries",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "463",
+   "name": "Declan Rice",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "464",
+   "name": "Pedri",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "465",
+   "name": "João Neves",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "466",
+   "name": "Mohamed Salah",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "467",
+   "name": "Raphinha",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "468",
+   "name": "Ousmane Dembélé Unbeatable 101",
+   "type": "100 Club",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "T1",
+   "name": "Tactic Card",
+   "type": "Tactic Card",
+   "rarity": "common"
+  },
+  {
+   "number": "LE1",
+   "name": "Erling Haaland",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "LE2",
+   "name": "Kylian Mbappé",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "LE3",
+   "name": "Francesco Pio Esposito",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "LE4",
+   "name": "Morgan Rogers",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "LE5",
+   "name": "Pau Cubarsi",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "LE6",
+   "name": "Nico Williams",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Athletic Club"
+  },
+  {
+   "number": "LE7",
+   "name": "Désiré Doué",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "LE8",
+   "name": "Sávio",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "LE9",
+   "name": "Florian Wirtz",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "LE10",
+   "name": "Endrick",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "LE11",
+   "name": "Geovany Quenda",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "LE12",
+   "name": "Arne Engels",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "LE13",
+   "name": "Myles Lewis-Skelly",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "LE14",
+   "name": "Gavi",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "LE15",
+   "name": "Jamal Musiala",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "LE16",
+   "name": "Antonio Silva",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "SL Benfica"
+  },
+  {
+   "number": "LE17",
+   "name": "Jorrel Hato",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "AFC Ajax"
+  },
+  {
+   "number": "LE18",
+   "name": "Archie Gray",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "LE19",
+   "name": "Dean Huijsen",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "LE20",
+   "name": "Jobe Bellingham",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "LE21",
+   "name": "Enzo Millot",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "VfB Stuttgart"
+  },
+  {
+   "number": "LE22",
+   "name": "Rodrigo Mora",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "FC Porto"
+  },
+  {
+   "number": "LE23",
+   "name": "Ethan Nwaneri",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "LE24",
+   "name": "Rayan Cherki",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "LE25",
+   "name": "Estêvão",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "LE26",
+   "name": "João Neves",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "LE27",
+   "name": "Jefté",
+   "type": "Limited Edition Starboy",
+   "rarity": "rare",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "LE28",
+   "name": "Harry Kane",
+   "type": "Limited Edition",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BG1",
+   "name": "Gabriel Martinelli",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "BG2",
+   "name": "Omar Marmoush",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "BG3",
+   "name": "Estêvão",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "BG4",
+   "name": "Robert Lewandowski",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "BG5",
+   "name": "Vini Jr.",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "BG6",
+   "name": "Scott McTominay",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "BG7",
+   "name": "Alessandro Bastoni",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "BG8",
+   "name": "Désiré Doué",
+   "type": "Black Gold Limited Edition",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "GLE1",
+   "name": "Erling Haaland",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "GLE2",
+   "name": "Raphinha",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "GLE3",
+   "name": "Scott McTominay",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "GLE4",
+   "name": "Virgil van Dijk",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "GLE5",
+   "name": "Jude Bellingham",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "GLE6",
+   "name": "Lautaro Martínez",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "GLE7",
+   "name": "Cole Palmer",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "GLE8",
+   "name": "Harry Kane",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "GLE9",
+   "name": "Ousmane Dembélé",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "GLE10",
+   "name": "Declan Rice",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "GLE11",
+   "name": "Conor Gallagher",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "GLE12",
+   "name": "Granit Xhaka",
+   "type": "Gladiators Limited Edition",
+   "rarity": "superRare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "GR1",
+   "name": "Alexis Mac Allister",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "GR2",
+   "name": "Jérémy Doku",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "GR3",
+   "name": "Sandro Tonali",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "GR4",
+   "name": "Morgan Rogers",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Aston Villa"
+  },
+  {
+   "number": "GR5",
+   "name": "Dominic Solanke",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "GR6",
+   "name": "Gavi",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "GR7",
+   "name": "Arda Güler",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "GR8",
+   "name": "Achraf Hakimi",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "GR9",
+   "name": "Fabián Ruiz",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "GR10",
+   "name": "Hakan Çalhanoğlu",
+   "type": "Gold Rush Ultra Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "PL1",
+   "name": "Alexis Mac Allister",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "PL2",
+   "name": "Martin Ødegaard",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "PL3",
+   "name": "Enzo Fernández",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "PL4",
+   "name": "Sávio",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "PL5",
+   "name": "Trent Alexander-Arnold",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "PL6",
+   "name": "Joshua Kimmich",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "PL7",
+   "name": "Khvicha Kvaratskhelia",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "PL8",
+   "name": "Scott McTominay",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "PL9",
+   "name": "Alessandro Bastoni",
+   "type": "Platinum Pull Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "QELE1",
+   "name": "Vicky López",
+   "type": "Update Limited Edition",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "SPTLE1",
+   "name": "Ousmane Dembélé",
+   "type": "Update Limited Edition",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "STLE1",
+   "name": "Franco Mastantuono",
+   "type": "Update Limited Edition",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "WLE1",
+   "name": "Omar Marmoush",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "WLE2",
+   "name": "Trent Alexander-Arnold",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "WLE3",
+   "name": "Michael Olise",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "WLE4",
+   "name": "Alexander Isak",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "WLE5",
+   "name": "Julián Álvarez",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "WLE6",
+   "name": "Romelu Lukaku",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "WLE7",
+   "name": "Bukayo Saka",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "WLE8",
+   "name": "Lamine Yamal",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "WLE9",
+   "name": "Federico Dimarco",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "WLE10",
+   "name": "Florian Wirtz",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "WLE11",
+   "name": "Kylian Mbappé",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "WLE12",
+   "name": "Khvicha Kvaratskhelia",
+   "type": "Worldies Limited Edition",
+   "rarity": "superRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "BM1",
+   "name": "Rodri",
+   "type": "Ball Master",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "BM2",
+   "name": "Mohamed Salah",
+   "type": "Ball Master",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "BM3",
+   "name": "Vini Jr.",
+   "type": "Ball Master",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "BM4",
+   "name": "Jamal Musiala",
+   "type": "Ball Master",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BE1",
+   "name": "Virgil van Dijk",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "BE2",
+   "name": "Bukayo Saka",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "BE3",
+   "name": "Lamine Yamal",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "BE4",
+   "name": "Rodrygo",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "BE5",
+   "name": "Julián Álvarez",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "BE6",
+   "name": "Joshua Kimmich",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "BE7",
+   "name": "Serhou Guirassy",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "BE8",
+   "name": "Khvicha Kvaratskhelia",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "BE9",
+   "name": "Marcus Thuram",
+   "type": "Black Edge Edition",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "CA1",
+   "name": "Raphinha MVP",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "CA2",
+   "name": "Désiré Doué Best New Player",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "CA3",
+   "name": "Lamine Yamal Amazing Assist",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "CA4",
+   "name": "Julián Álvarez Glorious Goal",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "CA5",
+   "name": "Gianluigi Donnarumma Super Save",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "CA6",
+   "name": "Mohamed Salah Best Goal Celebration",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "CA7",
+   "name": "Harry Kane King of Headers",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "CA8",
+   "name": "Achraf Hakimi Fastest Player",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "CA9",
+   "name": "Serhou Guirassy Top Scorer",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "CA10",
+   "name": "João Neves Endless Energy",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "CA11",
+   "name": "Raphinha Long Shot Master",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "CA12",
+   "name": "Vitinha Pass Master",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "CA13",
+   "name": "Davide Frattesi Instant Impact",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "CA14",
+   "name": "Declan Rice Freekick Wonder",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "CA15",
+   "name": "Vini Jr. Dribble King",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "CA16",
+   "name": "Jude Bellingham Last-Minute Hero",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "CA17",
+   "name": "Alisson Becker Away Expert",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "CA18",
+   "name": "Marquinhos Captain Fantastic",
+   "type": "Chrome Award Winner",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "QEEN",
+   "name": "Mariona Caldentey",
+   "type": "Energy",
+   "rarity": "rare",
+   "club": "Arsenal Women"
+  },
+  {
+   "number": "SBEN",
+   "name": "Alexander Isak",
+   "type": "Energy",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "STEN",
+   "name": "Viktor Gyökeres",
+   "type": "Energy",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "HOF1",
+   "name": "Steven Gerrard",
+   "type": "Hall of Fame Chrome",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "HOF2",
+   "name": "Didier Drogba",
+   "type": "Hall of Fame Chrome",
+   "rarity": "rare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "HOF3",
+   "name": "Gareth Bale",
+   "type": "Hall of Fame Chrome",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "HOF4",
+   "name": "Neymar Jr",
+   "type": "Hall of Fame Chrome",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "HOF5",
+   "name": "Bastian Schweinsteiger",
+   "type": "Hall of Fame Chrome",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "HOF6",
+   "name": "Wesley Sneijder",
+   "type": "Hall of Fame Chrome",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "HOF7",
+   "name": "Ronaldinho",
+   "type": "Hall of Fame Chrome",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "IN1",
+   "name": "Mohamed Salah",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "IN2",
+   "name": "Bukayo Saka",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "IN3",
+   "name": "Erling Haaland",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "IN4",
+   "name": "Robert Lewandowski",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "IN5",
+   "name": "Kylian Mbappé",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "IN6",
+   "name": "Jude Bellingham",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "IN7",
+   "name": "Jamal Musiala",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "IN8",
+   "name": "Vitinha",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "IN9",
+   "name": "Lautaro Martínez",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "IN10",
+   "name": "Franck Ribéry",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "IN11",
+   "name": "Zinédine Zidane",
+   "type": "Infinity",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "LC-RN",
+   "name": "Ronaldinho Neymar Jr",
+   "type": "Lethal Combo Chrome",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "QE1",
+   "name": "Alessia Russo",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Arsenal Women"
+  },
+  {
+   "number": "QE2",
+   "name": "Cristiana Girelli",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Juventus Women"
+  },
+  {
+   "number": "QE3",
+   "name": "Klara Bühl",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "FC Bayern München Women"
+  },
+  {
+   "number": "QE4",
+   "name": "Chloe Kelly",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Arsenal Women"
+  },
+  {
+   "number": "QE5",
+   "name": "Caroline Weir",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Real Madrid C.F. Women"
+  },
+  {
+   "number": "QE6",
+   "name": "Olivia Smith",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Arsenal Women"
+  },
+  {
+   "number": "QE7",
+   "name": "Alexia Putellas",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "FC Barcelona Women"
+  },
+  {
+   "number": "QE8",
+   "name": "Melchie Dumornay",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "OL Lyonnes"
+  },
+  {
+   "number": "QE9",
+   "name": "Aitana Bonmatí",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "FC Barcelona Women"
+  },
+  {
+   "number": "QE10",
+   "name": "Hannah Hampton",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Chelsea FC Women"
+  },
+  {
+   "number": "QE11",
+   "name": "Ewa Pajor",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "FC Barcelona Women"
+  },
+  {
+   "number": "QE12",
+   "name": "Clara Mateo",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Paris FC"
+  },
+  {
+   "number": "QE13",
+   "name": "Jule Brand",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "OL Lyonnes"
+  },
+  {
+   "number": "QE14",
+   "name": "Georgia Stanway",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "FC Bayern München Women"
+  },
+  {
+   "number": "QE15",
+   "name": "Alyssa Thompson",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Chelsea FC Women"
+  },
+  {
+   "number": "QE16",
+   "name": "Ella Toone",
+   "type": "Queens of Europe",
+   "rarity": "rare",
+   "club": "Manchester United"
+  },
+  {
+   "number": "ICE-CP",
+   "name": "Cole Palmer",
+   "type": "Red Hot & Cold",
+   "rarity": "rare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "RH-LY",
+   "name": "Lamine Yamal",
+   "type": "Red Hot & Cold",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "ST1",
+   "name": "Hugo Ékitike",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "ST2",
+   "name": "Álvaro Carreras",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "ST3",
+   "name": "Paul Pogba",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "AS Monaco"
+  },
+  {
+   "number": "ST4",
+   "name": "Jarell Quansah",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "ST5",
+   "name": "Tijjani Reijnders",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "ST6",
+   "name": "Anthony Elanga",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "ST7",
+   "name": "Thiago Almada",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "ST8",
+   "name": "Petar Sučić",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "ST9",
+   "name": "Mohammed Kudus",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "ST10",
+   "name": "Noa Lang",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "ST11",
+   "name": "Kevin de Bruyne",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "ST12",
+   "name": "Malik Tillman",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "ST13",
+   "name": "Joao Pedro",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "ST14",
+   "name": "Luis Díaz",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "ST15",
+   "name": "Marcus Rashford",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "ST16",
+   "name": "Jonathan David",
+   "type": "Scream Team",
+   "rarity": "rare",
+   "club": "Juventus"
+  },
+  {
+   "number": "SB1",
+   "name": "Raphinha",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "SB2",
+   "name": "Florian Wirtz",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "SB3",
+   "name": "Désiré Doué",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "SB4",
+   "name": "Jonathan Burkardt",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "SB5",
+   "name": "Jude Bellingham",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "SB6",
+   "name": "Alejandro Garnacho",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "SB7",
+   "name": "Jobe Bellingham",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "SB8",
+   "name": "Nick Woltemade",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "SB9",
+   "name": "Eberechi Eze",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "SB10",
+   "name": "Gianluigi Donnarumma",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "SB11",
+   "name": "Scott McTominay",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "SB12",
+   "name": "Lautaro Martínez",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "SB13",
+   "name": "Illia Zabarnyi",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "SB14",
+   "name": "Julián Álvarez",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "SB15",
+   "name": "Xavi Simons",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "SB16",
+   "name": "Nicolas Jackson",
+   "type": "Star Ballers",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "SZ1",
+   "name": "Kevin Trapp",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Eintracht Frankfurt"
+  },
+  {
+   "number": "SZ2",
+   "name": "Alistair Johnston",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Celtic FC"
+  },
+  {
+   "number": "SZ3",
+   "name": "Marc Cucurella",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "SZ4",
+   "name": "Conor Gallagher",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "SZ5",
+   "name": "Jude Bellingham",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "SZ6",
+   "name": "Stephen Eustaquio",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "FC Porto"
+  },
+  {
+   "number": "SZ7",
+   "name": "Khvicha Kvaratskhelia",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "SZ8",
+   "name": "Paul Gascoigne",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Rangers FC"
+  },
+  {
+   "number": "SZ9",
+   "name": "Alan Shearer",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "SZ10",
+   "name": "Lamine Yamal",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "SZ11",
+   "name": "Neymar Jr",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "SZ12",
+   "name": "Trent Alexander-Arnold",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Real Madrid C.F."
+  },
+  {
+   "number": "SZ13",
+   "name": "Pascal Groß",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "SZ14",
+   "name": "Désiré Doué",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "SZ15",
+   "name": "Lucas Bergvall",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "SZ16",
+   "name": "Weston McKennie",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Juventus"
+  },
+  {
+   "number": "SZ17",
+   "name": "Michael Olise",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "SZ18",
+   "name": "Cody Gakpo",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "SZ19",
+   "name": "Conrad Harder",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "SZ20",
+   "name": "Alejandro Grimaldo",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Bayer 04 Leverkusen"
+  },
+  {
+   "number": "SZ21",
+   "name": "David Silva",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "SZ22",
+   "name": "Ethan Nwaneri",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "Arsenal"
+  },
+  {
+   "number": "SZ23",
+   "name": "Nicolò Barella",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "SZ24",
+   "name": "Lorenzo Insigne",
+   "type": "Squad Zone Festive Edition",
+   "rarity": "rare",
+   "club": "SSC Napoli"
+  },
+  {
+   "number": "GRD1",
+   "name": "Phil Foden",
+   "type": "The Graduates",
+   "rarity": "rare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "GRD2",
+   "name": "Reece James",
+   "type": "The Graduates",
+   "rarity": "rare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "GRD3",
+   "name": "Lionel Messi",
+   "type": "The Graduates",
+   "rarity": "rare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "GRD4",
+   "name": "Philipp Lahm",
+   "type": "The Graduates",
+   "rarity": "rare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "JR-AB",
+   "name": "Alessandro Bastoni",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "JR-AG",
+   "name": "Antoine Griezmann",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Atlético de Madrid"
+  },
+  {
+   "number": "JR-BB",
+   "name": "Bradley Barcola",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Paris Saint-Germain"
+  },
+  {
+   "number": "JR-BG",
+   "name": "Bruno Guimaraes",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Newcastle United"
+  },
+  {
+   "number": "JR-CG",
+   "name": "Cody Gakpo",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "JR-DO",
+   "name": "Dani Olmo",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "JR-DS",
+   "name": "Dominic Solanke",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "JR-EF",
+   "name": "Enzo Fernández",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "JR-FL",
+   "name": "Fermín López",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "JR-GQ",
+   "name": "Geovany Quenda",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Sporting CP"
+  },
+  {
+   "number": "JR-JD",
+   "name": "Jérémy Doku",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "JR-JK",
+   "name": "Joshua Kimmich",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "FC Bayern München"
+  },
+  {
+   "number": "JR-LC",
+   "name": "Levi Colwill",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Chelsea FC"
+  },
+  {
+   "number": "JR-LY",
+   "name": "Lamine Yamal",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "FC Barcelona"
+  },
+  {
+   "number": "JR-MA",
+   "name": "Manuel Akanji",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "JR-MS",
+   "name": "Mohamed Salah",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Liverpool FC"
+  },
+  {
+   "number": "JR-MT",
+   "name": "Marcus Thuram",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "FC Internazionale Milano"
+  },
+  {
+   "number": "JR-NS",
+   "name": "Nico Schlotterbeck",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Borussia Dortmund"
+  },
+  {
+   "number": "JR-SAV",
+   "name": "Sávio",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Manchester City"
+  },
+  {
+   "number": "JR-SC",
+   "name": "Santiago Castro",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Bologna FC 1909"
+  },
+  {
+   "number": "JR-SHM",
+   "name": "Son Heung-Min",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Tottenham Hotspur"
+  },
+  {
+   "number": "JR-VIT",
+   "name": "Vitinha",
+   "type": "Jersey Relic",
+   "rarity": "ultraRare",
+   "club": "Paris Saint-Germain"
+  }
+ ]
+}
