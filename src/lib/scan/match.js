@@ -71,16 +71,31 @@ const TYPE_KEYWORDS = {
   'Spieler 2. Bundesliga': ['bundesliga']
 };
 
+/** Normalized card number: lowercase, no separators, no leading zeros after a prefix ("AK-07" -> "ak7"). */
+const numberKey = (n) => String(n).toLowerCase().replace(/[^a-z0-9]/g, '').replace(/([a-z])0+(?=\d)/g, '$1');
+
+// Generic words in type names that say nothing about the card's look.
+const GENERIC_TYPE_WORDS = new Set(['spieler', 'vereinswappen', 'leader', 'bundesliga', 'card', 'cards', 'the', 'and', 'match', 'attax', 'topps', 'uefa', 'champions', 'league', 'club']);
+
+/** Words of a card type to look for on the card (explicit list, else the type's own words). */
+function typeKeywords(type) {
+  if (!type) return null;
+  if (TYPE_KEYWORDS[type]) return TYPE_KEYWORDS[type];
+  const words = normalize(type).split(' ').filter((w) => w.length >= 3 && !GENERIC_TYPE_WORDS.has(w));
+  return words.length ? words : null;
+}
+
 /** Card numbers as they might appear in OCR text, normalized (e.g. "le12", "fe 3", "195"). */
 export function extractNumbers(text) {
   const t = (text ?? '').toUpperCase().replace(/[Oo](?=\d)/g, '0');
   const found = new Set();
-  for (const m of t.matchAll(/\b(LE|FE|AQ|U|C|DFL|JR|T)\s*[-–.]?\s*(\d{1,2})\b/g)) found.add(`${m[1]}${m[2]}`.toLowerCase());
+  // Prefixed numbers such as "LE1", "LE-12", "GLE 3", "AK-07" (insert and Limited Edition cards).
+  for (const m of t.matchAll(/\b([A-Z]{1,5})\s*[-–.]?\s*(\d{1,3})\b/g)) found.add(numberKey(`${m[1]}${m[2]}`));
   for (const m of t.matchAll(/(?:^|[^A-Z0-9-])(\d{1,3})(?![0-9])/g)) found.add(String(Number(m[1])));
   return found;
 }
 
-const numberKey = (n) => n.toLowerCase().replace(/[^a-z0-9]/g, '');
+
 
 /**
  * Ranks catalog cards for an OCR result.
@@ -88,7 +103,7 @@ const numberKey = (n) => n.toLowerCase().replace(/[^a-z0-9]/g, '');
  * @param {Array} cards catalog cards ({ number, name, club, type, id, ... })
  * @returns {Array<{card, score, reasons}>} best first
  */
-export function rankCandidates(text, cards, limit = 6) {
+export function rankCandidates(text, cards, limit = 10) {
   const norm = normalize(text);
   const tokens = norm.split(' ').filter((t) => t.length >= 2);
   const numbers = extractNumbers(text);
@@ -109,7 +124,7 @@ export function rankCandidates(text, cards, limit = 6) {
     const reasons = [];
     if (nameScore >= 0.5) reasons.push('Name');
     if (numberHit) { score += nameScore >= 0.5 ? 4 : 1.5; reasons.push('Nummer'); }
-    const kw = TYPE_KEYWORDS[card.type];
+    const kw = typeKeywords(card.type);
     if (kw && kw.some((k) => clubTokens.has(k))) { score += 1.5; reasons.push('Kartentyp'); }
     if (card.club) {
       const cw = normalize(card.club).split(' ').filter((w) => w.length >= 4);

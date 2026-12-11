@@ -56,3 +56,34 @@ describe('rankCandidates', () => {
     expect(rankCandidates('lorem ipsum dolor', cards)).toEqual([]);
   });
 });
+
+describe('Limited Edition and insert cards across all sets', () => {
+  const index = JSON.parse(readFileSync(new URL('../public/catalog/index.json', import.meta.url), 'utf8'));
+  const all = index.sets.flatMap((s) => {
+    const data = JSON.parse(readFileSync(new URL(`../public/catalog/${s.file}`, import.meta.url), 'utf8'));
+    return data.cards.map((c) => ({ ...c, setId: s.id, id: `${s.id}:${c.number}` }));
+  });
+
+  it('normalizes prefixes and leading zeros', () => {
+    const n = extractNumbers('AK-07 GLE 3 WLE12');
+    expect(n.has('ak7')).toBe(true);
+    expect(n.has('gle3')).toBe(true);
+    expect(n.has('wle12')).toBe(true);
+  });
+
+  it('finds the Haaland Limited Edition (UCC 2025/26) among all Haaland cards', () => {
+    const r = rankCandidates('LIMITED EDITION\nERLING HAALAND\nMANCHESTER CITY\nLE1', all);
+    expect(r[0].card.id).toBe('ucc-2025-26:LE1');
+    expect(isConfident(r)).toBe(true);
+  });
+
+  it('keeps the Limited Edition in the list when no number is read', () => {
+    const r = rankCandidates('LIMITED EDITION\nERLING HAALAND', all);
+    expect(r.map((x) => x.card.id)).toContain('ucc-2025-26:LE1');
+  });
+
+  it('finds a Flagship insert with a zero-padded number', () => {
+    const r = rankCandidates('ERLING HAALAND\nAK-7', all);
+    expect(r[0].card.id).toBe('blf-2026-27:AK-07');
+  });
+});
