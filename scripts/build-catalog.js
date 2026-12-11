@@ -16,6 +16,13 @@ const SETS = [
     series: 'Match Attax UEFA Club Competitions',
     season: '2025/26',
     note: 'Checkliste nach öffentlichen Angaben (collectosk.com). Parallels, Autogrammkarten und Medal Winner Relics sind nicht enthalten.'
+  },
+  {
+    id: 'ucc-2026-27',
+    name: 'Champions League 2026/27',
+    series: 'Match Attax UEFA Club Competitions',
+    season: '2026/27',
+    note: 'Checkliste nach öffentlichen Angaben (checklistinsider.com, dort noch als vorläufig markiert). Parallels und Autogramme sind nicht enthalten.'
   }
 ];
 
