@@ -176,8 +176,12 @@ dd { margin: 0; }
 .ce-check { display: flex; gap: 10px; align-items: center; min-height: 44px; margin: 4px 0 0; color: var(--text); font-size: 0.95rem; }
 .ce-check input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0; }
 @media (max-width: 480px) {
-  .scan-result { grid-template-columns: 1fr; }
-  .scan-crop { max-width: min(260px, 70vw); max-height: 45vh; width: auto; margin: 0 auto; }
+  /* minmax(0, …): a plain 1fr track grows to the photo's natural width (630 px) in
+     Safari, which pushed the centred crop off to the right. */
+  .scan-result { grid-template-columns: minmax(0, 1fr); }
+  .scan-result > * { min-width: 0; }
+  /* Fixed width from the card's 63:88 format instead of width:auto + max-height. */
+  .scan-crop { width: min(260px, 70vw, calc(45vh * 63 / 88)); max-width: 100%; height: auto; aspect-ratio: 63 / 88; margin: 0 auto; }
   .scan-actions .button { display: flex; width: 100%; margin: 0 0 10px; }
   .scan-actions .button:last-child { margin-bottom: 0; }
   .detail { grid-template-columns: 112px 1fr; gap: 12px; }
