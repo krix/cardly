@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import { createRequire } from 'node:module';
-import { findCardQuad, orderCorners, warpCard, CARD_W, CARD_H } from '../src/lib/scan/crop.js';
+import { findCardQuad, detectCard, orderCorners, warpCard, aspectScore, quadRatio, defaultCorners, isConvexQuad, CARD_W, CARD_H, CONFIDENT_SCORE } from '../src/lib/scan/crop.js';
+import { makePhoto } from './helpers/synth-card.js';
 
 let cv;
 beforeAll(async () => {
@@ -69,5 +70,52 @@ describe('findCardQuad', () => {
     const img = new cv.Mat(600, 800, cv.CV_8UC4, new cv.Scalar(40, 45, 50, 255));
     expect(findCardQuad(cv, img)).toBeNull();
     img.delete();
+  });
+});
+
+describe('findCardQuad on realistic photos', () => {
+  // Half-size photos (750 x 1000) keep the test fast.
+  const P = (a) => a.map(([x, y]) => ({ x: x / 2, y: y / 2 }));
+  const scenes = {
+    'tilted with perspective': P([[450, 450], [1050, 520], [1110, 1420], [360, 1380]]),
+    'strong perspective': P([[520, 600], [980, 600], [1180, 1500], [320, 1500]]),
+    'rotated': P([[620, 300], [1160, 612], [720, 1374], [180, 1062]]),
+    'lying sideways': P([[200, 600], [1300, 640], [1280, 1430], [190, 1400]]),
+    'small in the frame': P([[600, 800], [900, 820], [890, 1230], [590, 1220]]),
+    'filling the frame': P([[120, 200], [1380, 240], [1400, 1850], [90, 1800]])
+  };
+  for (const [name, corners] of Object.entries(scenes)) {
+    it(`finds the exact corners: ${name}`, () => {
+      const img = makePhoto(cv, { corners, w: 750, h: 1000 });
+      const hit = detectCard(cv, img);
+      expect(hit).not.toBeNull();
+      expect(hit.score).toBeGreaterThan(CONFIDENT_SCORE);
+      const exp = orderCorners(corners);
+      // Rounded corners and the printed frame must not pull the corners inwards.
+      hit.corners.forEach((p, i) => expect(Math.hypot(p.x - exp[i].x, p.y - exp[i].y)).toBeLessThan(6));
+      img.delete();
+    }, 20000);
+  }
+});
+
+describe('card shape helpers', () => {
+  it('rates card proportions highest', () => {
+    const rect = (w, h) => [{ x: 0, y: 0 }, { x: w, y: 0 }, { x: w, y: h }, { x: 0, y: h }];
+    expect(aspectScore(rect(630, 880))).toBeCloseTo(1, 5);
+    expect(aspectScore(rect(880, 630))).toBeCloseTo(1, 5);
+    expect(aspectScore(rect(500, 500))).toBeLessThan(0.2);
+    expect(aspectScore(rect(300, 900))).toBeLessThan(0.1);
+  });
+
+  it('default outline is centred and card-shaped', () => {
+    const q = defaultCorners(1000, 2000);
+    expect(quadRatio(q)).toBeCloseTo(CARD_W / CARD_H, 5);
+    expect((q[0].x + q[2].x) / 2).toBeCloseTo(500, 5);
+    expect((q[0].y + q[2].y) / 2).toBeCloseTo(1000, 5);
+  });
+
+  it('detects self-intersecting quads', () => {
+    expect(isConvexQuad([{ x: 0, y: 0 }, { x: 10, y: 0 }, { x: 10, y: 10 }, { x: 0, y: 10 }])).toBe(true);
+    expect(isConvexQuad([{ x: 0, y: 0 }, { x: 10, y: 10 }, { x: 10, y: 0 }, { x: 0, y: 10 }])).toBe(false);
   });
 });

@@ -15,6 +15,8 @@
 
   getSetting('geminiApiKey').then((k) => { apiKey = k ?? ''; keySaved = !!k; });
   getSetting('geminiModel').then((m) => (model = m ?? ''));
+  let reviewCorners = $state(true);
+  getSetting('scanReviewCorners', true).then((v) => (reviewCorners = v));
   navigator.storage?.estimate?.().then((s) => (storage = s));
 
   async function exportBackup() {
@@ -78,6 +80,15 @@
     Sicherung importieren
     <input type="file" accept="application/json,.json" onchange={importBackup} hidden />
   </label>
+</section>
+
+<section class="panel">
+  <h2>Scannen</h2>
+  <label class="ce-check">
+    <input type="checkbox" bind:checked={reviewCorners} onchange={() => setSetting('scanReviewCorners', reviewCorners)} />
+    Ecken vor dem Erkennen zeigen
+  </label>
+  <p class="hint">Nach dem Foto siehst du den erkannten Kartenrand und kannst die vier Ecken verschieben. Ausgeschaltet geht es direkt zur Erkennung; der Rahmen erscheint dann nur, wenn die Karte nicht sicher gefunden wurde.</p>
 </section>
 
 <section class="panel">
