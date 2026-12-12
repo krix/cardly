@@ -1,11 +1,12 @@
 <script>
   import PageHero from '../components/PageHero.svelte';
+  import CornerEditor from '../components/CornerEditor.svelte';
   import { loadAllSets } from '../lib/catalog.js';
-  import { changeCount, getSetting, saveScan } from '../lib/db.js';
+  import { changeCount, getSetting, setSetting, saveScan } from '../lib/db.js';
   import { rankCandidates, isConfident } from '../lib/scan/match.js';
   import { identifyWithGemini, geminiToText, DEFAULT_GEMINI_MODEL } from '../lib/scan/gemini.js';
 
-  // idle → working → result → added
+  // idle → working → adjust (corners) → working → result → added
   let phase = $state('idle');
   let step = $state('');
   let error = $state('');
@@ -23,6 +24,18 @@
   let showText = $state(false);
 
   let cropCanvas = null;
+  // The photo and corners stay around so the crop can be corrected later.
+  let photo = $state.raw(null);
+  let corners = $state.raw(null);
+  let autoCorners = $state.raw(null);
+  let warpSync = null;
+  let reviewCorners = $state(true);
+  getSetting('scanReviewCorners', true).then((v) => (reviewCorners = v));
+
+  function setReviewCorners(v) {
+    reviewCorners = v;
+    setSetting('scanReviewCorners', v);
+  }
   let allCards = [];
   let setNames = $state('');
   const setsPromise = loadAllSets().then((sets) => {
@@ -51,6 +64,7 @@
     candidates = [];
     cropCanvas = null;
     showText = false;
+    photo = corners = autoCorners = null;
   }
 
   async function onFile(e) {
@@ -60,16 +74,40 @@
     reset();
     phase = 'working';
     try {
-      const { loadPhoto, cropPhoto, recognize } = await import('../lib/scan/recognize.js');
+      const scan = await import('../lib/scan/recognize.js');
       step = 'Foto wird geladen …';
-      const photo = await loadPhoto(file);
+      photo = await scan.loadPhoto(file);
       step = 'Suche die Karte im Foto (beim ersten Mal wird die Bildverarbeitung geladen) …';
-      const crop = await cropPhoto(photo);
-      cropFound = crop.found;
+      const loc = await scan.locatePhoto(photo);
+      const { loadOpenCV } = await import('../lib/scan/opencv.js');
+      const { warpToCanvas } = await import('../lib/scan/crop.js');
+      const cv = await loadOpenCV();
+      warpSync = (c) => warpToCanvas(cv, photo, c);
+      autoCorners = loc.found || loc.score > 0 ? loc.corners : null;
+      corners = loc.corners;
+      cropFound = loc.found;
+      if (reviewCorners || !loc.found) phase = 'adjust';
+      else await recognizeAt(corners);
+    } catch (err) {
+      console.error(err);
+      error = 'Scan fehlgeschlagen: ' + (err?.message ?? err);
+      phase = 'idle';
+    }
+  }
+
+  /** Cuts the card at the given corners and recognises it. */
+  async function recognizeAt(c) {
+    corners = c;
+    phase = 'working';
+    error = '';
+    try {
+      const scan = await import('../lib/scan/recognize.js');
+      const crop = await scan.cropAt(photo, c);
       await setsPromise;
       step = 'Lade Texterkennung …';
-      const r = await recognize(crop.canvas, allCards, (s) => (step = s));
+      const r = await scan.recognize(crop, allCards, (s) => (step = s));
       cropCanvas = r.canvas;
+      if (cropUrl) URL.revokeObjectURL(cropUrl);
       cropUrl = URL.createObjectURL(await toBlob(cropCanvas));
       ocrText = r.text;
       candidates = r.ranked;
@@ -81,6 +119,16 @@
       error = 'Scan fehlgeschlagen: ' + (err?.message ?? err);
       phase = cropCanvas ? 'result' : 'idle';
     }
+  }
+
+  function confirmCorners(c) {
+    cropFound = true; // the user checked the outline
+    recognizeAt(c);
+  }
+
+  function cancelCorners() {
+    if (cropCanvas) phase = 'result';
+    else reset();
   }
 
   // Turn the crop by 180° and read it again (if the automatic orientation was wrong).
@@ -146,7 +194,9 @@
   }
 </script>
 
-<PageHero title="Karte scannen" subtitle="Foto machen, die App erkennt sie" art="scan" />
+{#if phase !== 'adjust'}
+  <PageHero title="Karte scannen" subtitle="Foto machen, die App erkennt sie" art="scan" />
+{/if}
 
 {#if phase === 'idle'}
   <section class="panel scan-actions">
@@ -161,6 +211,18 @@
     </label>
     {#if error}<p class="error">{error}</p>{/if}
   </section>
+{:else if phase === 'adjust' && photo}
+  <CornerEditor
+    {photo}
+    {corners}
+    {autoCorners}
+    found={cropFound}
+    warp={warpSync}
+    alwaysShow={reviewCorners}
+    onalwaysshow={setReviewCorners}
+    onconfirm={confirmCorners}
+    oncancel={cancelCorners}
+  />
 {:else if phase === 'working'}
   <section class="panel scan-working">
     <div class="spinner" aria-hidden="true"></div>
@@ -171,12 +233,15 @@
     {#if cropUrl}
       <div>
         <img class="scan-crop" src={cropUrl} alt="Ausgeschnittene Karte" />
-        <button class="linklike" onclick={rotateAndRetry}>↻ Steht auf dem Kopf? Drehen</button>
+        <div class="scan-crop-actions">
+          {#if photo}<button class="linklike" onclick={() => (phase = 'adjust')}>✂︎ Ecken anpassen</button>{/if}
+          <button class="linklike" onclick={rotateAndRetry}>↻ Drehen</button>
+        </div>
       </div>
     {/if}
     <div class="scan-side">
       {#if !cropFound}
-        <p class="hint">Kartenrand nicht sicher gefunden, es wurde die Bildmitte verwendet. Ein dunklerer Untergrund hilft.</p>
+        <p class="hint">Kartenrand nicht sicher gefunden. Tipp „Ecken anpassen“, um den Zuschnitt selbst festzulegen. Ein dunklerer Untergrund hilft.</p>
       {/if}
       {#if candidates.length}
         <h2>{confident ? 'Erkannt' : 'Welche Karte ist es?'}</h2>

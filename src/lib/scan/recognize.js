@@ -1,5 +1,5 @@
 import { loadOpenCV } from './opencv.js';
-import { cropCard } from './crop.js';
+import { cropCard, locateCard, warpToCanvas } from './crop.js';
 import { readText, rotate180 } from './ocr.js';
 import { rankCandidates, isConfident } from './match.js';
 
@@ -17,9 +17,19 @@ export async function loadPhoto(file) {
   return canvas;
 }
 
-export async function cropPhoto(photo) {
+export async function cropPhoto(photo, corners = null) {
   const cv = await loadOpenCV();
-  return cropCard(cv, photo);
+  return cropCard(cv, photo, corners);
+}
+
+/** Finds the card corners in the photo: { corners, found, score }. */
+export async function locatePhoto(photo) {
+  return locateCard(await loadOpenCV(), photo);
+}
+
+/** Cuts the card at the given corners (OpenCV must be loaded, e.g. by locatePhoto). */
+export async function cropAt(photo, corners) {
+  return warpToCanvas(await loadOpenCV(), photo, corners);
 }
 
 /**

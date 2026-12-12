@@ -147,6 +147,34 @@ dd { margin: 0; }
 .candidate.active { border-color: var(--accent); }
 .linklike { background: none; color: var(--accent); padding: 10px 0; min-height: 44px; display: block; }
 .ocr-text { white-space: pre-wrap; font-size: 0.75rem; color: var(--muted); background: var(--bg); padding: 8px; border-radius: 8px; max-height: 200px; overflow: auto; }
+.scan-crop-actions { display: flex; flex-wrap: wrap; column-gap: 16px; justify-content: center; }
+
+/* Corner editor (scan) */
+.corner-editor h2 { margin-bottom: 4px; }
+.corner-editor .hint { margin: 0 0 10px; }
+.corner-editor .hint.warn { color: #ffc46b; }
+.ce-stage { position: relative; /* Leaves room for the buttons and the tab bar, so everything fits without scrolling. */
+  width: min(100%, calc(var(--ratio) * max(280px, 100dvh - 380px - var(--sa-top) - var(--sa-bottom)))); margin: 0 auto; border-radius: 8px; overflow: hidden; background: #000;
+  touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.ce-stage img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.ce-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
+.ce-shade { fill: rgb(0 0 0 / 0.5); }
+.ce-outline { fill: none; stroke: var(--accent); stroke-linejoin: round; }
+.ce-grip { fill: rgb(61 220 132 / 0.14); }
+.ce-handle { fill: rgb(11 21 18 / 0.35); stroke: var(--accent); }
+.ce-handle.active { fill: var(--accent); }
+.ce-loupe { position: absolute; top: 8px; right: 8px; border-radius: 50%; border: 2px solid var(--accent); box-shadow: 0 4px 16px rgb(0 0 0 / 0.6); pointer-events: none; background: #000; }
+.ce-loupe.left { right: auto; left: 8px; }
+.ce-loupe.hidden { visibility: hidden; }
+.ce-bottom { display: flex; gap: 12px; align-items: center; margin-top: 12px; }
+.ce-preview { width: 72px; flex: none; aspect-ratio: 63 / 88; object-fit: cover; border-radius: 5px; box-shadow: 0 2px 10px rgb(0 0 0 / 0.5); }
+.ce-actions { flex: 1; min-width: 0; }
+.ce-actions > .button { display: flex; width: 100%; margin: 0 0 8px; }
+.ce-row { display: flex; gap: 8px; }
+.ce-row .button { flex: 1; margin: 0; padding: 10px 8px; }
+.ce-actions .linklike { margin: 2px auto 0; }
+.ce-check { display: flex; gap: 10px; align-items: center; min-height: 44px; margin: 4px 0 0; color: var(--text); font-size: 0.95rem; }
+.ce-check input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0; }
 @media (max-width: 480px) {
   .scan-result { grid-template-columns: 1fr; }
   .scan-crop { max-width: min(260px, 70vw); max-height: 45vh; width: auto; margin: 0 auto; }
